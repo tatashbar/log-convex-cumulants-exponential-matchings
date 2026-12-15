@@ -1,0 +1,9 @@
+(0) numerators: two-parameter 15283 terms, symmetric in its two coordinates; edge 667 terms
+(a) axis identity: P(z;0,y) = prod_{i+j<=7} (9(1-jy)-(8-i-j)z) exactly (constant 1), 667 coefficients; edge P(z;0) = prod ((9-j)-(8-i-j)z), 37 coefficients
+(b) constant term: P(0;x,y) = K prod_{i=1..7} (1-ix)^(8-i)(1-iy)^(8-i), K = 22528399544939174411840147874772641 > 0; edge P(0;x) = 59463021447701323327733760000 prod (1-ix)^(8-i); positive for 0 <= x,y < 1/7
+(b) edge numerator at x = 0: signs at z = 0, 283/256, 314/256 are +, +, +
+(c) edge corner x=1/64, y=1/9: all 45 reciprocal poles <= 1, exactly 9 equal to 1 (i = 0)
+(c) bulk corner x=1/64, y=1/10: all 45 reciprocal poles <= 1, exactly 1 equal to 1 (i = j = 0)
+(c) bulk corner x=1/10, y=1/64: all 45 reciprocal poles <= 1, exactly 1 equal to 1 (i = j = 0)
+(c) with monotonicity in x and y: on the edge exactly nine reciprocal poles equal 1 and all are <= 1; in the bulk exactly one equals 1 and all are <= 1
+size9 checks: all passed (169.7 s including the numerator construction)

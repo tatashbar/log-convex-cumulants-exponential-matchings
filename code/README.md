@@ -5,7 +5,10 @@ with an error if a check fails. The Python programs use exact integer or rationa
 JavaScript programs for size three use integer arithmetic with outward (directed) rounding at 70 binary digits.
 The programs for size seven use exact integers (`size7_finite.js`, `size7_numerator.js`) and integer arithmetic
 with outward rounding at 96 binary digits (`size7_exterior.js`); those for size eight are built the same way,
-with 320 binary digits in `size8_exterior.js`.
+with 320 binary digits in `size8_exterior.js`. The programs for size nine use exact integers and rationals
+(`size9_model.js`, `size9_tails.js`, `size9_checks.js`, `size9_linkage.js`, `size9_finite.js` apart from its
+Schur-Cohn step, which uses 384 binary digits with outward rounding and an exact fallback) and 320 binary
+digits with outward rounding (`size9_edge.js`, `size9_bulk.js`).
 
 | Program | Command | Time | What it checks | Supports |
 |---|---|---|---|---|
@@ -21,5 +24,13 @@ with 320 binary digits in `size8_exterior.js`.
 | `size8_finite_rows.js` | `node size8_finite_rows.js R Q` | 19 min for each of six processes | The same computation as `size8_finite.js`, with the same certificate function, restricted to the rows m with m mod Q = R, so that it can be split over several processes. It prints one line per row m (rectangles passed so far, largest tail start so far, seconds) and a last line with `done`. The saved output `size8_finite_rows.txt` holds the six runs R = 0, ..., 5 with Q = 6: every m from 8 to 64 occurs once, 1,653 rectangles pass, and the largest tail start is 2223 at (8,8) with 508 and 28. | Section 6 |
 | `size8_exterior.js` | `node size8_exterior.js` | 19 min | Size eight, n >= 64: recomputes the numerator symbolically and compares all 7,183 coefficients with `size8_numerator.js`; verifies the nested identity; interval certificate on the 248 segments and the square (expected: 4933, 10, 140). | Section 6 |
 | `size8_numerator.js` | loaded by `size8_exterior.js` | - | A second, separately written exact computation of the size-eight numerator, in the variables m, n, t. | Section 6 |
+| `size9_model.js` | `node size9_model.js` | 2 min | Size nine: computes the numerator P_9 exactly from the recurrence (15,283 terms) and, separately, the numerator of the case m = 9 (667 terms), and checks that the second is the first at y = 1/9. Loaded by `size9_tails.js` and `size9_checks.js`. | Section 7.1 |
+| `size9_tails.js` | `node size9_tails.js` | 13 min | Size nine, n >= 64, high orders: exact Bernstein sign certificates that P_9 has no zero on four circles for m = 9 and on two circles for m >= 10 (box counts 230+14, 184+15, 168+14, 158+12 and 1495+85, 1704+87); the zero counts on the axis x = 0; the signs on the three cuts for m = 9; the exact comparison of the lower bound with the error at orders 54 and 116 (and its failure at 53 and 115). | Sections 7.2 and 7.3 |
+| `size9_checks.js` | `node size9_checks.js` | 3 min | Size nine: the product formulas for P_9 at x = 0 and at z = 0, the signs used at x = 0, and the count of reciprocal poles equal to one at the corners of the two regions. Ends with `size9 checks: all passed`. | Sections 7.1 and 7.2 |
+| `size9_finite.js` | `node size9_finite.js` | 3.5 min | Size nine, the 1,596 rectangles 9 <= m <= n <= 64, as `size7_finite.js` (expected: 1596 and 2241 at (9,9) with 508 and 36). | Section 7.4 |
+| `size9_finite_rows.js` | `node size9_finite_rows.js R Q` | about 4 min for each of six processes | The same computation as `size9_finite.js`, with the same certificate function, restricted to the rows m with m mod Q = R. The saved output holds the six runs R = 0, ..., 5 with Q = 6: every m from 9 to 64 occurs once and 1,596 rectangles pass. | Section 7.4 |
+| `size9_edge.js` | `node size9_edge.js` | 80 s | Size nine, m = 9 and n >= 64, orders 2 to 53: verifies the nested identity and runs the interval certificate (expected: 628 cells, depth 12, largest order index 54). | Section 7.5 |
+| `size9_bulk.js` | `node size9_bulk.js` | 9 min | Size nine, m >= 10 and n >= 64, orders 2 to 115: verifies the nested identity and runs the affine interval certificate on the 310 segments and the square (expected: 1550 cells, depth 6, largest order index 116, none skipped). | Section 7.5 |
+| `size9_linkage.js` | `node size9_linkage.js` | 3 min | Size nine: the numerators built inside `size9_edge.js` and `size9_bulk.js` equal the numerator of `size9_model.js` in all 15,283 terms; the nested identity again with unpacked monomials; the degree bounds behind the packing; the symmetry of P_9. Ends with `size9 linkage: all passed`. | Section 7.5 |
 
 The times were measured on one machine. The JavaScript programs were run with the Node.js 24 runtime.

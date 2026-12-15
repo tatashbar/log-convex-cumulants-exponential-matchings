@@ -1,0 +1,2 @@
+{ model: 'exact', bulk: 15283, edge: 667 }
+exit 0 seconds 126

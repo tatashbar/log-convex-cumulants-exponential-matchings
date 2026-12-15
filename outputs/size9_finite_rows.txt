@@ -1,0 +1,75 @@
+# size9_finite_rows.js 0 6
+{"m":12,"counts":53,"max":[556,12,12,496,36],"issues":[],"sec":8}
+{"m":18,"counts":100,"max":[556,12,12,496,36],"issues":[],"sec":13}
+{"m":24,"counts":141,"max":[556,12,12,496,36],"issues":[],"sec":17}
+{"m":30,"counts":176,"max":[556,12,12,496,36],"issues":[],"sec":20}
+{"m":36,"counts":205,"max":[556,12,12,496,36],"issues":[],"sec":23}
+{"m":42,"counts":228,"max":[556,12,12,496,36],"issues":[],"sec":25}
+{"m":48,"counts":245,"max":[556,12,12,496,36],"issues":[],"sec":28}
+{"m":54,"counts":256,"max":[556,12,12,496,36],"issues":[],"sec":30}
+{"m":60,"counts":261,"max":[556,12,12,496,36],"issues":[],"sec":30}
+{"done":true,"R":0,"Q":6,"counts":261,"max":[556,12,12,496,36],"issues":[]}
+exit 0 seconds 31
+# size9_finite_rows.js 1 6
+{"m":13,"counts":52,"max":[556,13,13,496,36],"issues":[],"sec":8}
+{"m":19,"counts":98,"max":[556,13,13,496,36],"issues":[],"sec":13}
+{"m":25,"counts":138,"max":[556,13,13,496,36],"issues":[],"sec":17}
+{"m":31,"counts":172,"max":[556,13,13,496,36],"issues":[],"sec":20}
+{"m":37,"counts":200,"max":[556,13,13,496,36],"issues":[],"sec":24}
+{"m":43,"counts":222,"max":[556,13,13,496,36],"issues":[],"sec":26}
+{"m":49,"counts":238,"max":[556,13,13,496,36],"issues":[],"sec":29}
+{"m":55,"counts":248,"max":[556,13,13,496,36],"issues":[],"sec":30}
+{"m":61,"counts":252,"max":[556,13,13,496,36],"issues":[],"sec":31}
+{"done":true,"R":1,"Q":6,"counts":252,"max":[556,13,13,496,36],"issues":[]}
+exit 0 seconds 32
+# size9_finite_rows.js 2 6
+{"m":14,"counts":51,"max":[556,14,14,496,36],"issues":[],"sec":7}
+{"m":20,"counts":96,"max":[556,14,14,496,36],"issues":[],"sec":11}
+{"m":26,"counts":135,"max":[556,14,14,496,36],"issues":[],"sec":15}
+{"m":32,"counts":168,"max":[556,14,14,496,36],"issues":[],"sec":17}
+{"m":38,"counts":195,"max":[556,14,14,496,36],"issues":[],"sec":21}
+{"m":44,"counts":216,"max":[556,14,14,496,36],"issues":[],"sec":24}
+{"m":50,"counts":231,"max":[556,14,14,496,36],"issues":[],"sec":26}
+{"m":56,"counts":240,"max":[556,14,14,496,36],"issues":[],"sec":27}
+{"m":62,"counts":243,"max":[556,14,14,496,36],"issues":[],"sec":27}
+{"done":true,"R":2,"Q":6,"counts":243,"max":[556,14,14,496,36],"issues":[]}
+exit 0 seconds 28
+# size9_finite_rows.js 3 6
+{"m":9,"counts":56,"max":[2241,9,9,508,36],"issues":[],"sec":17}
+{"m":15,"counts":106,"max":[2241,9,9,508,36],"issues":[],"sec":23}
+{"m":21,"counts":150,"max":[2241,9,9,508,36],"issues":[],"sec":27}
+{"m":27,"counts":188,"max":[2241,9,9,508,36],"issues":[],"sec":30}
+{"m":33,"counts":220,"max":[2241,9,9,508,36],"issues":[],"sec":33}
+{"m":39,"counts":246,"max":[2241,9,9,508,36],"issues":[],"sec":36}
+{"m":45,"counts":266,"max":[2241,9,9,508,36],"issues":[],"sec":38}
+{"m":51,"counts":280,"max":[2241,9,9,508,36],"issues":[],"sec":39}
+{"m":57,"counts":288,"max":[2241,9,9,508,36],"issues":[],"sec":40}
+{"m":63,"counts":290,"max":[2241,9,9,508,36],"issues":[],"sec":40}
+{"done":true,"R":3,"Q":6,"counts":290,"max":[2241,9,9,508,36],"issues":[]}
+exit 0 seconds 41
+# size9_finite_rows.js 4 6
+{"m":10,"counts":55,"max":[1219,10,10,504,36],"issues":[],"sec":11}
+{"m":16,"counts":104,"max":[1219,10,10,504,36],"issues":[],"sec":16}
+{"m":22,"counts":147,"max":[1219,10,10,504,36],"issues":[],"sec":20}
+{"m":28,"counts":184,"max":[1219,10,10,504,36],"issues":[],"sec":23}
+{"m":34,"counts":215,"max":[1219,10,10,504,36],"issues":[],"sec":27}
+{"m":40,"counts":240,"max":[1219,10,10,504,36],"issues":[],"sec":29}
+{"m":46,"counts":259,"max":[1219,10,10,504,36],"issues":[],"sec":31}
+{"m":52,"counts":272,"max":[1219,10,10,504,36],"issues":[],"sec":32}
+{"m":58,"counts":279,"max":[1219,10,10,504,36],"issues":[],"sec":33}
+{"m":64,"counts":280,"max":[1219,10,10,504,36],"issues":[],"sec":33}
+{"done":true,"R":4,"Q":6,"counts":280,"max":[1219,10,10,504,36],"issues":[]}
+exit 0 seconds 34
+# size9_finite_rows.js 5 6
+{"m":11,"counts":54,"max":[556,11,11,496,36],"issues":[],"sec":9}
+{"m":17,"counts":102,"max":[556,11,11,496,36],"issues":[],"sec":15}
+{"m":23,"counts":144,"max":[556,11,11,496,36],"issues":[],"sec":19}
+{"m":29,"counts":180,"max":[556,11,11,496,36],"issues":[],"sec":22}
+{"m":35,"counts":210,"max":[556,11,11,496,36],"issues":[],"sec":25}
+{"m":41,"counts":234,"max":[556,11,11,496,36],"issues":[],"sec":28}
+{"m":47,"counts":252,"max":[556,11,11,496,36],"issues":[],"sec":30}
+{"m":53,"counts":264,"max":[556,11,11,496,36],"issues":[],"sec":32}
+{"m":59,"counts":270,"max":[556,11,11,496,36],"issues":[],"sec":33}
+{"done":true,"R":5,"Q":6,"counts":270,"max":[556,11,11,496,36],"issues":[]}
+exit 0 seconds 34
+# six processes together: every m from 9 to 64 once, passed 1596, largest tail start [2241, 9, 9, 508, 36], no exception

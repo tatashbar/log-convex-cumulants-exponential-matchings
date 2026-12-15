@@ -2,21 +2,21 @@
 \usepackage[margin=1.03in]{geometry}
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
-\usepackage[hidelinks,hyperfootnotes=false,pdftitle={Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven and Eight, and Every Size in Elongated Rectangles},pdfauthor={Tohid Atashbar}]{hyperref}
+\usepackage[hidelinks,hyperfootnotes=false,pdftitle={Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, and Every Size in Elongated Rectangles},pdfauthor={Tohid Atashbar}]{hyperref}
 \setlength{\emergencystretch}{3em}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
 \newtheorem{proposition}{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\PP}{\mathbb P}
-\title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings\\[6pt] \large Sizes up to Three, Sizes Seven and Eight, and Every Size in Elongated Rectangles}
+\title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings\\[6pt] \large Sizes up to Three, Sizes Seven to Nine, and Every Size in Elongated Rectangles}
 \author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
 represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version 1.5, 15 December 2026}
+\date{Version 1.6, 15 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$ or $k=8$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. For $k=7$ the same scheme is carried out with a numerator of degree $21$: a nested expansion against Janson's comparison numerator gives the zero separation, exact Schur--Cohn and Newton-sum computations cover the $1{,}711$ rectangles with $7\le m\le n\le64$, and a directed-rounding interval cover handles $n\ge64$. For $k=8$ the numerator has degree $28$ and the same steps go through. For every $k\ge2$ we prove the same strict inequality, without computer assistance, for all rectangles with $\max(m,n)\ge10^{9}k^{8}$: there the transform is a small analytic perturbation of an explicit product of $k$ pole factors. For $k=4,5,6$ and $k\ge9$ the rectangles below this threshold are not treated. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness; for $k=7$ and $k=8$ the zero separation used in the proof gives a zero-free closed disk of radius $mn/k$.
+Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$, $k=8$ or $k=9$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. For $k=7$ the same scheme is carried out with a numerator of degree $21$: a nested expansion against Janson's comparison numerator gives the zero separation, exact Schur--Cohn and Newton-sum computations cover the $1{,}711$ rectangles with $7\le m\le n\le64$, and a directed-rounding interval cover handles $n\ge64$. For $k=8$ the numerator has degree $28$ and the same steps go through. For $k=9$ the numerator has degree $36$ and some of its zeros lie close to the smallest pole, so that the comparison used for the smaller sizes no longer gives the high orders; these are obtained from certified counts of the zeros inside circles, which locate the real zeros nearest to the unit circle, and from a bound in which those zeros are absorbed into the poles of modulus one. For every $k\ge2$ we prove the same strict inequality, without computer assistance, for all rectangles with $\max(m,n)\ge10^{9}k^{8}$: there the transform is a small analytic perturbation of an explicit product of $k$ pole factors. For $k=4,5,6$ and $k\ge10$ the rectangles below this threshold are not treated. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness; for $k=7$, $8$ and $9$ the location of the zeros used in the proof gives a zero-free closed disk of radius $mn/k$, as reported earlier by others.
 \end{abstract}
 
 \section{Statement and related work}
@@ -36,7 +36,7 @@ The proof is analytic for $k=1,2$ and computer-assisted for $k=3$.
 \end{theorem}
 
 \begin{theorem}\label{thm:seven}
-For $k=7$ and for $k=8$, and all integers $m,n\ge k$ and $p\ge2$,
+For $k=7$, $k=8$ and $k=9$, and all integers $m,n\ge k$ and $p\ge2$,
 \[
  a_p^2<a_{p-1}a_{p+1}.
 \]
@@ -51,13 +51,13 @@ Let $k\ge2$ and $m,n\ge k$ be integers. If
 then $a_p^2<a_{p-1}a_{p+1}$ for all integers $p\ge2$. The proof is analytic and uses no computer certificate.
 \end{theorem}
 
-Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in Sections~\ref{sec:seven} and~\ref{sec:eight}, and Theorem~\ref{thm:allk} in Section~\ref{sec:allk}. Theorem~\ref{thm:allk} covers every matching size, but only rectangles in which one side is very long compared with $k$; the threshold is explicit and polynomial in $k$, and its constants are not optimized. For $k=4,5,6$ and $k\ge9$ the rectangles below the threshold are not treated.
+Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, and Theorem~\ref{thm:allk} in Section~\ref{sec:allk}. Theorem~\ref{thm:allk} covers every matching size, but only rectangles in which one side is very long compared with $k$; the threshold is explicit and polynomial in $k$, and its constants are not optimized. For $k=4,5,6$ and $k\ge10$ the rectangles below the threshold are not treated.
 
 \paragraph{Earlier work.}
 Coppersmith and Sorkin \cite{CS99} studied exact finite expectations for rectangular partial assignments. Aldous \cite{A01} established the $\zeta(2)$ asymptotic assignment limit. Linusson and W\"astlund \cite{LW04} and Nair, Prabhakar and Sharma \cite{NPS05} independently proved finite expectation formulas in the exponential model. Alm and Sorkin \cite{AS02} computed Laplace transforms for small matching sizes, including $k\le4$ with general admissible rectangular dimensions. The distributional transforms used here are not claimed as new. W\"astlund \cite{W26} provides a general triangular recurrence and rational representation for the moment generating function; his \S4.3 recalls the comparison functions $J_{k,m,n}$ suggested by Svante Janson, as reported by Alm and Sorkin; these agree with $F_{k,m,n}$ for $k\le2$ but not for $k=3$, where W\"astlund compares the zeros of $F_{3,m,n}$ with those of $J_{3,m,n}$.
 
 \paragraph{Recent related work and scope.}
-The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. A public result note of September 2026 \cite{AHT26} treats the zero-free disk for $k=4$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks of radius $mn/k$ for $k=4,5$, and of the smaller radius $mn/(5k^2)$ for every $k$, and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. We are not aware of an earlier explicit statement of Theorems~\ref{thm:main}, \ref{thm:seven} or~\ref{thm:allk}; no priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
+The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. A public result note of September 2026 \cite{AHT26} treats the zero-free disk for $k=4$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks of radius $mn/k$ for $k=4,5$, and of the smaller radius $mn/(5k^2)$ for every $k$, and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. Public research notes of December 2026 \cite{TM26} contain results close to ours. A note of 8 December observes that the log-concavity suggestion already fails on the $1\times1$ board, and shows that on each fixed rectangle with $k\le3$ the strict inequality $a_p^2<a_{p-1}a_{p+1}$ holds at all sufficiently large orders; Theorem~\ref{thm:main} gives it at every order $p\ge2$. The same repository contains a proof, dated 3 December and quoted in these notes, of positivity of all cumulants when $\max(m,n)\ge1024k^4$, and the notes give zero-free closed disks of radius $mn/k$, and slightly larger apart from one boundary zero on the square, for several sizes, among them $k=7,8,9$; see the remarks at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}. In these notes we have found no statement of the inequality at every order for $k=2,3$, for $k=7,8,9$, or in the range of Theorem~\ref{thm:allk}. No priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
 
 \section{Analytic proof for matching sizes one and two}
 Write $M=mn$. For $k=1$, the minimum of $M$ independent unit exponentials has rate $M$. Thus $a_p=M^{-p}/p$, and
@@ -244,7 +244,7 @@ where the $\mu_i$ are the $21$ reciprocal zeros of $J_7$. The Taylor coefficient
 \]
 The differences are formed term by term: a term $\pm\lambda^{p}$ of $b_p$, from a reciprocal pole or a reciprocal zero $\lambda$ of $J_7$, contributes $\pm\lambda^{p-1}(\lambda-1)$, $\pm\lambda^{p}(\lambda-1)$ and $\pm\lambda^{p-1}(\lambda-1)^2$ to $u$, $v$ and $\Delta$; the $w$ terms are differenced directly. A box is accepted if a radius is found, $N<350$, and for every $2\le p<N$ the lower bounds of $b_p$ and of the right side above are positive. A box that fails is bisected at the dyadic midpoint of its longer side, and both closed halves are treated in the same way. The program accepts $1{,}762$ boxes, at depth at most $14$, with largest tail start $104$. Every accepted box satisfies the inequality at each of its points for all $p\ge2$, and the accepted boxes cover the segments and the square. Rectangles with $n=64$ are covered by both parts. This proves Theorem~\ref{thm:seven} for $k=7$. (Inside the programs the two coordinates are labeled in the opposite order; since $P_7$ and $J_7$ are symmetric in $x$ and $y$, this is immaterial.)
 
-\paragraph{A zero-free disk.} Both parts certify, for every $m,n\ge7$, a radius $r>1$ such that the numerator $P_7$ has no zero in $|z|\le r$. By \eqref{eq:F7}, $F_{7,m,n}$ therefore, as a rational function, has no zero in the closed disk $|t|\le mn/7$. This is the case $k=7$ of \cite[Conjecture~11]{W26}, with the same computer assistance as Theorem~\ref{thm:seven}. Zero-free disks are reported for $k=4$ in \cite{AHT26} and for $k=4,5$ in \cite{Blue26}; we have not compared the methods, and no priority is claimed.
+\paragraph{A zero-free disk.} Both parts certify, for every $m,n\ge7$, a radius $r>1$ such that the numerator $P_7$ has no zero in $|z|\le r$. By \eqref{eq:F7}, $F_{7,m,n}$ therefore, as a rational function, has no zero in the closed disk $|t|\le mn/7$. This is the case $k=7$ of \cite[Conjecture~11]{W26}, with the same computer assistance as Theorem~\ref{thm:seven}. The disk itself is not new. The notes \cite{TM26} of 4 December 2026 report exact certificates that for $k=7,8,9,10$ and all real $m,n\ge k$ the numerator has no zero in a closed disk of radius slightly larger than $mn/k$, apart from one real boundary zero on the square $m=n=k$, and the computation \cite{MO26} of 7 December 2026 treats $k=4,\dots,8$ on all integer rectangles. Zero-free disks are also reported for $k=4$ in \cite{AHT26} and for $k=4,5$ in \cite{Blue26}.
 
 \section{Size eight}\label{sec:eight}
 The proof of Theorem~\ref{thm:seven} for $k=8$ follows Section~\ref{sec:seven} step by step, with separate programs; we list what changes. Now $R=mn/8$ and $z=t/R$, again with $x=1/n$, $y=1/m$ and $m\le n$, so that $0<x,y\le1/8$.
@@ -265,10 +265,206 @@ verified as before by clearing denominators and expanding.
 
 \paragraph{Rectangles with $n\ge64$.} These lie on the $248$ segments $y=1/m$, $8\le m\le255$, $x\in[0,\min(1/64,1/m)]$, or in the square $[0,1/256]^2$: if $m\le255$ then $x=1/n\le\min(1/64,1/m)$ because $n\ge m$ and $n\ge64$, and if $m\ge256$ then both coordinates are at most $1/256$. The program \texttt{size8\_exterior.js} uses $320$-bit dyadic interval arithmetic rounded outward, the same list of radii, $d=8$ for $m=8$ and $d=1$ otherwise, and the same acceptance rule as in Section~5.4. It accepts $4{,}933$ boxes, at depth at most $10$, with largest tail start $140$. As for size seven, the programs label the two coordinates in the opposite order, which is immaterial by symmetry. This proves Theorem~\ref{thm:seven} for $k=8$.
 
-\paragraph{A zero-free disk.} As at the end of Section~\ref{sec:seven}, both parts certify for every $m,n\ge8$ a radius $r>1$ with no zero of $P_8$ in $|z|\le r$. Hence $F_{8,m,n}$ has no zero in the closed disk $|t|\le mn/8$, the case $k=8$ of \cite[Conjecture~11]{W26}, with the same computer assistance and the same reservation about priority.
+\paragraph{A zero-free disk.} As at the end of Section~\ref{sec:seven}, both parts certify for every $m,n\ge8$ a radius $r>1$ with no zero of $P_8$ in $|z|\le r$. Hence $F_{8,m,n}$ has no zero in the closed disk $|t|\le mn/8$, the case $k=8$ of \cite[Conjecture~11]{W26}, with the same computer assistance. As for $k=7$, this disk was reported earlier in \cite{TM26,MO26}.
+
+\section{Size nine}\label{sec:nine}
+For $k=9$ the scheme of Sections~\ref{sec:seven} and~\ref{sec:eight} is kept for the rectangles with $n\le64$ and for the low orders when $n\ge64$. The high orders for $n\ge64$ need a new argument, because some zeros of the numerator are now too close to the smallest pole for the comparison used before. The first three subsections give that argument; the last two contain the parts that follow the earlier scheme. All programs of this section are separate from those of the smaller sizes.
+
+\subsection{Rational form and where the zeros lie}
+Throughout this section $k=9$, $R=mn/9$, $z=t/R$, $x=1/n$ and $y=1/m$ with $m\le n$, so that $0<x\le y\le1/9$. There are $45$ pole factors $\lambda_{ij}(z)=9(1-ix)(1-jy)-(9-i-j)z$, $i,j\ge0$, $i+j<9$, with product $Q_9$, and
+\begin{equation}\label{eq:F9}
+ F_{9,m,n}(Rz)=c_9(x,y)\,\frac{P_9(x,y,z)}{Q_9(x,y,z)},
+\end{equation}
+with $c_9$ free of $z$. The numerator $P_9$ has integer coefficients, degree $36$ in $z$, degree $28$ in each of $x$ and $y$, and $15{,}283$ monomials; it is symmetric in $x$ and $y$. The program \texttt{size9\_model.js} computes $P_9$ exactly from \cite[Eq.~(41)]{W26}, clearing the named denominators and dividing exactly by the factors free of $z$, computes separately the numerator of the case $m=9$ as a polynomial in $x$ and $z$ ($667$ monomials), and checks that it equals $P_9(x,1/9,z)$. As before we use unreduced factors.
+
+The reciprocal poles are the $45$ numbers
+\[
+ c_{ij}=\frac{9-i-j}{9(1-ix)(1-jy)},\qquad i,j\ge0,\quad i+j<9 .
+\]
+Each $c_{ij}$ is positive and nondecreasing in $x$ and in $y$ on $[0,1/9)^2$. At the corner $(x,y)=(1/64,1/9)$ all $c_{ij}$ are at most one and exactly the nine with $i=0$ equal one; at the corners $(1/64,1/10)$ and $(1/10,1/64)$ all are at most one and only $c_{00}$ equals one (exact check in \texttt{size9\_checks.js}). Since $c_{0j}=1$ identically on $y=1/9$ and $c_{00}=1$ identically, monotonicity gives: on the set $x\le1/64$, $y=1/9$ exactly nine reciprocal poles equal one, and on $[0,1/64]\times[0,1/10]$ exactly one does; all others are smaller than one. Let $\mu_1,\dots,\mu_{36}$ be the reciprocal zeros of $P_9(x,y,\cdot)$, with multiplicity (fewer if the degree drops). As in Section~3.2,
+\begin{equation}\label{eq:b9}
+ b_p=pR^pa_p=\sum_{i,j}c_{ij}^{\,p}-\sum_{l}\mu_l^{\,p}.
+\end{equation}
+
+\paragraph{What is new.} For $k=7$ and $k=8$ all zeros of the numerator lie outside one circle $|z|=r$ with $r>1$, and the high orders follow by comparing the zero power sums with the pole power sums. For $k=9$ and $n\ge64$ some zeros have modulus between $283/256$ and $314/256$; for instance at $(m,n)=(9,64)$ a numerical root computation (not used in the proof) gives four real smallest zeros, with moduli $283.50/256$, $288.00/256$, $294.004/256$ and $302.44/256$. With the single radius $283/256$ the integer test of Section~5.2, $144\,p^2(256/283)^{p-1}<d$, first holds (together with $256(p+1)^2\le283p^2$) at $p=125$ for $d=9$ and at $p=151$ for $d=1$, beyond the orders $p\le53$ and $p\le115$ covered by the interval programs below. We locate the zeros near the circle individually and absorb the real ones into the unit poles.
+
+\begin{lemma}\label{lem:axis9}
+As polynomials in $y$ and $z$,
+\[
+ P_9(0,y,z)=\prod_{\substack{i,j\ge0\\ i+j\le7}}\bigl(9(1-jy)-(8-i-j)z\bigr),
+\]
+so that $P_9(0,1/9,z)=\prod_{i+j\le7}\bigl((9-j)-(8-i-j)z\bigr)$. Moreover
+\[
+ P_9(x,y,0)=K\prod_{i=1}^{7}(1-ix)^{8-i}(1-iy)^{8-i}
+\]
+with $K=22528399544939174411840147874772641$.
+\end{lemma}
+\begin{proof}
+Computer-assisted: the program \texttt{size9\_checks.js} expands the products with exact integers and compares them with all coefficients of $P_9$ of $x$-degree zero, respectively of $z$-degree zero; the constant in the first identity is exactly one. It checks the two identities also for the separately computed numerator of the case $m=9$, which equals $P_9(x,1/9,z)$; its constant term is $K\prod_{i=1}^7(1-i/9)^{8-i}\prod_{i=1}^7(1-ix)^{8-i}$, with $K\prod_{i=1}^7(1-i/9)^{8-i}=59463021447701323327733760000$.
+\end{proof}
+
+In particular $P_9(x,y,0)>0$ for $0\le x,y<1/7$, and at $x=0$ the zeros of $P_9$ are the $36$ numbers $9(1-jy)/(8-i-j)$, $i+j\le7$.
+
+\subsection{Zero counts on circles}
+The edge is the segment $\mathcal E=\{(x,1/9):0\le x\le1/64\}$ ($m=9$, $n\ge64$), the bulk is the square $\mathcal B=[0,1/64]\times[0,1/10]$ (by symmetry, $n\ge64$ and $m\ge10$). Both are closed and connected and contain points with $x=0$.
+
+\begin{lemma}\label{lem:circles9}
+For $r\in\{283,294,302,314\}/256$ on $\mathcal E$ and for $r\in\{283,291\}/256$ on $\mathcal B$, $P_9(x,y,z)\neq0$ whenever $|z|=r$ and $(x,y)$ lies in the closed set.
+\end{lemma}
+\begin{proof}
+Computer-assisted, by the program \texttt{size9\_tails.js}. Since $P_9$ has real coefficients it suffices to treat the closed arcs $\arg z\in[0,\pi/2]$ and $\arg z\in[\pi,3\pi/2]$. Write $z=\sigma r(1+iu)/(1-iu)$ with $\sigma=\pm1$ and $u\in[0,1]$, and $x=X/64$, $y=Y/10$ with $X,Y\in[0,1]$ (on the edge $y=1/9$ is fixed). Multiplying by $(1-iu)^{36}$ and by powers of $256$, $64$ and $10$ gives $A+iB$, where $A$ and $B$ are polynomials in $(X,Y,u)$ with integer coefficients; $A$ collects the even and $B$ the odd powers of $u$. The program forms the tensor Bernstein coefficients of $A$ and $B$ on $[0,1]^3$ (on $[0,1]^2$ for the edge) exactly. A box is accepted when all Bernstein coefficients of $A$, or all of $B$, have one strict sign; then $A$, respectively $B$, does not vanish on the box. Otherwise the box is halved by exact de Casteljau subdivision at the midpoint, cyclically in $u,u,Y,u,X$ in the bulk and $u,X,u$ on the edge. Every run ends with all boxes accepted ($230+14$, $184+15$, $168+14$, $158+12$ boxes for the four edge radii and the two signs $\sigma$, and $1{,}495+85$, $1{,}704+87$ for the two bulk radii). Since $1-iu\ne0$, the claim follows.
+\end{proof}
+
+\begin{lemma}\label{lem:counts9}
+Let $N_r(x,y)$ be the number of zeros of $P_9(x,y,\cdot)$ in $|z|<r$. Then on $\mathcal E$, $N_r=0,2,3,4$ for $r=283/256,294/256,302/256,314/256$, and on $\mathcal B$, $N_r=0,1$ for $r=283/256,291/256$.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:circles9}, $N_r=\frac1{2\pi i}\oint_{|z|=r}P_9'/P_9\,dz$ is a continuous integer-valued function on the connected set, hence constant, and it may be evaluated at a point with $x=0$. There Lemma~\ref{lem:axis9} gives the zeros $9(1-jy)/(8-i-j)$. On the edge they are $(9-j)/(8-i-j)$; the smallest are $9/8,8/7,7/6,6/5$, that is $288$, $292.57$, $298.67$ and $307.2$ over $256$, followed by $5/4=320/256$. In the bulk the smallest is $9/8$ for every $y$, and all others are at least $9(1-y)/7\ge296.2/256$ for $y\le1/10$.
+\end{proof}
+
+\begin{lemma}\label{lem:bulkzero9}
+On $\mathcal B$ the polynomial $P_9$ has exactly one zero $\zeta$ in $|z|<291/256$; it is real and $283/256<\zeta<291/256$. All other zeros satisfy $|z|>291/256$.
+\end{lemma}
+\begin{proof}
+The zero set is invariant under conjugation and $N_{291/256}=1$, so $\zeta$ is real. It is simple, hence continuous in $(x,y)$, being equal to $\frac1{2\pi i}\oint zP_9'/P_9\,dz$ over $|z|=291/256$. By Lemmas~\ref{lem:circles9} and~\ref{lem:counts9} it never lies in $|z|\le283/256$, so it cannot change sign; at $x=y=0$ it equals $9/8$. The last statement is Lemma~\ref{lem:circles9}.
+\end{proof}
+
+\begin{lemma}\label{lem:edgezeros9}
+For every point of $\mathcal E$, with $X=64x\in[0,1]$, put
+\[
+ \gamma_1=\tfrac{11340-180X}{10000},\qquad \gamma_2=\tfrac{11550-180X}{10000},\qquad \gamma_3=\tfrac{11800-175X}{10000}.
+\]
+Then $P_9$ has exactly four zeros in $|z|<314/256$. They are real, simple and positive, and
+\[
+ \tfrac{283}{256}<z_1<\gamma_1<z_2<\gamma_2<z_3<\gamma_3<z_4<\tfrac{314}{256},\qquad z_3>\tfrac{294}{256},\qquad z_4>\tfrac{302}{256}.
+\]
+\end{lemma}
+\begin{proof}
+On each segment $X\mapsto(X/64,\gamma_s(X))$, $P_9$ is a polynomial in $X$ with integer coefficients after scaling. The program \texttt{size9\_tails.js} certifies by exact univariate Bernstein signs, with midpoint subdivision, that $P_9(x,\gamma_1)<0$, $P_9(x,\gamma_2)>0$ and $P_9(x,\gamma_3)<0$ for all $X\in[0,1]$ (computer-assisted). Next, $P_9(x,\cdot)>0$ on $[0,283/256]$ and $P_9(x,314/256)>0$ for all $x\in[0,1/64]$. Indeed, by Lemmas~\ref{lem:circles9} and~\ref{lem:counts9} these values never vanish (the points lie in the zero-free disk $|z|\le283/256$ or on the certified circle), so their signs do not depend on $x$; at $x=0$, Lemma~\ref{lem:axis9} gives a product of $36$ linear factors with positive constant, of which none is negative at $z\in[0,283/256]$ and exactly four are negative at $z=314/256$. The program \texttt{size9\_checks.js} confirms these three signs at $x=0$ exactly. Since $283/256<\gamma_1<\gamma_2<\gamma_3<314/256$, the signs $+,-,+,-,+$ of $P_9$ at $283/256,\gamma_1,\gamma_2,\gamma_3,314/256$ give a zero in each of the four intervals between them. By Lemma~\ref{lem:counts9} there are no others in $|z|<314/256$, so each is simple. As $N_{294/256}=2$ and $N_{302/256}=3$ and no zero lies on these circles, $z_3>294/256$ and $z_4>302/256$.
+\end{proof}
+
+Consequently, on the edge the four largest reciprocal zeros are positive and satisfy $\mu_1\le256/283$, $\mu_2\le10000/11160$ (as $\gamma_1\ge1.116$), $\mu_3\le256/294$ and $\mu_4\le256/302$, and the remaining (at most $32$) satisfy $|\mu_l|<256/314$. In the bulk one reciprocal zero is positive and at most $256/283$, and the remaining (at most $35$) satisfy $|\mu_l|<256/291$.
+
+\subsection{High orders}
+Put $G_p(b)=p^2b_{p-1}b_{p+1}-(p^2-1)b_p^2$. Since $a_j=b_j/(jR^j)$, multiplying $a_p^2<a_{p-1}a_{p+1}$ by $p^2(p^2-1)R^{2p}>0$ shows that it is equivalent to $G_p(b)>0$, whatever the signs of the $b_j$.
+
+\begin{lemma}\label{lem:absorb9}
+Let $d$ reciprocal poles equal one, and let $0<\mu_l\le q_l\le1$ for $l=1,\dots,a$ with $a\le d$. Put $\beta_j=\sum_{i,j'}c_{ij'}^{\,j}-\sum_{l\le a}\mu_l^{\,j}$. Then $0\le\beta_j\le\sum c_{ij'}^{\,j}$, and for $p\ge2$
+\[
+ G_p(\beta)\ \ge\ L(p):=d^2-\sum_{l=1}^{a}\Bigl[2d\,q_l^{\,p}+d\,p^2q_l^{\,p-1}(1-q_l)^2\Bigr].
+\]
+\end{lemma}
+\begin{proof}
+Since $1-\mu^j=j\int_\mu^1s^{j-1}ds$ and $c^j=j\int_0^cs^{j-1}ds$, we have $\beta_j=j\,m_{j-1}$ with $m_h=\int s^h\,d\nu$ and $d\nu=h(s)\,ds$,
+\[
+ h=d\,\mathbf 1_{[0,1]}-\sum_{l\le a}\mathbf 1_{[0,\mu_l]}+\sum_{c_{ij'}\ne1}\mathbf 1_{[0,c_{ij'}]}\ \ge\ g:=d\,\mathbf 1_{[0,1]}-\sum_{l\le a}\mathbf 1_{[0,q_l]}\ \ge0 .
+\]
+This gives $0\le\beta_j\le\sum c^j$. Moreover
+\begin{align*}
+ G_p(\beta)&=p^2(p^2-1)\bigl(m_{p-2}m_p-m_{p-1}^2\bigr)\\
+ &=\frac{p^2(p^2-1)}2\iint(st)^{p-2}(s-t)^2\,d\nu(s)\,d\nu(t).
+\end{align*}
+The kernel is nonnegative and $\nu\ge g\,ds\ge0$, so the double integral is at least the one for $g$. For $g$ the same identity, read backwards, gives $G_p(D)$ with $D_j=d-\sigma_j$, $\sigma_j=\sum_lq_l^{\,j}$. Now $D_p^2\ge d^2-2d\sigma_p$, and $D_{p-1}D_{p+1}-D_p^2=-d(\sigma_{p-1}-2\sigma_p+\sigma_{p+1})+(\sigma_{p-1}\sigma_{p+1}-\sigma_p^2)\ge-d\sum_lq_l^{\,p-1}(1-q_l)^2$ by Cauchy--Schwarz. Hence $G_p(D)=D_p^2+p^2(D_{p-1}D_{p+1}-D_p^2)\ge L(p)$.
+\end{proof}
+
+\begin{lemma}\label{lem:perturb9}
+In the setting of Lemma~\ref{lem:absorb9}, let $b_j=\beta_j-T_j$, where $T_j$ is the sum of the $j$th powers of the remaining reciprocal zeros. If all $c_{ij}\le1$, $U\ge\sum c_{ij}^{\,p-1}$ and $e\ge\sum|\mu|^{p-1}$ over the remaining zeros, all of modulus less than one, then $G_p(b)\ge G_p(\beta)-4p^2Ue-2p^2e^2$.
+\end{lemma}
+\begin{proof}
+The absorbed zeros are real, so the remaining ones form a conjugation-invariant set and $T_j$ is real. Since $c\le1$ and $|\mu|<1$, $0\le\beta_j\le U$ and $|T_j|\le e$ for $j=p-1,p,p+1$. Expanding,
+$G_p(b)-G_p(\beta)=-p^2(\beta_{p-1}T_{p+1}+\beta_{p+1}T_{p-1})+2(p^2-1)\beta_pT_p+p^2T_{p-1}T_{p+1}-(p^2-1)T_p^2$, whose modulus is at most $2p^2Ue+2(p^2-1)Ue+p^2e^2+(p^2-1)e^2\le4p^2Ue+2p^2e^2$.
+\end{proof}
+
+\begin{proposition}\label{prop:tails9}
+For every $(x,y)\in\mathcal E$ and every $p\ge54$, and for every $(x,y)\in\mathcal B$ and every $p\ge116$, $G_p(b)>0$.
+\end{proposition}
+\begin{proof}
+On the edge take $d=9$, the four zeros of Lemma~\ref{lem:edgezeros9} with the bounds $q_1=256/283$, $q_2=10000/11160$, $q_3=256/294$, $q_4=256/302$, and $e(p)=32\,(256/314)^{p-1}$. In the bulk take $d=1$, the zero of Lemma~\ref{lem:bulkzero9} with $q=256/283$, and $e(p)=35\,(256/291)^{p-1}$. In both cases $a\le d$. Since each $c_{ij}$ is nondecreasing in $x$ and $y$, $U(p)=\sum_{i,j}c_{ij}^{\,p-1}$ evaluated at $(x,y)=(1/64,1/9)$, respectively $(1/64,1/10)$, bounds the pole sum on the whole set (by symmetry the transposed corner gives the same value). By Lemmas~\ref{lem:absorb9} and~\ref{lem:perturb9}, $G_p(b)\ge L(p)-\mathrm{Err}(p)$ with $\mathrm{Err}(p)=4p^2U(p)e(p)+2p^2e(p)^2$, uniformly on the set. The program \texttt{size9\_tails.js} compares $L$ and $\mathrm{Err}$ in exact rational arithmetic: $L(54)=78.458\ldots>\mathrm{Err}(54)=66.996\ldots$ on the edge and $L(116)=0.998779\ldots>\mathrm{Err}(116)=0.961727\ldots$ in the bulk. At $p=53$, respectively $p=115$, the comparison fails, so these tail starts are the first possible ones for this bound. Moreover $q(p+1)^2\le p^2$ holds at these orders for every $q$ among the absorbed bounds and the shell bounds $256/314$, $256/291$, and then for all larger $p$, because $(p/(p+1))^2$ increases. Under this condition $q^p$ and $p^2q^{p-1}$ are nonincreasing in $p$, so $L$ is nondecreasing, and $p^2e(p)$ and $e(p)$ are nonincreasing. Since all $c_{ij}\le1$, $U$ is nonincreasing. Hence $\mathrm{Err}=4U\,(p^2e)+2(p^2e)\,e$ is nonincreasing, and $L(p)>\mathrm{Err}(p)$ for all larger $p$.
+\end{proof}
+
+The orders $2\le p\le53$ on the edge and $2\le p\le115$ in the bulk, and the rectangles with $9\le m\le n\le64$, are the subject of the next two subsections.
+
+\subsection{Rectangles with \texorpdfstring{$n\le64$}{n at most 64}}\label{sec:nine-finite}
+There are $1{,}596$ rectangles with $9\le m\le n\le64$. For each, the program \texttt{size9\_finite.js} computes the Taylor coefficients of $F$ to order $36$ from an integer-scaled form of the recurrence and multiplies them by the $45$ pole factors. Since the numerator is a constant multiple of $P_9$, which has degree $36$ in $z$, this gives its integer coefficients. Let $d_0\le36$ be its degree. Its constant coefficient is positive, because $F(0)=1$ and all scale factors are positive.
+
+A zero-free disk is certified by the Schur--Cohn test. Let $g(w)=\sum_{j=0}^{d_0}g_jw^j$ be the numerator in a variable scaled so that the candidate radius becomes one, and let $g^*(w)=w^{d_0}g(1/w)$. If $|g_0|>|g_{d_0}|$, put $Tg=g_0\,g-g_{d_0}\,g^*$. Its coefficient of $w^{d_0}$ vanishes, so $Tg$ has degree less than $d_0$. Apply the same step to $Tg$, and so on down to a constant. The test passes if $|g_0|>|g_{d_0}|$ holds at every step.
+
+If it passes, $g$ has no zero in the closed unit disk. By induction $Tg$ has none. A zero $w_0$ of $g$ with $|w_0|=1$ would also be a zero of $g^*$, since the coefficients are real, and hence a zero of $Tg$; so $g$ has no zero on the circle. On the circle $|g_{d_0}g^*|=|g_{d_0}|\,|g|<|g_0|\,|g|$. By Rouch\'e's theorem $g$ and $Tg$ therefore have the same number of zeros in the open disk, namely none.
+
+The program runs this recursion on the coefficients normalized by $g_0$. It uses $384$-bit dyadic intervals rounded outward, and returns success only if every step certifies $|g_{d_0}|<1$. Whenever a step is undecided, it repeats the test in exact integer arithmetic, fraction-free: each new row is divided by an earlier leading coefficient, and the program checks that every such division is exact. Neither the sign nor the size of the divisor affects the zeros or the test.
+
+The candidate bounds for the reciprocal zeros are $q=a/512$, where $a$ is one of $464$, $480$, $496$, $504$, $508$, $510$, $511$, tried in this order; the first that passes is used. With this $q$, with the exact number $d$ of reciprocal poles equal to one, and with $d_0$ in place of the number of zeros, the program finds the tail start. This is the first $N$ with
+\[
+ 4\,d_0\,N^2A^{N-1}<d\,B^{N-1}\qquad\text{and}\qquad A(N+1)^2\le BN^2,
+\]
+where $q=A/B$. These tests give the sign for all $p\ge N$ by the argument of Section~5.2. The program then verifies $p^2b_{p-1}b_{p+1}>(p^2-1)b_p^2$ for $2\le p<N$ by exact integer Newton sums, as in Section~4.1.
+
+All $1{,}596$ rectangles pass. The largest tail start is $N=2{,}241$, at $m=n=9$, with $q=508/512$ and $d_0=36$; there $d=17$. The program \texttt{size9\_finite\_rows.js} runs the same certificate split over six processes by the residue of $m$ modulo $6$. The six runs together treat every $m$ from $9$ to $64$ exactly once, with $1{,}596$ rectangles in total and no exception.
+
+\paragraph{The bound on the zeros.} In every rectangle with $9\le m\le n\le64$, every reciprocal zero of the numerator has modulus strictly less than $508/512$. Equivalently, $P_9$ has no zero in the closed disk $|z|\le512/508$.
+
+Indeed, the certified bound is $a/512$ with $a$ the accepted candidate. Suppose $a\in\{510,511\}$ were accepted in some rectangle. Since $d_0\ge1$ and $d\le45$, the tail test would first hold at some $N\ge3{,}562$, which exceeds the largest tail start $2{,}241$ found in the run.
+
+\subsection{Low orders for \texorpdfstring{$n\ge64$}{n at least 64}}
+Janson's numerator at this scale is
+\[
+ J_9=\prod_{\substack{i,j\ge0\\ i+j<8}}\ell_{ij},\qquad \ell_{ij}(z)=9(1-ix)(1-jy)-(8-i-j)z ,
+\]
+a product of $36$ factors. Its reciprocal zeros are $\mu_{ij}=(8-i-j)/[9(1-ix)(1-jy)]$ (not to be confused with the reciprocal zeros $\mu_l$ of $P_9$ in the preceding subsections). Order the factors $\ell_0,\dots,\ell_{35}$ by increasing $i+j$, and within each level by decreasing $i$. The programs \texttt{size9\_edge.js} and \texttt{size9\_bulk.js} find polynomials $C_l(x,y)$ with rational coefficients by successive division, such that
+\begin{equation}\label{eq:nested9}
+ E_9=P_9-J_9=z^2\sum_{l=0}^{33}C_l(x,y)\prod_{h<l}\ell_h(z).
+\end{equation}
+The identity has $34$ terms. It uses the first $33$ factors; the three factors $\ell_{25},\ell_{16},\ell_{07}$ do not occur in the products. Each program verifies \eqref{eq:nested9} by clearing denominators and expanding both sides in exact integer arithmetic, with monomials packed into one integer index. The difference $E_9$ has $12{,}418$ monomials, each divisible by $z^2$. The packing is exact because every term $z^2C_l\prod_{h<l}\ell_h$ has degree at most $32$ in $y$ and at most $35$ in $z$, and $E_9$ has degree at most $28$ in $y$ and $35$ in $z$. All of these are below the field width $64$.
+
+The program \texttt{size9\_linkage.js} checks the following:
+\begin{itemize}
+\item these degree bounds;
+\item the identity \eqref{eq:nested9} again, with unpacked monomials;
+\item that the numerator built inside each of the two programs equals, term by term, the numerator $P_9$ of \texttt{size9\_model.js} ($15{,}283$ monomials);
+\item that $P_9$ is symmetric in $x$ and $y$;
+\item that its specialization at $y=1/9$ equals the separately computed $667$-term edge expansion.
+\end{itemize}
+
+\paragraph{Formal expansion.} Put $V=E_9/J_9$, so that $P_9=J_9(1+V)$ with $V=O(z^2)$, and let $w_j=[z^j]\,V'/(1+V)$. Logarithmic differentiation of $F_{9,m,n}(Rz)=c_9P_9/Q_9$ gives
+\[
+ b_p=\sum_{i+j<9}c_{ij}^{\,p}-\sum_{i+j<8}\mu_{ij}^{\,p}+w_{p-1},
+\]
+with the reciprocal poles $c_{ij}=(9-i-j)/[9(1-ix)(1-jy)]$. This is an identity of formal power series at $z=0$, valid because $J_9(0)>0$ and $V(0)=0$. No convergence and no zero-free disk of $P_9$ are used for these finitely many orders. The location of the zeros enters only the high orders.
+
+For an order $p$, the programs need the coefficients of $V$ only up to $z^{p+1}$. They obtain them exactly from \eqref{eq:nested9} by a Horner scheme: each division by $\ell_h=\ell_h(0)(1-\mu_hz)$ is the truncated recurrence $\nu_j\leftarrow\nu_j/\ell_h(0)+\mu_h\nu_{j-1}$, applied for increasing $j$. Then $w_j=(j+1)\nu_{j+1}-\sum_{i=2}^{j}\nu_iw_{j-i}$.
+
+The tested quantity is
+\[
+ p^2b_{p-1}b_{p+1}-(p^2-1)b_p^2=b_p^2+p^2\,(b_p\Delta-uv),
+\]
+with $u$, $v$ and $\Delta$ formed term by term as in Section~5.4. A cell is accepted if, for every order in its range, the lower bounds of $b_p$ and of this quantity are positive. A cell that fails is bisected at the dyadic midpoint of its longer side.
+
+\paragraph{The edge $m=9$.} The program \texttt{size9\_edge.js} treats $y=1/9$ and $x\in[0,1/64]$. It uses $320$-bit dyadic intervals rounded outward. The coefficients $C_l$ are specialized exactly at $y=1/9$, and the factors use an interval of one unit in the last place around $1/9$. It accepts $628$ cells, at depth at most $12$. Each accepted cell is certified for all orders $2\le p\le53$; order $53$ uses $b_{54}$.
+
+\paragraph{The bulk $m\ge10$.} The program \texttt{size9\_bulk.js} treats two sets:
+\begin{itemize}
+\item the $310$ segments $y=1/m$, $10\le m\le319$, $x\in[0,\min(1/64,1/m)]$, with $C_l$ specialized exactly at $y=1/m$;
+\item the square $[0,1/320]^2$.
+\end{itemize}
+It uses first-order affine arithmetic on a $320$-bit grid. A quantity is $a+b\xi+\delta$ with $|\xi|\le1$ and $|\delta|\le E$. Here $\xi$ is the one shared variable, an affine function of $x$ on the cell, and $y$ enters only through the error terms.
+
+Products keep the constant term and the slope, and bound the remainder by $|b_1b_2|+(|a_1|+|b_1|)E_2+(|a_2|+|b_2|)E_1+E_1E_2$. For a reciprocal, put $h=|b|+E$ and require $a-h>0$; otherwise the program stops. The result is $1/a-(b/a^2)\xi$ with error $E/a^2+h^2/(a^2(a-h))$, by the exact remainder $\eta^2/(a^2(a+\eta))$ of the tangent line. Every operation adds one grid unit for each rounded component, and a sign is accepted only if $a-|b|-E>0$.
+
+The program accepts $1{,}550$ cells, at depth at most $6$, each certified for all orders $2\le p\le115$. It may discard a segment cell that contains no point $x=1/n$ with $n\ge\max(64,m)$, a test decided by exact reciprocal ceilings; no cell was discarded.
+
+\paragraph{Covering.} Since $F_{9,m,n}=F_{9,n,m}$, the reduction to $m\le n$ is free of loss. The pole set and $J_9$ are symmetric under the exchange $(x,i)\leftrightarrow(y,j)$, and $P_9$ is symmetric by the check above, so it is immaterial which coordinate a program fixes on a segment. Let $9\le m\le n$.
+\begin{itemize}
+\item If $n\le64$, the rectangle is one of the $1{,}596$ treated above, for all $p\ge2$.
+\item If $n>64$ and $m=9$, then $x=1/n<1/64$ lies on the edge.
+\item If $n>64$ and $10\le m\le319$, then $x=1/n\le\min(1/64,1/m)$ because $n\ge\max(65,m)$, so the point lies on a segment.
+\item If $m\ge320$, then $x\le y=1/m\le1/320$, so the point lies in the square.
+\end{itemize}
+The edge and bulk cells give the orders $2\le p\le53$ for $m=9$ and $2\le p\le115$ for $m\ge10$. Proposition~\ref{prop:tails9} gives $p\ge54$ for $m=9$ and $p\ge116$ for $m\ge10$, both when $n\ge64$. Together these prove Theorem~\ref{thm:seven} for $k=9$.
+
+\paragraph{A zero-free disk.} By Lemmas~\ref{lem:circles9} and~\ref{lem:counts9}, when $n\ge64$ the numerator $P_9$ has no zero in the closed disk $|z|\le283/256$, both for $m=9$ and for $m\ge10$. When $n\le64$ it has no zero in $|z|\le512/508$, by the bound on the zeros in Section~\ref{sec:nine-finite}. Hence, by \eqref{eq:F9}, $F_{9,m,n}$ has no zero in the closed disk $|t|\le mn/9$ for all $m,n\ge9$. This is the case $k=9$ of \cite[Conjecture~11]{W26}, with the same computer assistance as the rest of this section. As for $k=7$ and $k=8$, this disk was reported earlier in \cite{TM26}.
 
 \section{Every size in elongated rectangles}\label{sec:allk}
-This section proves Theorem~\ref{thm:allk}. Its notation is local. Let $k\ge2$ and, by transposition, assume $m\ge n$ (the opposite of the convention of Sections 3 to 6). Put $x=1/m$, $y=1/n$, $R=mn/k$ and $t=Rz$. Under the hypothesis of Theorem~\ref{thm:allk} we have $m>k$, so $jx<1$ for $0\le j\le k$.
+This section proves Theorem~\ref{thm:allk}. Its notation is local. Let $k\ge2$ and, by transposition, assume $m\ge n$ (the opposite of the convention of Sections 3 to 7). Put $x=1/m$, $y=1/n$, $R=mn/k$ and $t=Rz$. Under the hypothesis of Theorem~\ref{thm:allk} we have $m>k$, so $jx<1$ for $0\le j\le k$.
 
 \subsection{A normalized form of the recurrence}
 We use the recurrence \cite[Eq.~(9)]{W26}, whose triangular form is \cite[Eq.~(41)]{W26}; it is the recurrence of Section~3.1 for general $k$, indexed here by the row $i$ and the column $j$, with multiplicity $d=i-j$. For $0\le j\le i\le k$ let $\Phi_{i,j}(z)$ be $m^{d}$ times the function of row $i$ and multiplicity $d$, which has second dimension $n-k+i$, evaluated at $t=Rz$. With
@@ -403,17 +599,17 @@ A general reason to expect late-order log-convexity is visible from the rational
 \[
  D_p\sim-\frac{d^2R^{-2p}}{p^2(p^2-1)}.
 \]
-Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three, seven and eight address those gaps separately, and Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough.
+Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three, seven, eight and nine address those gaps separately, and Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough.
 
 \section{How this work was carried out}
 
 {\sloppy The work in this paper was carried out by the author with the use of two AI systems, Astra~6.2 (OpenAI) and Claude Fable~5.2 (Anthropic), under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
 
-\textbf{Status of the claims:} \emph{Proved in the text:} Theorem~\ref{thm:allk}, in full, with no computer assistance; Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=7$ and $k=8$ there is a single interval certificate each, not two. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function.
+\textbf{Status of the claims:} \emph{Proved in the text:} Theorem~\ref{thm:allk}, in full, with no computer assistance; Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$); for $k=9$ the arguments that turn the certified facts into the theorem (Lemmas~\ref{lem:counts9}, \ref{lem:bulkzero9} and~\ref{lem:edgezeros9} given the certified circles, cuts and identities, the bounds of Lemmas~\ref{lem:absorb9} and~\ref{lem:perturb9}, the passage from the orders $54$ and $116$ to all larger orders in Proposition~\ref{prop:tails9}, the Schur--Cohn criterion and the formal expansion of $b_p$). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=9$: the numerator $P_9$ (computed in two ways that agree, with the case $m=9$ computed separately), the identities of Lemma~\ref{lem:axis9}, the absence of zeros on the six circles and the signs on the three cuts (exact Bernstein-coefficient certificates), the exact comparisons at the orders $54$ and $116$, the nested identity \eqref{eq:nested9}, the orders below $54$ and $116$ for $n\ge64$ (one interval certificate for $m=9$ and one affine-interval certificate for $m\ge10$, both with directed rounding) and the $1{,}596$ rectangles with $n\le64$ (exact integer arithmetic, with the Schur--Cohn test in directed interval arithmetic). For $k=7$, $8$ and $9$ the rectangles with $n\ge64$ are covered by a single interval certificate (for $k=9$ one for $m=9$ and one for $m\ge10$), not by two separately written ones. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function.
 
-\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$, $k=7$ and $k=8$. For every other size the inequality is proved only when $\max(m,n)\ge10^{9}k^{8}$, a threshold that is explicit and polynomial in $k$ but very large; for $k=4,5,6$ and $k\ge9$ nothing is asserted for the rectangles below it. The main statement concerns an unnumbered observation. The conjecture of \cite{W26} on positivity of the cumulants is not addressed. On zero-free disks the paper contains only the by-products for $k=7$ and $k=8$ stated at the ends of Sections~\ref{sec:seven} and~\ref{sec:eight}, which rest on the same certificates as Theorem~\ref{thm:seven} and have not been compared with \cite{AHT26,Blue26}. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. No priority is claimed.
+\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$ and $k=7,8,9$. For every other size the inequality is proved only when $\max(m,n)\ge10^{9}k^{8}$, a threshold that is explicit and polynomial in $k$ but very large; for $k=4,5,6$ and $k\ge10$ nothing is asserted for the rectangles below it. The main statement concerns an unnumbered observation. The conjecture of \cite{W26} on positivity of the cumulants is not addressed. On zero-free disks the paper contains only the by-products for $k=7$, $8$ and $9$ stated at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, which rest on the same certificates as Theorem~\ref{thm:seven} and were reported earlier by others, as said there. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. No priority is claimed.
 
-{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity only) and Node.js for the two interval certificates of size three and the programs of sizes seven and eight.\par}
+{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity only) and Node.js for the two interval certificates of size three and the programs of sizes seven, eight and nine.\par}
 
 \begin{thebibliography}{10}
 \bibitem{A01} D.~J. Aldous, The $\zeta(2)$ limit in the random assignment problem, \emph{Random Structures \& Algorithms} 18 (2001), 381--418. \href{https://doi.org/10.1002/rsa.1015}{doi:10.1002/rsa.1015}.
@@ -424,6 +620,10 @@ Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, wh
 \bibitem{LTS26} Left to Solve, Moment generating functions in combinatorial optimization: Bipartite matching, problem entry, 2026. \href{https://lefttosolve.com/p/arxiv-2602.07563}{arxiv-2602.07563}.
 \bibitem{LW04} S. Linusson and J. W\"astlund, A proof of Parisi's conjecture on the random assignment problem, \emph{Probability Theory and Related Fields} 128 (2004), 419--440. \href{https://doi.org/10.1007/s00440-003-0308-9}{doi:10.1007/s00440-003-0308-9}.
 \bibitem{NPS05} C. Nair, B. Prabhakar and M. Sharma, Proofs of the Parisi and Coppersmith--Sorkin random assignment conjectures, \emph{Random Structures \& Algorithms} 27 (2005), 413--444. \href{https://doi.org/10.1002/rsa.20084}{doi:10.1002/rsa.20084}.
+\bibitem{MO26} GitHub user zianyan233, Zero-free disks for minimum bipartite matching costs, report and programs, 7 December 2026. Repository \href{https://github.com/zianyan233/mo-open-problems-notes}{github.com/zianyan233/mo-open-problems-notes}, folder \texttt{matching-2602.07563}.
+
+\bibitem{TM26} GitHub user tharunekam, Research notes on arXiv:2602.07563, 3--8 December 2026. Repository \href{https://github.com/tharunekam/math-work}{github.com/tharunekam/math-work}, folder \texttt{research/lefttosolve/arxiv-2602.07563}, commit \texttt{ce124cf}.
+
 \bibitem{W26} J. W\"astlund, Moment generating functions in combinatorial optimization: Bipartite matching, arXiv preprint, v1, 7 February 2026. \href{https://arxiv.org/abs/2602.07563}{arXiv:2602.07563}.
 \end{thebibliography}
 \end{document}

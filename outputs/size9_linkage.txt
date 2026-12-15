@@ -1,0 +1,9 @@
+model: 15283 terms, symmetric under exchange of the two coordinates
+(a) size9_edge.js: P0 equals the model numerator in all 15283 terms; specialisation at 1/9 equals the 667-term edge expansion
+(b) size9_edge.js: 34 basis terms over the first 33 of 36 Janson factors; term degrees y <= 32 (<= 57), z <= 35 (<= 35), x <= 34; E0 degrees y <= 28, z <= 35
+(c) size9_edge.js: E0 = P0 - J has 12418 terms; E0 = z^2 sum_{l=0}^{33} C_l prod_{h<l} L_h holds exactly (E.size === 0)
+(a) size9_bulk.js: P0 equals the model numerator in all 15283 terms; specialisation at 1/9 equals the 667-term edge expansion
+(b) size9_bulk.js: 34 basis terms over the first 33 of 36 Janson factors; term degrees y <= 32 (<= 57), z <= 35 (<= 35), x <= 34; E0 degrees y <= 28, z <= 35
+(c) size9_bulk.js: E0 = P0 - J has 12418 terms; E0 = z^2 sum_{l=0}^{33} C_l prod_{h<l} L_h holds exactly (E.size === 0)
+size9 linkage: all passed (179 s)
+exit 0 wall 180 s

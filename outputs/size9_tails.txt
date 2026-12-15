@@ -1,0 +1,20 @@
+{ isEdge: true, numeratorOfRadius: 283, axis: 0, plus: 230, minus: 14 }
+{ isEdge: true, numeratorOfRadius: 294, axis: 2, plus: 184, minus: 15 }
+{ isEdge: true, numeratorOfRadius: 302, axis: 3, plus: 168, minus: 14 }
+{ isEdge: true, numeratorOfRadius: 314, axis: 4, plus: 158, minus: 12 }
+{
+  isEdge: false,
+  numeratorOfRadius: 283,
+  axis: 0,
+  plus: 1495,
+  minus: 85
+}
+{
+  isEdge: false,
+  numeratorOfRadius: 291,
+  axis: 1,
+  plus: 1704,
+  minus: 87
+}
+{ tailEdge: '54', tailBulk: '116' }
+exit 0 seconds 753

@@ -1,0 +1,2 @@
+{ count: 628, dep: 12, maxN: 54 }
+exit 0 seconds 80

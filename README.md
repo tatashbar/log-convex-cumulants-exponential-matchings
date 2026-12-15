@@ -1,6 +1,6 @@
-# Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven and Eight, and Every Size in Elongated Rectangles
+# Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, and Every Size in Elongated Rectangles
 
-Tohid Atashbar. Version v1.5, 15 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.6, 15 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 1.5: https://doi.org/10.5281/zenodo.25250928 . Version 1.3: https://doi.org/10.5281/zenodo.25250244 . Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
 
@@ -16,7 +16,7 @@ and let a_p be the coefficient of t^p in the logarithm of its moment generating 
 divided by p!). In Section 4.2 of arXiv:2602.07563, Wästlund suggests that the sequence a_p is log-concave. The
 paper shows that the opposite strict inequality, a_p^2 < a_{p-1} a_{p+1}, holds at every order p >= 2
 
-- for matching sizes k = 1, 2, 3 and k = 7, 8, for every admissible m and n;
+- for matching sizes k = 1, 2, 3 and k = 7, 8, 9, for every admissible m and n;
 - for every matching size k >= 2, whenever max(m, n) >= 10^9 k^8.
 
 Already the 2 x 2 perfect matching gives a_2^2 - a_1 a_3 = -97/3072.
@@ -37,22 +37,34 @@ For k = 8 the numerator has degree 28 and the same steps go through with separat
 rectangles with 8 <= m <= n <= 64 (largest tail start 2,223), one interval certificate for n >= 64 (4,933
 boxes), and as a by-product no zero in the closed disk of radius mn/8.
 
+For k = 9 the numerator has degree 36, and for n >= 64 some of its zeros lie so close to the smallest pole
+that the comparison used for the smaller sizes no longer settles the high orders. Exact sign certificates on
+six circles (Bernstein coefficients) count the zeros inside them, which locates four real zeros when m = 9
+and one when m >= 10; a bound in which these zeros are absorbed into the poles of modulus one then gives all
+orders from 54 (m = 9) and from 116 (m >= 10). The lower orders are covered by two interval certificates
+with directed rounding (628 and 1,550 cells), and the 1,596 rectangles with 9 <= m <= n <= 64 by exact
+integer computations (largest tail start 2,241). As a by-product there is no zero in the closed disk of
+radius mn/9.
+
 The statement for every size is proved in the text without computer assistance: when one side of the
 rectangle is very long, the transform is a small analytic perturbation of an explicit product of k pole factors, and a
 Cauchy estimate carries the log-convexity of the unperturbed coefficients over to the true ones. The size of the
 perturbation is bounded by expanding it in powers of 1/max(m, n), with coefficients written in a Newton basis
 on the rows of the recurrence; this gives a threshold that is polynomial in k.
 
-Limits. All rectangles are covered only for k <= 3, k = 7 and k = 8. For every other size the inequality is proved
+Limits. All rectangles are covered only for k <= 3 and k = 7, 8, 9. For every other size the inequality is proved
 only above the threshold 10^9 k^8, which is explicit and polynomial in k but very large; below
-it nothing is asserted for k = 4, 5, 6 or k >= 9. The result concerns an
+it nothing is asserted for k = 4, 5, 6 or k >= 10. The zero-free disks for
+k = 7, 8, 9 were reported earlier by others (references in the paper). The result concerns an
 unnumbered observation; the conjecture of that paper on positivity of the cumulants is not addressed. The
 counterexample itself is already implicit in the coefficients printed there, and the transforms used are known;
-no priority is claimed. The certificates are programs, not formal proofs, and for k = 7 and k = 8 there is a single
-interval certificate each.
+no priority is claimed. The certificates are programs, not formal proofs, and for k = 7, 8 and 9 each region is covered by a
+single interval certificate.
 
 ## Versions
 
+- v1.6 (15 December 2026): adds matching size nine (Theorem 2 now for k = 7, 8 and 9, new Section 7, eight
+  programs).
 - v1.5 (15 December 2026): the threshold for every size is now polynomial, 10^9 k^8 in place of
   5000 k^4 144^k (Theorem 3, new proof in Section 7).
 - v1.4 (15 December 2026): adds matching size eight (Theorem 2 now for k = 7 and k = 8, new Section 6, four
