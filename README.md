@@ -1,4 +1,4 @@
-# Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles, and Cumulants and Normal Approximation of the Square Assignment Cost
+# Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Selected Sizes, Long Rectangles, and the Square Assignment Cost
 
 Tohid Atashbar. Version v2.0, 15 December 2026. Not yet peer reviewed.
 
