@@ -1,0 +1,31 @@
+n= 1  mean True  variance True  kappa3 True  n^2 kappa3 = 2.000000000000000
+n= 2  mean True  variance True  kappa3 True  n^2 kappa3 = 2.875000000000000
+n= 3  mean True  variance True  kappa3 True  n^2 kappa3 = 3.157793209876543
+n= 4  mean True  variance True  kappa3 True  n^2 kappa3 = 3.279974708504801
+n= 5  mean True  variance True  kappa3 True  n^2 kappa3 = 3.345364622985254
+n= 6  mean True  variance True  kappa3 True  n^2 kappa3 = 3.385795998456790
+n= 7  mean True  variance True  kappa3 True  n^2 kappa3 = 3.413367682363448
+n= 8  mean True  variance True  kappa3 True  n^2 kappa3 = 3.433494238569378
+n= 9  mean True  variance True  kappa3 True  n^2 kappa3 = 3.448920045636706
+n=10  mean True  variance True  kappa3 True  n^2 kappa3 = 3.461176674048573
+n=11  mean True  variance True  kappa3 True  n^2 kappa3 = 3.471185971173140
+n=12  mean True  variance True  kappa3 True  n^2 kappa3 = 3.479537212546842
+n=13  mean True  variance True  kappa3 True  n^2 kappa3 = 3.486625822159759
+n=14  mean True  variance True  kappa3 True  n^2 kappa3 = 3.492727879150368
+n=15  mean True  variance True  kappa3 True  n^2 kappa3 = 3.498042565390775
+n=16  mean True  variance True  kappa3 True  n^2 kappa3 = 3.502717582537059
+n=17  mean True  variance True  kappa3 True  n^2 kappa3 = 3.506865030429406
+n=18  mean True  variance True  kappa3 True  n^2 kappa3 = 3.510571694203893
+n=19  mean True  variance True  kappa3 True  n^2 kappa3 = 3.513905922094506
+n=20  mean True  variance True  kappa3 True  n^2 kappa3 = 3.516922351611842
+n=21  mean True  variance True  kappa3 True  n^2 kappa3 = 3.519665236179405
+n=22  mean True  variance True  kappa3 True  n^2 kappa3 = 3.522170836817101
+n=23  mean True  variance True  kappa3 True  n^2 kappa3 = 3.524469174272828
+n=24  mean True  variance True  kappa3 True  n^2 kappa3 = 3.526585334331121
+n=25  mean True  variance True  kappa3 True  n^2 kappa3 = 3.528540454981406
+n=26  mean True  variance True  kappa3 True  n^2 kappa3 = 3.530352483172863
+n=27  mean True  variance True  kappa3 True  n^2 kappa3 = 3.532036762098633
+n=28  mean True  variance True  kappa3 True  n^2 kappa3 = 3.533606492075204
+n=29  mean True  variance True  kappa3 True  n^2 kappa3 = 3.535073095927365
+n=30  mean True  variance True  kappa3 True  n^2 kappa3 = 3.536446511382704
+n = 1..30: mean, variance and third cumulant agree exactly: all passed

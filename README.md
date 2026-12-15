@@ -1,6 +1,6 @@
-# Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, and Every Size in Elongated Rectangles
+# Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles, and the Third Cumulant of the Square Assignment Cost
 
-Tohid Atashbar. Version v1.6, 15 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.7, 15 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 1.6: https://doi.org/10.5281/zenodo.25252205 . Version 1.5: https://doi.org/10.5281/zenodo.25250928 . Version 1.3: https://doi.org/10.5281/zenodo.25250244 . Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
 
@@ -52,17 +52,28 @@ Cauchy estimate carries the log-convexity of the unperturbed coefficients over t
 perturbation is bounded by expanding it in powers of 1/max(m, n), with coefficients written in a Newton basis
 on the rows of the recurrence; this gives a threshold that is polynomial in k.
 
+Version 1.7 adds a result on a different question about the same cumulants. For the minimum cost C_n of a perfect
+matching in an n by n matrix, n^2 kappa_3(C_n) converges to
+24 zeta(2) - 48 zeta(3) + 18 zeta(4) + 48 zeta(5) - 24 zeta(2) zeta(3) = 3.5787..., with a remainder of order
+n^(-13/6) (1 + log n)^4 in kappa_3(C_n) itself. Wästlund predicted this constant in Section 1.4 of arXiv:2602.07563
+from a preliminary calculation; the paper gives a proof with a remainder. The proof is in the text; the programs check
+its finite formula and its integrals and tabulate the remainder.
+
 Limits. All rectangles are covered only for k <= 3 and k = 7, 8, 9. For every other size the inequality is proved
 only above the threshold 10^9 k^8, which is explicit and polynomial in k but very large; below
 it nothing is asserted for k = 4, 5, 6 or k >= 10. The zero-free disks for
 k = 7, 8, 9 were reported earlier by others (references in the paper). The result concerns an
 unnumbered observation; the conjecture of that paper on positivity of the cumulants is not addressed. The
 counterexample itself is already implicit in the coefficients printed there, and the transforms used are known;
-no priority is claimed. The certificates are programs, not formal proofs, and for k = 7, 8 and 9 each region is covered by a
-single interval certificate.
+no priority is claimed. The certificates are programs, not formal proofs, and for k = 7, 8 and 9 the
+rectangles with n >= 64 are covered by a single interval certificate (two separate regions for k = 9), not by two
+separately written ones. The exponent of the remainder for the third cumulant is not sharp, and the
+result gives no rate of convergence in distribution.
 
 ## Versions
 
+- v1.7 (15 December 2026): adds the third cumulant of the square assignment cost (Theorem 4, new Section 9, three
+  programs).
 - v1.6 (15 December 2026): adds matching size nine (Theorem 2 now for k = 7, 8 and 9, new Section 7, eight
   programs).
 - v1.5 (15 December 2026): the threshold for every size is now polynomial, 10^9 k^8 in place of

@@ -2,21 +2,21 @@
 \usepackage[margin=1.03in]{geometry}
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
-\usepackage[hidelinks,hyperfootnotes=false,pdftitle={Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, and Every Size in Elongated Rectangles},pdfauthor={Tohid Atashbar}]{hyperref}
+\usepackage[hidelinks,hyperfootnotes=false,pdftitle={Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles, and the Third Cumulant of the Square Assignment Cost},pdfauthor={Tohid Atashbar}]{hyperref}
 \setlength{\emergencystretch}{3em}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
 \newtheorem{proposition}{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\PP}{\mathbb P}
-\title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings\\[6pt] \large Sizes up to Three, Sizes Seven to Nine, and Every Size in Elongated Rectangles}
+\title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings\\[6pt] \large Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles,\\ and the Third Cumulant of the Square Assignment Cost}
 \author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
 represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version 1.6, 15 December 2026}
+\date{Version 1.7, 15 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$, $k=8$ or $k=9$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. For $k=7$ the same scheme is carried out with a numerator of degree $21$: a nested expansion against Janson's comparison numerator gives the zero separation, exact Schur--Cohn and Newton-sum computations cover the $1{,}711$ rectangles with $7\le m\le n\le64$, and a directed-rounding interval cover handles $n\ge64$. For $k=8$ the numerator has degree $28$ and the same steps go through. For $k=9$ the numerator has degree $36$ and some of its zeros lie close to the smallest pole, so that the comparison used for the smaller sizes no longer gives the high orders; these are obtained from certified counts of the zeros inside circles, which locate the real zeros nearest to the unit circle, and from a bound in which those zeros are absorbed into the poles of modulus one. For every $k\ge2$ we prove the same strict inequality, without computer assistance, for all rectangles with $\max(m,n)\ge10^{9}k^{8}$: there the transform is a small analytic perturbation of an explicit product of $k$ pole factors. For $k=4,5,6$ and $k\ge10$ the rectangles below this threshold are not treated. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness; for $k=7$, $8$ and $9$ the location of the zeros used in the proof gives a zero-free closed disk of radius $mn/k$, as reported earlier by others.
+Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$, $k=8$ or $k=9$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. For $k=7$ the same scheme is carried out with a numerator of degree $21$: a nested expansion against Janson's comparison numerator gives the zero separation, exact Schur--Cohn and Newton-sum computations cover the $1{,}711$ rectangles with $7\le m\le n\le64$, and a directed-rounding interval cover handles $n\ge64$. For $k=8$ the numerator has degree $28$ and the same steps go through. For $k=9$ the numerator has degree $36$ and some of its zeros lie close to the smallest pole, so that the comparison used for the smaller sizes no longer gives the high orders; these are obtained from certified counts of the zeros inside circles, which locate the real zeros nearest to the unit circle, and from a bound in which those zeros are absorbed into the poles of modulus one. For every $k\ge2$ we prove the same strict inequality, without computer assistance, for all rectangles with $\max(m,n)\ge10^{9}k^{8}$: there the transform is a small analytic perturbation of an explicit product of $k$ pole factors. For $k=4,5,6$ and $k\ge10$ the rectangles below this threshold are not treated. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness; for $k=7$, $8$ and $9$ the location of the zeros used in the proof gives a zero-free closed disk of radius $mn/k$, as reported earlier by others. For the perfect matching of an $n\times n$ matrix, with cost $C_n$, we also prove that $n^2\kappa_3(C_n)$ converges to the constant $24\zeta(2)-48\zeta(3)+18\zeta(4)+48\zeta(5)-24\zeta(2)\zeta(3)=3.5787\ldots$ that W\"astlund predicted from a preliminary calculation, with an explicit rate for the remainder.
 \end{abstract}
 
 \section{Statement and related work}
@@ -53,8 +53,10 @@ then $a_p^2<a_{p-1}a_{p+1}$ for all integers $p\ge2$. The proof is analytic and 
 
 Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, and Theorem~\ref{thm:allk} in Section~\ref{sec:allk}. Theorem~\ref{thm:allk} covers every matching size, but only rectangles in which one side is very long compared with $k$; the threshold is explicit and polynomial in $k$, and its constants are not optimized. For $k=4,5,6$ and $k\ge10$ the rectangles below the threshold are not treated.
 
+Section~\ref{sec:cum3} treats a different question about the same cumulants. For the square case $k=m=n$ it proves the asymptotic value of the third cumulant, with a remainder (Theorem~\ref{thm:cum3}). The value itself was predicted in \cite[\S1.4]{W26}.
+
 \paragraph{Earlier work.}
-Coppersmith and Sorkin \cite{CS99} studied exact finite expectations for rectangular partial assignments. Aldous \cite{A01} established the $\zeta(2)$ asymptotic assignment limit. Linusson and W\"astlund \cite{LW04} and Nair, Prabhakar and Sharma \cite{NPS05} independently proved finite expectation formulas in the exponential model. Alm and Sorkin \cite{AS02} computed Laplace transforms for small matching sizes, including $k\le4$ with general admissible rectangular dimensions. The distributional transforms used here are not claimed as new. W\"astlund \cite{W26} provides a general triangular recurrence and rational representation for the moment generating function; his \S4.3 recalls the comparison functions $J_{k,m,n}$ suggested by Svante Janson, as reported by Alm and Sorkin; these agree with $F_{k,m,n}$ for $k\le2$ but not for $k=3$, where W\"astlund compares the zeros of $F_{3,m,n}$ with those of $J_{3,m,n}$.
+Coppersmith and Sorkin \cite{CS99} studied exact finite expectations for rectangular partial assignments. Aldous \cite{A01} established the $\zeta(2)$ asymptotic assignment limit. Linusson and W\"astlund \cite{LW04} and Nair, Prabhakar and Sharma \cite{NPS05} independently proved finite expectation formulas in the exponential model. W\"astlund \cite{W05} expressed every moment as an expectation over an urn process and proved the asymptotic value of the variance in the square case. Alm and Sorkin \cite{AS02} computed Laplace transforms for small matching sizes, including $k\le4$ with general admissible rectangular dimensions. The distributional transforms used here are not claimed as new. W\"astlund \cite{W26} provides a general triangular recurrence and rational representation for the moment generating function; his \S4.3 recalls the comparison functions $J_{k,m,n}$ suggested by Svante Janson, as reported by Alm and Sorkin; these agree with $F_{k,m,n}$ for $k\le2$ but not for $k=3$, where W\"astlund compares the zeros of $F_{3,m,n}$ with those of $J_{3,m,n}$.
 
 \paragraph{Recent related work and scope.}
 The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. A public result note of September 2026 \cite{AHT26} treats the zero-free disk for $k=4$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks of radius $mn/k$ for $k=4,5$, and of the smaller radius $mn/(5k^2)$ for every $k$, and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. Public research notes of December 2026 \cite{TM26} contain results close to ours. A note of 8 December observes that the log-concavity suggestion already fails on the $1\times1$ board, and shows that on each fixed rectangle with $k\le3$ the strict inequality $a_p^2<a_{p-1}a_{p+1}$ holds at all sufficiently large orders; Theorem~\ref{thm:main} gives it at every order $p\ge2$. The same repository contains a proof, dated 3 December and quoted in these notes, of positivity of all cumulants when $\max(m,n)\ge1024k^4$, and the notes give zero-free closed disks of radius $mn/k$, and slightly larger apart from one boundary zero on the square, for several sizes, among them $k=7,8,9$; see the remarks at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}. In these notes we have found no statement of the inequality at every order for $k=2,3$, for $k=7,8,9$, or in the range of Theorem~\ref{thm:allk}. No priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
@@ -594,24 +596,543 @@ The resulting inequality $p^2\sigma_{p-1}\sigma_{p+1}>(p^2-1)\sigma_p^2$ is $\ga
 
 \paragraph{Size of the threshold.} The threshold $10^{9}k^{8}$ is polynomial in $k$; no attempt was made to optimize its constants. Versions 1.3 and 1.4 of this paper proved the same statement under the hypothesis $\max(m,n)\ge5000\,k^4\,144^k$, by bounding the weights of the recurrence cell by cell. That threshold is smaller than the present one only for $k=2$ and $k=3$, where Theorem~\ref{thm:main} covers every rectangle.
 
+\section{The third cumulant of the square assignment cost}\label{sec:cum3}
+In this section $k=m=n$, and the cost $C_{n,n,n}$ of a minimum perfect matching in an $n\times n$ matrix of independent unit-rate exponential costs is written $C_n$. The letters $A,B,D,E,F,H,I,K,L,M,P,Q,R,S,T,U,V$ and the constant $c_0$ (an absolute constant, possibly different at each occurrence) have their local meaning in this section only. We write $\zeta(s,t)=\sum_{m>j\ge1}m^{-s}j^{-t}$ for $s\ge2$, $t\ge1$.
+
+\begin{theorem}\label{thm:cum3}
+As $n\to\infty$,
+\[
+ \kappa_3(C_n)=\frac{K}{n^2}+O\!\left(n^{-13/6}(1+\log n)^4\right),\qquad
+ K=24\zeta(2)-48\zeta(3)+18\zeta(4)+48\zeta(5)-24\zeta(2)\zeta(3).
+\]
+Numerically $K=3.5787322992440458506\ldots$
+\end{theorem}
+
+The coefficient $K$ was predicted by W\"astlund in \cite[\S1.4]{W26}, where the formula is presented as the outcome of a preliminary calculation that agrees well with exact values for small $n$ and that still has to be confirmed, because some supposedly minor terms were discarded without estimates. The contribution of this section is a proof with an explicit remainder. W\"astlund also proved \cite[Theorem~7.1]{W05} that $\operatorname{Var}C_n=(4\zeta(2)-4\zeta(3))/n+O(n^{-2})$. Together with Theorem~\ref{thm:cum3} this gives the skewness
+\[
+ \frac{\kappa_3(C_n)}{\kappa_2(C_n)^{3/2}}
+ =\frac{K}{(4\zeta(2)-4\zeta(3))^{3/2}}\,n^{-1/2}+O\!\left(n^{-2/3}(1+\log n)^4\right).
+\]
+A rate for the third cumulant is not a rate of convergence in distribution.
+
+The proof has three parts. Subsections~\ref{ss:urn}--\ref{ss:sums} reduce $\kappa_3(C_n)$ exactly to finite harmonic sums. Subsections~\ref{ss:bounds}--\ref{ss:limits} identify their limits with an error bound. Subsection~\ref{ss:eval} evaluates the limits.
+
+\subsection{The urn identity}\label{ss:urn}
+We use the setting of \cite[\S5]{W05} with all weights equal to one. There are two urns, each containing $n$ balls. Every ball is drawn at an independent exponential time of rate one, and the two urns are independent. For a point $p=(x,y)$ of the positive quadrant, let $c(p)$ be the number of balls drawn from the first urn in $[0,x]$ plus the number drawn from the second urn in $[0,y]$, and put
+\[
+ d(p)=n-1-c(p).
+\]
+Let $r\ge1$, and let $p_i=(x_i,y_i)$, $1\le i\le r$, be auxiliary points carrying Lebesgue measure on the positive quadrant. For an event concerning the urn process and the auxiliary points, $\E^*$ denotes the expected value, over the urn process, of the $2r$-dimensional Lebesgue measure of the set of auxiliary points for which the event holds. Let $r_i$ be the rank of $x_i$ among the $n$ draw times of the first urn together with $x_1,\dots,x_r$, and let $s_i$ be the rank of $y_i$ in the same sense for the second urn (ties have measure zero). Theorem~5.2 of \cite{W05}, printed on p.~12 there, states, in this case,
+\begin{equation}\label{eq:urn}
+ \E C_n^{\,r}=\E^*\bigl(r_i+s_i\le n+r\ \text{for}\ i=1,\dots,r\bigr).
+\end{equation}
+The number of auxiliary points is written $N$ in \cite{W05}; we write $r$, and keep $N$ for $n+1$ below.
+
+Write $q\prec p$ if both coordinates of $q$ are smaller than those of $p$. For the point $p_i$, let $D_i$ be the number of other auxiliary points $q$ with $q\prec p_i$, let $U_i$ be the number with $p_i\prec q$, and let $I_i=r-1-D_i-U_i$ be the number of the remaining ones, which are incomparable with $p_i$ (up to a null set). Then $r_i=1+c_x(x_i)+\#\{j\ne i:x_j<x_i\}$, where $c_x$ counts draws of the first urn, and similarly for $s_i$. A point $q\prec p_i$ is counted in both coordinate counts, an incomparable point in exactly one, and a point $q\succ p_i$ in neither. Hence
+\[
+ r_i+s_i=2+c(p_i)+2D_i+I_i=2+c(p_i)+(r-1)+D_i-U_i,
+\]
+and the condition in \eqref{eq:urn} for the point $p_i$ is
+\begin{equation}\label{eq:rank}
+ D_i-U_i\le d(p_i).
+\end{equation}
+
+Let $S=\{p:d(p)\ge0\}$ and $A=|S|$. The function $d$ is nonincreasing in each coordinate, so $S$ is a down-set: if $p\in S$ and $q\prec p$, then $q\in S$.
+
+\begin{lemma}\label{lem:inS}
+If some auxiliary point lies outside $S$, then \eqref{eq:rank} fails for some $i$.
+\end{lemma}
+\begin{proof}
+Let $d(p_i)<0$. Among the auxiliary points that weakly dominate $p_i$ (both coordinates at least those of $p_i$), including $p_i$ itself, choose one, $p_m$, that is maximal for $\prec$. Then $U_m=0$, because a point dominating $p_m$ would also weakly dominate $p_i$. Also $D_m\ge0$, and $d(p_m)\le d(p_i)<0$ by monotonicity. So \eqref{eq:rank} fails at $p_m$.
+\end{proof}
+
+\subsection{The first three moments}\label{ss:moments}
+For $r=1$, \eqref{eq:rank} reads $d(p_1)\ge0$, so $\E C_n=\E A$, which is \cite[Theorem~2.1]{W05}.
+
+For $r=2$, Lemma~\ref{lem:inS} restricts both points to $S$. If they are incomparable, both sides of \eqref{eq:rank} vanish and both conditions hold. If $q\prec p$, then $q$ has $D-U=-1$ and passes, while $p$ has $D-U=1$ and fails exactly when $d(p)=0$. For $p$ with $d(p)=0$, the points $q\prec p$ form the rectangle $[0,x_p]\times[0,y_p]$, which lies in $S$. With
+\[
+ B=\int_{d(p)=0}x_py_p\,dp
+\]
+and two choices of the label of the upper point, we get $\E C_n^2=\E(A^2-2B)$.
+
+For $r=3$, all three points lie in $S$ by Lemma~\ref{lem:inS}. Call an ordered pair $(i,j)$ of labels \emph{bad} if $p_j\prec p_i$ and $d(p_i)=0$. For a labelled triple in $S^3$ put
+\[
+ \chi=\mathbf 1[\eqref{eq:rank}\text{ holds for }i=1,2,3]-1+\#\{\text{bad pairs}\},
+ \qquad T=\int_{S^3}\chi .
+\]
+For each of the $6$ ordered pairs $(i,j)$ the integral over $S^3$ of the indicator that $(i,j)$ is bad equals $AB$: the third point ranges over $S$, and $p_j$ ranges over the rectangle below $p_i$. Hence
+\[
+ \E^*\bigl(\eqref{eq:rank}\text{ for }i=1,2,3\bigr)=\E\bigl(A^3-6AB+T\bigr).
+\]
+We compute $\chi$ for each dominance order of three points, up to null sets. Two comparabilities with a common point $q$ in the middle ($o\prec q\prec p$) force the third one, by transitivity. So the possible orders are: an antichain; a single comparable pair; a top fork, in which $p$ dominates $q$ and $o$ and these are incomparable; a bottom fork, in which $p$ and $q$ are incomparable and both dominate $o$; and a chain $o\prec q\prec p$. The values of $D-U$ and $\chi$ are as follows. Recall that $d(q)\ge d(p)$ whenever $q\prec p$.
+\begin{itemize}
+\item Antichain: $D-U=0$ for all three points, all conditions hold, there are no bad pairs, and $\chi=0$.
+\item One pair $q\prec p$, with $o$ incomparable to both: $D-U$ equals $1,-1,0$ for $p,q,o$. The triple is feasible iff $d(p)\ge1$, and there are $[d(p)=0]$ bad pairs, so $\chi=0$.
+\item Top fork: $D-U$ equals $2$ at $p$ and $-1$ at $q$ and $o$. The triple is feasible iff $d(p)\ge2$, and there are $2[d(p)=0]$ bad pairs. So $\chi=1$ if $d(p)=0$, $\chi=-1$ if $d(p)=1$, and $\chi=0$ otherwise.
+\item Bottom fork: $D-U$ equals $1$ at $p$ and $q$, and $-2$ at $o$. The triple is feasible iff $d(p),d(q)\ge1$, and there are $[d(p)=0]+[d(q)=0]$ bad pairs. So $\chi=1$ if $d(p)=d(q)=0$, and $\chi=0$ otherwise.
+\item Chain $o\prec q\prec p$: $D-U$ equals $2,0,-2$ for $p,q,o$. The triple is feasible iff $d(p)\ge2$, and the bad pairs are $(p,q)$ and $(p,o)$ if $d(p)=0$, and $(q,o)$ if $d(q)=0$. Hence $\chi=1+[d(q)=0]$ if $d(p)=0$. If $d(p)=1$, then $\chi=-1$, because $d(q)\ge1$. Otherwise $\chi=0$.
+\end{itemize}
+Thus $\chi$ is the sum of three contributions:
+\begin{itemize}
+\item $[d(p)=0]-[d(p)=1]$ for a point $p$ dominating both others (top fork or chain);
+\item $[d(p)=d(q)=0]$ for the upper two points $q\prec p$ of a chain;
+\item $[d(p)=d(q)=0]$ for the two maxima of a bottom fork.
+\end{itemize}
+Now integrate over labelled triples. In the first contribution there are $3$ choices of the label of the top point, and the other two points range independently over the rectangle below it, of measure $(x_py_p)^2$. In the second there are $3!=6$ assignments of the labels to top, middle and bottom, and the bottom point ranges over a rectangle of measure $x_qy_q$. In the third there are $3$ choices of the bottom label; the other two labels give the ordered pair $(p,q)$, and the bottom point ranges over $[0,\min(x_p,x_q)]\times[0,\min(y_p,y_q)]$. Therefore
+\begin{equation}\label{eq:T}
+ \begin{split}
+ T={}&3\Bigl(\int_{d(p)=0}-\int_{d(p)=1}\Bigr)(x_py_p)^2\,dp
+    +6\int_{\substack{d(p)=d(q)=0\\ q\prec p}} x_qy_q\,dp\,dq\\
+   &+3\int_{\substack{d(p)=d(q)=0\\ p,q\ \text{incomparable}}}
+           \min(x_p,x_q)\min(y_p,y_q)\,dp\,dq ,
+ \end{split}
+\end{equation}
+and $\E C_n^3=\E(A^3-6AB+T)$. Since $\kappa_3=\E C^3-3\E C\,\E C^2+2(\E C)^3$,
+\begin{equation}\label{eq:conn3}
+ \kappa_3(C_n)=\kappa_3(A)-6\operatorname{Cov}(A,B)+\E T,
+ \qquad
+ \operatorname{Var}C_n=\operatorname{Var}A-2\E B .
+\end{equation}
+
+\subsection{Exact finite sums}\label{ss:sums}
+Put $N=n+1$. For $1\le a\le n$, let $X_a$ be the time between the $(n-a)$-th and the $(n-a+1)$-th draw from the first urn (the $0$-th draw is at time $0$). While $a$ balls remain, the next draw comes at rate $a$, so the $X_a$ are independent with $X_a\sim\mathrm{Exp}(a)$. Define $Y_b$ in the same way for the second urn. The $x$-interval on which exactly $n-a$ balls of the first urn have been drawn is the \emph{cell} $[\tau_a,\tau_a+X_a)$, where $\tau_a=\sum_{u>a}X_u$. A point of the product of cell $a$ and cell $b$ has $d=n-1-(n-a)-(n-b)=a+b-N$. So $S$ is the union of these products over $a+b\ge N$, the set $\{d=0\}$ is the union over $a+b=N$, and $\{d=1\}$ is the union over $a+b=N+1$, $2\le a,b\le n$. Write
+\[
+ H_a=\sum_{u=a}^{n}\frac1u,\qquad Q_a=\sum_{u=a}^{n}\frac1{u^2},
+ \qquad U_a=H_{N-a},\qquad V_a=Q_{N-a},
+\]
+with the empty sums $H_N=Q_N=0$. We use $\E X_a=1/a$, and $\xi_a=X_a-1/a$ has $\E\xi_a^2=a^{-2}$ and $\E\xi_a^3=2a^{-3}$.
+
+\paragraph{The third cumulant of the area.}
+We have $A=\sum_{a+b\ge N}X_aY_b$. With $\eta_b=Y_b-1/b$, the identity $X_aY_b-\frac1{ab}=\frac{\xi_a}b+\frac{\eta_b}a+\xi_a\eta_b$ gives
+\[
+ A-\E A=L_X+L_Y+\Pi,\qquad L_X=\sum_aU_a\xi_a,\quad L_Y=\sum_bU_b\eta_b,\quad \Pi=\sum_{a+b\ge N}\xi_a\eta_b,
+\]
+since $\sum_{b\ge N-a}1/b=U_a$. In the expansion of $\E(L_X+L_Y+\Pi)^3$, every term containing exactly one centered variable of an axis vanishes. This removes $L_X^2L_Y$, $L_XL_Y^2$, $L_X^2\Pi$ and $L_Y^2\Pi$. The remaining terms are as follows:
+\begin{itemize}
+\item $\E L_X^3+\E L_Y^3=4\sum_aU_a^3/a^3$;
+\item $\E \Pi^3=4\sum_{a+b\ge N}a^{-3}b^{-3}$, since all three indices must agree on each axis;
+\item $6\E L_XL_Y\Pi=6\sum_{a+b\ge N}U_aU_b\,a^{-2}b^{-2}$;
+\item $3\E L_X\Pi^2+3\E L_Y\Pi^2=12\sum_aU_aV_a/a^3$. Indeed $3\E L_X\Pi^2=3\sum_aU_a\cdot2a^{-3}\sum_{b\ge N-a}b^{-2}$, and the term with $L_Y$ is the same by symmetry.
+\end{itemize}
+Hence
+\begin{equation}\label{eq:k3A}
+ \kappa_3(A)=4\sum_a\frac{U_a^3}{a^3}
+ +4\sum_{a+b\ge N}\frac1{a^3b^3}
+ +6\sum_{a+b\ge N}\frac{U_a U_b}{a^2b^2}
+ +12\sum_a\frac{U_a V_a}{a^3}.
+\end{equation}
+
+\paragraph{The covariance.}
+We have $B=\sum_{a+b=N}B^x_aB^y_b$ with $B^x_a=\int_{\tau_a}^{\tau_a+X_a}x\,dx=\tau_aX_a+X_a^2/2$, and $\E B^x_a=H_{a+1}/a+1/a^2=H_a/a$. Let $\gamma_{u,a}=\operatorname{Cov}(X_u,B^x_a)$.
+\begin{itemize}
+\item If $u<a$, then $X_u$ is independent of $\tau_a$ and $X_a$, so $\gamma_{u,a}=0$.
+\item If $u>a$, then $\gamma_{u,a}=\E X_a\operatorname{Var}X_u=1/(au^2)$.
+\item If $u=a$, then $\gamma_{a,a}=\E \tau_a\operatorname{Var}X_a+\frac12(\E X_a^3-\E X_a\E X_a^2)=H_{a+1}/a^2+2/a^3=(H_a+1/a)/a^2$.
+\end{itemize}
+For independent pairs $(P,R)$ and $(P',R')$,
+\[
+ \operatorname{Cov}(PP',RR')=\operatorname{Cov}(P,R)\,\E P'\,\E R'+\E P\,\E R\,\operatorname{Cov}(P',R')+\operatorname{Cov}(P,R)\operatorname{Cov}(P',R').
+\] Apply this to $X_uY_v$ and $B^x_aB^y_b$, sum over $u+v\ge N$ and $a+b=N$, and use $\sum_{v\ge N-u}1/v=U_u$. The first two products give equal sums after exchanging the axes. The third is supported on $u\ge a$, $v\ge b$, where $u+v\ge N$ holds automatically. With $\Gamma_a=\sum_{u\ge a}\gamma_{u,a}=(H_a+1/a)/a^2+Q_{a+1}/a$,
+\begin{equation}\label{eq:cov}
+ \operatorname{Cov}(A,B)
+ =2\sum_{a+b=N}\frac{H_b}{b}\sum_{u\ge a}\gamma_{u,a}U_u
+    +\sum_{a+b=N}\Gamma_a\Gamma_b .
+\end{equation}
+
+\paragraph{The correction term.}
+We have $\E\int_{\tau_a}^{\tau_a+X_a}x^2\,dx=\E(\tau_a^2X_a+\tau_aX_a^2+X_a^3/3)$, and $\E \tau_a^2=Q_{a+1}+H_{a+1}^2$. So this equals $(Q_{a+1}+H_{a+1}^2)/a+2H_{a+1}/a^2+2/a^3=d_a$, where
+\[
+ d_a=\frac{H_a^2+Q_a}{a}\quad(1\le a\le n),\qquad d_N=0,\qquad M_h=\sum_{\substack{a+b=N+h\\1\le a,b\le n}}d_ad_b .
+\]
+By independence of the axes, the expected first term of \eqref{eq:T} is $3(M_0-M_1)$.
+
+For the other two terms, note that cell $a'$ lies to the left of cell $a$ when $a'>a$. If $q\prec p$ and $d(p)=d(q)=0$, with $p$ in cells $(a,b)$ and $q$ in cells $(a',b')$, then $a'\ge a$, $b'\ge b$ and $a+b=a'+b'$, so both points are in the same pair of cells. For one axis, the ordered integral of the smaller coordinate over two points of cell $a$ is
+\[
+ \int_{\tau_a}^{\tau_a+X_a}\!\int_{\tau_a}^{x'}x\,dx\,dx'=\tfrac12\tau_aX_a^2+\tfrac16X_a^3,
+\]
+with mean $H_{a+1}/a^2+1/a^3=H_a/a^2$. So the second term of \eqref{eq:T} has mean $6\sum_{a+b=N}H_aH_b/(a^2b^2)$.
+
+In the third term there are two cases:
+\begin{itemize}
+\item \emph{Two incomparable points in the same pair of cells.} The two orientations each give the product of two one-axis ordered integrals of this kind, so these contribute $3\cdot2\sum_{a+b=N}H_aH_b/(a^2b^2)$.
+\item \emph{Points in different pairs of cells,} $p$ in $(a,b)$ and $q$ in $(a',b')$ with $a<a'$, hence $b>b'$. Such points are always incomparable, $\min x=x_q$ lies in cell $a'$, and $\min y=y_p$ lies in cell $b$. The integral is $X_aB^x_{a'}\cdot Y_{b'}B^y_b$. Here $X_a$ is independent of $B^x_{a'}$, which depends only on $X_u$ with $u\ge a'$, and $Y_{b'}$ is independent of $B^y_b$. Both orderings of the labels occur, so these contribute $3\cdot2\sum_{a<a'}H_{a'}H_b/(aa'bb')$.
+\end{itemize}
+Altogether, with $a+b=a'+b'=N$ in all sums,
+\begin{equation}\label{eq:ET}
+ \E T=3(M_0-M_1)+12\sum_{a+b=N}\frac{H_aH_b}{a^2b^2}
+ +6\sum_{a<a'}\frac{H_{a'}H_b}{a'\,b\,a\,b'} .
+\end{equation}
+The identities \eqref{eq:conn3}--\eqref{eq:ET} were compared in exact rational arithmetic by the program \texttt{cum3\_exact.py} with the cumulants obtained from the recurrence \cite[Eq.~(41)]{W26}. They agree, for the mean, the variance and the third cumulant, for every $n\le30$. For example, $\kappa_3(C_2)=23/32$ and $\kappa_3(C_3)=8185/23328$.
+
+\subsection{Elementary bounds and negligible terms}\label{ss:bounds}
+Put $x=a/N$, $L(x)=-\log(1-x)$, $\ell(x)=-\log x$ and $\Lambda=1+\log N$. Comparing the decreasing summands with integrals gives, for $1\le a\le n$,
+\begin{equation}\label{eq:hb}
+ \begin{gathered}
+ 0\le H_a-\ell(x)\le\frac1a,\qquad 0\le U_a-L(x)\le\frac1{N-a},\qquad
+ H_a,\ U_a\le\Lambda,\\
+ H_a\le\frac{N-a}{a}=\frac{1-x}{x},\qquad U_a\le\frac{a}{N-a}=\frac x{1-x},\qquad
+ Q_a\le\min\Bigl(\frac{N-a}{a^2},\frac2a\Bigr).
+ \end{gathered}
+\end{equation}
+For instance, $H_a\ge\int_a^N du/u=\ell(x)$ and $H_a\le1/a+\int_a^n du/u$. The bound $H_a\le(N-a)/a$ holds because $H_a$ has $N-a$ terms, each at most $1/a$. As consequences,
+\begin{equation}\label{eq:hb2}
+ \frac{U_a}{x}\le\min\Bigl(\frac1{1-x},2\Lambda\Bigr),\qquad
+ \frac{U_a}{x(1-x)}\le\min\Bigl(\frac1{(1-x)^2},\frac{2\Lambda}{1-x}\Bigr)\ \text{ for } x\ge\tfrac12,
+\end{equation}
+and in particular $U_a/(x(1-x))\le4$ for $x\le\frac12$. The functions $L$ and $\ell$ satisfy the same bounds: $L(x)\le x/(1-x)$ and $\ell(x)\le(1-x)/x$.
+
+\begin{lemma}\label{lem:negl}
+The following four sums are each at most $c_0\Lambda^2N^{-3}$:
+\[
+ \sum_{a+b\ge N}\frac1{a^3b^3},\qquad \sum_a\frac{U_aV_a}{a^3},\qquad \sum_{a+b=N}\Gamma_a\Gamma_b,\qquad \sum_{a+b=N}\frac{H_aH_b}{a^2b^2}.
+\]
+\end{lemma}
+\begin{proof}
+\emph{First sum.} In a term with $a\le b$ we have $b\ge N/2$, and for fixed $a$ there are at most $a$ such $b$. So the sum is at most $2\sum_a a\cdot a^{-3}(2/N)^3\le16\zeta(2)N^{-3}$.
+
+\emph{Second sum.} For $a\le N/2$, put $b=N-a\ge N/2$. Then $U_a\le a/b\le2a/N$ and $V_a=Q_b\le a/b^2\le4a/N^2$, so the term is at most $8/(aN^3)$. For $a>N/2$, use $U_a\le\Lambda$, $V_a\le2/b$ and $a^3\ge N^3/8$; the term is at most $16\Lambda/(bN^3)$. Summing gives at most $24\Lambda^2N^{-3}$.
+
+\emph{Third and fourth sums.} Both are symmetric under $a\leftrightarrow b$, so it suffices to sum over $a\le N/2$, where $b\ge N/2$. There $\Gamma_a\le(\Lambda+1)/a^2+1/a^2\le3\Lambda/a^2$. By \eqref{eq:hb}, $H_b\le a/b$ and $Q_{b+1}\le a/b^2$, so $\Gamma_b\le(2a+1)/b^3\le24a/N^3$. Hence $\Gamma_a\Gamma_b\le72\Lambda/(aN^3)$, and likewise $H_aH_b/(a^2b^2)\le\Lambda(2a/N)(4/N^2)/a^2=8\Lambda/(aN^3)$. Summing over $a$ gives at most $c_0\Lambda^2N^{-3}$.
+\end{proof}
+
+\paragraph{The layer difference.}
+Since $d_N=0$, the substitution $b\mapsto b+1$ gives $M_1=\sum_{a+b=N}d_ad_{b+1}$, so
+\[
+ M_0-M_1=\sum_{a+b=N}d_a\,\delta_b,\qquad
+ \delta_b=d_b-d_{b+1}
+ =\frac{H_{b+1}^2+Q_{b+1}}{b(b+1)}+\frac{2H_{b+1}}{b^2}+\frac2{b^3}\ \ge0 .
+\]
+This follows from $H_b=H_{b+1}+1/b$ and $Q_b=Q_{b+1}+1/b^2$; at $b=n$ it gives $\delta_n=2/n^3=d_n$.
+
+\begin{lemma}\label{lem:layer}
+For $a+b=N$ and $x=a/N$, $0\le N^3d_a\delta_b\le168\Lambda^2$.
+\end{lemma}
+\begin{proof}
+Suppose first that $x\le\frac12$, so $b\ge N/2$. By \eqref{eq:hb}, $H_{b+1}\le a/b\le2x$ and $Q_{b+1}\le a/b^2\le4x/N$. Using $1/N\le x\le\frac12$,
+\[
+ N^2\delta_b\le4\bigl(4x^2+4x/N+4x\bigr)+16/N\le56x .
+\]
+Also $Nd_a=(H_a^2+Q_a)/x\le(\Lambda^2+2)/x\le3\Lambda^2/x$. The product is at most $168\Lambda^2$.
+
+Suppose now that $x\ge\frac12$. Then $H_a\le(1-x)/x\le2(1-x)$, and $Q_a\le(N-a)/a^2\le4(1-x)/N\le4(1-x)^2$, since $1-x=b/N\ge1/N$. So $Nd_a\le16(1-x)^2$. On the other side, $H_{b+1}\le\Lambda$ and $Q_{b+1}\le2$, and $N/b=(1-x)^{-1}$, so $N^2\delta_b\le(\Lambda^2+2+2\Lambda+2)(1-x)^{-2}\le7\Lambda^2(1-x)^{-2}$. The product is at most $112\Lambda^2$.
+\end{proof}
+
+\paragraph{The six retained sums.}
+Multiply \eqref{eq:conn3} by $N^2$ and insert \eqref{eq:k3A}, \eqref{eq:cov} and \eqref{eq:ET}. Split $\gamma_{u,a}$ into its diagonal part $u=a$ and the part $u>a$, use $H_{N-a}=U_a$, and write $x=a/N$, $y=b/N$, $z=u/N$ or $z=a'/N$. Then
+\begin{equation}\label{eq:six}
+ N^2\kappa_3(C_n)=S_1+S_2-6S_3-6S_4+S_5+S_6+E_N,\qquad |E_N|\le c_0\Lambda^2/N,
+\end{equation}
+where $E_N$ collects the four sums of Lemma~\ref{lem:negl}, with their coefficients $4$, $12$, $-6$ and $12$. The six retained sums are
+\[
+ \begin{aligned}
+ S_1&=\frac1N\sum_{a=1}^nf_1(a),& f_1&=4\frac{U_a^3}{x^3},\\
+ S_2&=\frac1{N^2}\sum_{\substack{1\le a,b\le n\\a+b\ge N}}f_2(a,b),& f_2&=6\frac{U_aU_b}{x^2y^2},\\
+ S_3&=\frac1N\sum_{a=1}^nf_3(a),& f_3&=2\frac{U_a^2(H_a+1/a)}{x^2(1-x)},\\
+ S_4&=\frac1{N^2}\sum_{1\le a<u\le n}f_4(a,u),& f_4&=2\frac{U_aU_u}{x(1-x)z^2},\\
+ S_5&=\frac1N\sum_{a=1}^nf_5(a),& f_5&=3N^3d_a\delta_{N-a},\\
+ S_6&=\frac1{N^2}\sum_{1\le a<a'\le n}f_6(a,a'),& f_6&=6\frac{U_aH_{a'}}{x(1-x)z(1-z)}.
+ \end{aligned}
+\]
+For example, $N^2\cdot2\sum_a\frac{H_b}{b}\gamma_{a,a}U_a=\frac2N\sum_a\frac{U_a}{1-x}\cdot\frac{(H_a+1/a)U_a}{x^2}$ gives $S_3$, and $N^2\cdot6\frac{H_{a'}H_b}{a'bab'}=\frac6{N^2}\frac{H_{a'}U_a}{z(1-x)x(1-z)}$ gives the summand of $S_6$. The limiting integrands, on the regions $R_1=R_3=R_5=(0,1)$, $R_2=\{(x,y)\in(0,1)^2:x+y\ge1\}$ and $R_4=R_6=\{0<x<z<1\}$, are
+\[
+ \begin{gathered}
+ F_1=\frac{4L^3}{x^3},\quad F_2=\frac{6L(x)L(y)}{x^2y^2},\quad F_3=\frac{2\ell L^2}{x^2(1-x)},\\
+ F_4=\frac{2L(x)L(z)}{x(1-x)z^2},\quad F_5=\frac{3\ell^2(L^2+2L)}{x(1-x)^2},\quad F_6=\frac{6L(x)\ell(z)}{x(1-x)z(1-z)} .
+ \end{gathered}
+\]
+Each $F_j$ is obtained from $f_j$ by the following replacements:
+\begin{itemize}
+\item $H_a\to\ell(x)$ and $U_a\to L(x)$; in $f_5$ also $H_{N-a+1}\to L(x)$, since $\ell(b/N)=L(x)$;
+\item $Q_a,Q_{b+1},1/a\to0$;
+\item $N^2/(b(b+1))\to(1-x)^{-2}$ and $2N^2/b^3\to0$.
+\end{itemize}
+
+\subsection{Strips and the interior}\label{ss:riemann}
+Fix $\varepsilon$ with $1/N\le\varepsilon\le1/4$, and put $\Lambda_\varepsilon=1+|\log\varepsilon|\le\Lambda$. The \emph{interior} $R_j^\varepsilon$ is $R_j\cap[\varepsilon,1-\varepsilon]^\nu$, where $\nu\in\{1,2\}$ is the dimension. The \emph{strips} are $R_j\setminus R_j^\varepsilon$, and the lattice points of $S_j$ outside $R^\varepsilon_j$. A coordinate below $\varepsilon$ or above $1-\varepsilon$ is taken by at most $\varepsilon N$ indices.
+
+\begin{lemma}[Discrete strips]\label{lem:dstrip}
+For each $j$, the part of $S_j$ coming from lattice points outside $R_j^\varepsilon$ is at most $c_0\varepsilon\Lambda^3$.
+\end{lemma}
+\begin{proof}
+All summands are nonnegative, so it suffices to bound the contribution of each condition $x<\varepsilon$, $x>1-\varepsilon$, $y$ or $z<\varepsilon$, $y$ or $z>1-\varepsilon$ separately. The first two facts below follow from \eqref{eq:hb} and $\sum_{b\le n}1/b\le\Lambda$:
+\begin{itemize}
+\item $\sum_b U_b/y^2\le\sum_{b\le N/2}2N/b+\sum_{b>N/2}4\Lambda\le6N\Lambda$, since $U_b/y^2\le1/(y(1-y))$;
+\item $\sum_aU_a/(x(1-x))\le\sum_{a\le N/2}4+\sum_{a>N/2}2\Lambda N/(N-a)\le4N\Lambda^2$;
+\item $\sum_{a'}H_{a'}/(z(1-z))\le\sum_{a'\le N/2}2\Lambda N/a'+\sum_{a'>N/2}4\le6N\Lambda^2$, using $H_{a'}/(z(1-z))\le\min(2\Lambda/z,\,1/z^2)$ for $z\le\frac12$ and $\le1/z^2\le4$ for $z\ge\frac12$.
+\end{itemize}
+
+$S_1$: by \eqref{eq:hb2}, $f_1\le32\Lambda^3$, so the strips give at most $2\varepsilon N\cdot32\Lambda^3/N$.
+
+$S_3$: for $x\le\frac12$, $f_3\le2\cdot4\cdot2(\Lambda+1)$. For $x\ge\frac12$, use $(U_a/x)^2\le4\Lambda^2$, $H_a/(1-x)\le1/x\le2$, and $1/(a(1-x))=N/(ab)\le2$; then $f_3\le32\Lambda^2$. The strips give at most $c_0\varepsilon\Lambda^2$.
+
+$S_5$: by Lemma~\ref{lem:layer}, $f_5\le504\Lambda^2$, so the strips give at most $c_0\varepsilon\Lambda^2$.
+
+$S_2$, row $x<\varepsilon$: here $U_a/x^2\le1/(x(1-x))\le2N/a$, and the partners satisfy $N-a\le b\le n$. There are $a$ of them, each with $y\ge\frac12$ and $U_b/y^2\le4\Lambda$. The row is at most $6N^{-2}(2N/a)\,a\,4\Lambda=48\Lambda/N$, and the strip at most $48\varepsilon\Lambda$.
+
+$S_2$, row $x>1-\varepsilon$: here $U_a/x^2\le4\Lambda$, and the row is at most $6N^{-2}\cdot4\Lambda\cdot6N\Lambda$. The strip is at most $144\varepsilon\Lambda^2$.
+
+$S_2$, strips in $y$: these follow by the symmetry $a\leftrightarrow b$ of $S_2$.
+
+$S_4$, write $g(a)=U_a/(x(1-x))$ and $\varphi(u)=U_u/z^2$:
+\begin{itemize}
+\item Row $x<\varepsilon$: $g\le4$ and $\sum_u\varphi(u)\le6N\Lambda$, so the strip is at most $48\varepsilon\Lambda$.
+\item Row $x>1-\varepsilon$: $g\le2\Lambda N/b$ with $b=N-a$. There are fewer than $b$ partners $u\in(a,n]$, each with $\varphi\le4\Lambda$. The row is at most $16\Lambda^2/N$, and the strip at most $16\varepsilon\Lambda^2$.
+\item $z<\varepsilon$: this forces $x<z<\varepsilon$, which is already counted.
+\item $z>1-\varepsilon$: $\varphi\le4\Lambda$ and $\sum_ag(a)\le4N\Lambda^2$, so each such $u$ contributes at most $2N^{-2}\cdot4\Lambda\cdot4N\Lambda^2$. The strip is at most $32\varepsilon\Lambda^3$.
+\end{itemize}
+
+$S_6$, with $g$ as before and $\psi(a')=H_{a'}/(z(1-z))$:
+\begin{itemize}
+\item Row $x<\varepsilon$: $g\le4$ and $\sum \psi\le6N\Lambda^2$, so the strip is at most $144\varepsilon\Lambda^2$.
+\item Row $x>1-\varepsilon$: $g\le2\Lambda N/b$, with fewer than $b$ partners, each with $\psi\le4$. The strip is at most $48\varepsilon\Lambda$.
+\item $z<\varepsilon$: already counted.
+\item $z>1-\varepsilon$: $\psi\le4$ and $\sum g\le4N\Lambda^2$. The strip is at most $96\varepsilon\Lambda^2$.
+\end{itemize}
+\end{proof}
+
+\begin{lemma}[Integral strips]\label{lem:istrip}
+For each $j$, $\int_{R_j\setminus R_j^\varepsilon}F_j\le c_0\varepsilon\Lambda_\varepsilon^3$. In particular every $\int_{R_j}F_j$ is finite.
+\end{lemma}
+\begin{proof}
+We use the following facts, for $0<x<1$ and $0<z<1$:
+\begin{itemize}
+\item $\int_0^\varepsilon\ell^m\le m!\,\mathrm e\,\varepsilon\Lambda_\varepsilon^m$ for $m\le3$;
+\item $\int_{1-x}^1L(y)\,dy=\int_0^x\ell=x(1+\ell(x))$;
+\item for $x\ge\frac12$, $\int_{1-x}^1L(y)y^{-2}\,dy\le\int_{1-x}^{1/2}2y^{-1}dy+4\int_{1/2}^1L\le2L(x)+4$;
+\item $\int_x^1L(z)z^{-2}\,dz\le2\ell(x)+4$, and $\int_x^1L(z)z^{-2}\,dz\le4(1-x)(1+L(x))$ for $x\ge\frac12$;
+\item $\int_x^1\frac{\ell(z)}{z(1-z)}\,dz\le\ell(x)^2+2$, and this integral is at most $4(1-x)$ for $x\ge\frac12$;
+\item $\int_0^z\frac{L(x)}{x(1-x)}\,dx=\operatorname{Li}_2(z)+\tfrac12L(z)^2\le\zeta(2)+\tfrac12L(z)^2$.
+\end{itemize}
+The bounds on $\int_x^1$ split the range at $\frac12$ and use $L(z)/z^2\le1/(z(1-z))\le2/z$ for $z\le\frac12$, $\ell(z)/(z(1-z))\le1/z^2\le4$ for $z\ge\frac12$, and $\ell(z)/(z(1-z))\le2\ell(z)/z$ for $z\le\frac12$. The last identity holds because $(\operatorname{Li}_2)'(x)=L(x)/x$ and $(\frac12L^2)'=L/(1-x)$.
+
+For $F_1$ and $F_3$ near $0$, use $L\le2x$ for $x\le\frac12$. Near $1$, use $1/x\le2$ and, for $F_3$, $\ell/(1-x)\le1/x\le2$. Then $F_1\le32$ and $F_3\le16\ell$ on $(0,\varepsilon)$, while $F_1\le32L^3$ and $F_3\le16L^2$ on $(1-\varepsilon,1)$.
+
+For $F_5$ near $0$, use $L\le2x$ and $(1-x)^{-2}\le4$, so $F_5\le96\ell^2$. Near $1$, use $\ell\le2(1-x)$, so $F_5\le24(L^2+2L)$.
+
+For $F_2$: on the slice of a fixed $x<\varepsilon$, $\int_{1-x}^1F_2\,dy\le6\cdot\frac2x\cdot4x(1+\ell(x))$. For $x>1-\varepsilon$ it is at most $6\cdot4L(x)(2L(x)+4)$. The strips in $y$ follow by symmetry.
+
+For $F_4$, with the factor $g=L(x)/(x(1-x))$:
+\begin{itemize}
+\item $x<\varepsilon$: $g\le4$, and the slice is at most $8(2\ell(x)+4)$.
+\item $x>1-\varepsilon$: $g\le2L(x)/(1-x)$, and the slice is at most $16L(x)(1+L(x))$.
+\item $z>1-\varepsilon$: the factor $L(z)/z^2\le4L(z)$ multiplies $\int_0^zg\le\zeta(2)+\frac12L(z)^2$.
+\item $z<\varepsilon$: contained in $x<\varepsilon$.
+\end{itemize}
+
+For $F_6$:
+\begin{itemize}
+\item $x<\varepsilon$: the slice is at most $24(\ell(x)^2+2)$.
+\item $x>1-\varepsilon$: the slice is at most $6\cdot2L(x)(1-x)^{-1}\cdot4(1-x)$.
+\item $z>1-\varepsilon$: $\ell(z)/(z(1-z))\le4$ multiplies $\int_0^zg\le\zeta(2)+\frac12L(z)^2$.
+\item $z<\varepsilon$: contained in $x<\varepsilon$.
+\end{itemize}
+In every case the strip integrand is at most $c_0(1+\ell^3)$ or $c_0(1+L^3)$ over an interval of length $\varepsilon$ at the corresponding end, and the first fact gives the claim.
+\end{proof}
+
+\begin{lemma}[Interior]\label{lem:interior}
+For each $j$,
+\[
+ \Bigl|N^{-\nu}\sum_{p\in R_j^\varepsilon}f_j(p)-\int_{R_j^\varepsilon}F_j\Bigr|\le\frac{c_0\Lambda^4}{N\varepsilon^5}.
+\]
+\end{lemma}
+\begin{proof}
+On $R_j^\varepsilon$ every coordinate $w$ satisfies $\varepsilon\le w\le1-\varepsilon$. So $\ell$ and $L$ of a coordinate are at most $\log(1/\varepsilon)\le\Lambda$, and every reciprocal coordinate factor $w^{-1}$ or $(1-w)^{-1}$ is at most $\varepsilon^{-1}$. Each $F_j$ is a product of at most four logarithmic factors and at most four reciprocal factors; $F_5$ is a sum of two such products. Hence:
+
+(i) Values: $|F_j|\le c_0\Lambda^4\varepsilon^{-4}$ on $R_j^\varepsilon$.
+
+(ii) Derivatives: differentiating a logarithmic factor replaces it by a reciprocal factor, $\ell'=-1/x$ and $L'=1/(1-x)$. Differentiating $w^{-m}(1-w)^{-m'}$ multiplies it by at most $(m+m')\varepsilon^{-1}$. Since $\Lambda\ge1$, $|\nabla F_j|\le c_0\Lambda^4\varepsilon^{-5}$ on $R_j^\varepsilon$.
+
+(iii) Replacement: at a lattice point of $R_j^\varepsilon$ we have $a,N-a\ge\varepsilon N$. By \eqref{eq:hb}:
+\begin{itemize}
+\item every replaced logarithmic factor changes by at most $1/(N\varepsilon)$. For $H_{b+1}$ with $b=N-a$, write $H_{b+1}=H_b-1/b$, so the change is at most $1/b$;
+\item the exact factors are at most $\Lambda+1\le2\Lambda$;
+\item the quantities replaced by $0$ are at most $2/(N\varepsilon)$, except $2N^2/b^3\le2/(N\varepsilon^3)$;
+\item $|N^2/(b(b+1))-(1-x)^{-2}|\le(1-x)^{-3}/N\le1/(N\varepsilon^3)$.
+\end{itemize}
+By $|\prod_i\varphi_i-\prod_i\psi_i|\le\sum_i|\varphi_i-\psi_i|\prod_{i'\ne i}\max(|\varphi_{i'}|,|\psi_{i'}|)$, applied to the at most eight factors of each product, $|f_j(p)-F_j(p)|\le c_0\Lambda^4/(N\varepsilon^5)$.
+
+(iv) Riemann sum: assign to each lattice point $p$ the cell $p-[0,1/N)^\nu$. Distinct points have disjoint cells. Call $p\in R^\varepsilon_j$ good if its cell lies in $R_j^\varepsilon$. The set $P=R_j^\varepsilon$ is convex, being an intersection of a square with a half-plane, or an interval. For a good point, the mean value theorem gives
+\[
+ \Bigl|N^{-\nu}F_j(p)-\int_{\mathrm{cell}}F_j\Bigr|\le N^{-\nu}\sqrt\nu\,N^{-1}\sup_P|\nabla F_j|,
+\]
+and there are at most $N^\nu$ cells. A point of $P$ outside the good cells, and the cell of a lattice point of $P$ that is not good, lie within distance $2\sqrt\nu/N$ of the boundary of $P$. The set of such points has measure at most $c_0/N$: for a convex set in the unit square, the band of width $\delta$ about the boundary has area at most $2\delta$ times the perimeter (which is at most $4$) plus $\pi\delta^2$. Hence the measure of $P$ outside the good cells, and $N^{-\nu}$ times the number of bad points, are both at most $c_0/N$. Combining (i)--(iv),
+\[
+ \Bigl|N^{-\nu}\sum_{p\in P}f_j(p)-\int_PF_j\Bigr|\le
+ \frac{c_0\Lambda^4}{N\varepsilon^5}+\frac{c_0\Lambda^4}{N\varepsilon^5}+\frac{c_0\Lambda^4}{N\varepsilon^4}.
+\]
+\end{proof}
+
+\begin{proposition}\label{prop:sixlim}
+For $N\ge4^6$ and each $j$, $\bigl|S_j-\int_{R_j}F_j\bigr|\le c_0\Lambda^4N^{-1/6}$.
+\end{proposition}
+\begin{proof}
+Take $\varepsilon=N^{-1/6}$, so that $1/N\le\varepsilon\le1/4$. By Lemmas~\ref{lem:dstrip}, \ref{lem:istrip} and~\ref{lem:interior}, the difference is at most $c_0\varepsilon\Lambda^3+c_0\varepsilon\Lambda_\varepsilon^3+c_0\Lambda^4/(N\varepsilon^5)\le c_0\Lambda^4N^{-1/6}$.
+\end{proof}
+
+\subsection{The limits}\label{ss:limits}
+Set, with all single integrals over $(0,1)$,
+\[
+ \begin{gathered}
+ I_1=\int\frac{L^3}{x^3},\qquad
+ I_2=\iint_{x+y>1}\frac{L(x)L(y)}{x^2y^2},\qquad
+ I_3=\int\frac{\ell L^2}{x^2(1-x)},\\
+ I_4=\int\frac{\ell^2 L^2}{x^2(1-x)},\qquad
+ B_0=\iint_{0<x<z<1}\frac{L(x)\ell(z)}{x(1-x)z(1-z)} .
+ \end{gathered}
+\]
+Directly from the definitions, $\int_{R_1}F_1=4I_1$, $\int_{R_2}F_2=6I_2$, $\int_{R_3}F_3=2I_3$ and $\int_{R_6}F_6=6B_0$. For $F_4$ we need the antiderivative
+\[
+ \frac{d}{dz}\Bigl(-\frac{(1-z)L(z)}{z}-\ell(z)\Bigr)=\frac{L(z)}{z^2},
+\]
+whose bracket tends to $0$ as $z\to1$. It gives
+\begin{equation}\label{eq:inner}
+ \int_x^1\frac{L(z)}{z^2}\,dz=\frac{(1-x)L(x)}{x}+\ell(x).
+\end{equation}
+By Tonelli's theorem,
+\[
+ \int_{R_4}F_4=2\int\frac{L}{x(1-x)}\Bigl(\frac{(1-x)L}{x}+\ell\Bigr)=2\int\frac{L^2}{x^2}+2\int\frac{\ell L}{x(1-x)} .
+\]
+The substitution $y\mapsto1-y$ in \eqref{eq:inner}, together with $L(1-x)=\ell(x)$, gives $\int_{1-x}^1L(y)y^{-2}\,dy=x\ell(x)/(1-x)+L(x)$. So the same sum appears in
+\begin{equation}\label{eq:I2split}
+ I_2=\int\frac{L^2}{x^2}+\int\frac{\ell L}{x(1-x)},
+\end{equation}
+and $\int_{R_4}F_4=2I_2$. Finally, $x\mapsto1-x$ exchanges $\ell$ and $L$, so
+\[
+ \int_{R_5}F_5=3\int\frac{L^2(\ell^2+2\ell)}{x^2(1-x)}=3(I_4+2I_3).
+\]
+By \eqref{eq:six} and Proposition~\ref{prop:sixlim}, $N^2\kappa_3(C_n)=K_0+O(\Lambda^4N^{-1/6})$, where the bookkeeping of signs is
+\[
+ \begin{aligned}
+ K_0&=\underbrace{4I_1+6I_2}_{N^2\kappa_3(A)}
+ \;\underbrace{-\,6\cdot2I_3-6\cdot2I_2}_{-6N^2\operatorname{Cov}(A,B)}
+ \;\underbrace{+\,3(I_4+2I_3)+6B_0}_{N^2\E T}\\
+ &=(4I_1-6I_2)+3I_4-6I_3+6B_0 .
+ \end{aligned}
+\]
+Since $N^{-2}=n^{-2}+O(n^{-3})$ and $\Lambda\le c_0(1+\log n)$, and since for the finitely many $N<4^6$ there is nothing to prove, Theorem~\ref{thm:cum3} follows once we show $K_0=K$.
+
+\subsection{Evaluation of the integrals}\label{ss:eval}
+Let $h_j=\sum_{i\le j}1/i$ denote the ordinary harmonic numbers. We use the following facts:
+\begin{itemize}
+\item $L(x)=\sum_{j\ge1}x^j/j$;
+\item $L(x)^2=\sum_{j\ge2}2h_{j-1}x^j/j$, since $\sum_{i=1}^{j-1}\frac1{i(j-i)}=\frac{2h_{j-1}}j$;
+\item $\int_0^1x^{j-1}\ell(x)^m\,dx=m!/j^{m+1}$.
+\end{itemize}
+All series below have nonnegative terms, so termwise integration is justified by monotone convergence. Three basic values follow:
+\[
+ P_1=\int\frac{\ell L^2}{x}=2\zeta(3,1),\qquad P_2=\int\frac{\ell^2L}{x}=2\zeta(4),\qquad P_3=\int\frac{\ell^2L^2}x=4\zeta(4,1).
+\]
+
+\paragraph{The integral $I_1$.} The substitution $x=1-e^{-t}$ gives $L=t$ and $dx=e^{-t}dt$. With $(1-q)^{-3}=\sum_{i\ge0}\binom{i+2}{2}q^i$,
+\[
+ I_1=\int_0^\infty\frac{t^3e^{-t}}{(1-e^{-t})^3}\,dt=\sum_{m\ge1}\binom{m+1}2\frac{6}{m^4}=3\sum_{m\ge1}\Bigl(\frac1{m^2}+\frac1{m^3}\Bigr)=3(\zeta(2)+\zeta(3)).
+\]
+
+\paragraph{The integral $I_2$.} First,
+\[
+ \int\frac{L^2}{x^2}=\sum_{j\ge2}\frac{2h_{j-1}}{j(j-1)}=2\sum_{i\ge1}\frac1i\sum_{j>i}\frac1{j(j-1)}=2\sum_{i\ge1}\frac1{i^2}=2\zeta(2).
+\]
+Second, $\int\ell L/x=\sum_j j^{-3}=\zeta(3)$, and $x\mapsto1-x$ gives $\int\ell L/(1-x)=\int L\ell/x$, so $\int\ell L/(x(1-x))=2\zeta(3)$. By \eqref{eq:I2split}, $I_2=2(\zeta(2)+\zeta(3))$, and $4I_1-6I_2=0$.
+
+\paragraph{The integral $A_3$.} Let $A_3=\int\ell L^2/x^2$. On $[\delta,1-\delta]$, integrate by parts with $v=-1/x$. The boundary term $\ell L^2/x$ tends to $0$ at both ends, since $\ell L^2/x\le\ell x/(1-x)^2$ near $0$, and $\ell\le(1-x)/x$ near $1$. Using $(\ell L^2)'=-L^2/x+2\ell L/(1-x)$,
+\[
+ A_3=-\int\frac{L^2}{x^2}+2\int\frac{\ell L}{x(1-x)}=-2\zeta(2)+4\zeta(3).
+\]
+
+\paragraph{The integral $I_3$.} Since $\frac1{x^2(1-x)}=\frac1{x^2}+\frac1x+\frac1{1-x}$, and $x\mapsto1-x$ turns $\int\ell L^2/(1-x)$ into $P_2$,
+\[
+ I_3=A_3+P_1+P_2=A_3+2\zeta(3,1)+2\zeta(4).
+\]
+
+\paragraph{The integral $I_4$.} By the same partial fractions, and since the last two pieces are equal by the symmetry of $\ell^2L^2$ under $x\mapsto1-x$, $I_4=\int\ell^2L^2/x^2+2P_3$. Integrate by parts with $v=-1/x$; the boundary terms vanish as before. Using $(\ell^2L^2)'=-2\ell L^2/x+2\ell^2L/(1-x)$, and $x\mapsto1-x$ in the last step,
+\[
+ \int\frac{\ell^2L^2}{x^2}=-2A_3+2\int\frac{\ell^2L}{x(1-x)}=-2A_3+2P_2+2P_1 .
+\]
+Hence $I_4=-2A_3+2P_1+2P_2+2P_3=-2A_3+4\zeta(3,1)+4\zeta(4)+8\zeta(4,1)$.
+
+\paragraph{The integral $B_0$.} The inner integral is $\int_0^zL(x)/(x(1-x))\,dx=\operatorname{Li}_2(z)+\frac12L(z)^2$ (Lemma~\ref{lem:istrip}). With $\frac1{z(1-z)}=\frac1z+\frac1{1-z}$,
+\[
+ B_0=\int\frac{\ell\operatorname{Li}_2}{z}+\int\frac{\ell\operatorname{Li}_2}{1-z}+\frac12\int\frac{\ell L^2}{z(1-z)} .
+\]
+The three pieces are as follows.
+\begin{itemize}
+\item The first is $\sum_jj^{-2}\cdot j^{-2}=\zeta(4)$.
+\item The third is $\frac12(P_1+P_2)$, by the same partial fractions and reflection as for $I_3$.
+\item For the second, $\frac{d}{dz}\operatorname{Li}_2(1-z)=-\ell(z)/(1-z)$. Integration by parts gives $\int\ell\operatorname{Li}_2/(1-z)=\bigl[-\operatorname{Li}_2(1-z)\operatorname{Li}_2(z)\bigr]_0^1+\int\operatorname{Li}_2(1-z)L(z)/z$, and the boundary term is $0$. Euler's reflection formula $\operatorname{Li}_2(z)+\operatorname{Li}_2(1-z)=\zeta(2)-\ell(z)L(z)$ (both sides have derivative $L(z)/z-\ell(z)/(1-z)$ and agree as $z\to0$), together with $\int L/z=\zeta(2)$ and $\int\operatorname{Li}_2L/z=\frac12\operatorname{Li}_2(1)^2$, gives
+\[
+ \int\frac{\ell\operatorname{Li}_2}{1-z}=\zeta(2)^2-P_1-\frac{\zeta(2)^2}2=\frac{\zeta(2)^2}2-2\zeta(3,1).
+\]
+\end{itemize}
+So $B_0=\zeta(4)+\frac12\zeta(2)^2-\zeta(3,1)+\zeta(4)$.
+
+\paragraph{Two identities of Euler.} For integers $w\ge3$,
+\begin{equation}\label{eq:sumthm}
+ \sum_{r=2}^{w-1}\zeta(r,w-r)=\zeta(w).
+\end{equation}
+For $m>j\ge1$, write $m=j+i$. Then $\sum_{r=1}^{w-1}m^{-r}j^{r-w}=(j^{1-w}-m^{1-w})/i$, by telescoping $(m-j)\sum_r$. Removing the term $r=1$ and summing,
+\[
+ \sum_{m>j}\sum_{r=2}^{w-1}\frac1{m^rj^{w-r}}
+ =\sum_{j\ge1}j^{1-w}\sum_{i\ge1}\Bigl(\frac1i-\frac1{j+i}\Bigr)-\sum_{j,i\ge1}\frac{(j+i)^{1-w}}{i}
+ =\sum_{j\ge1}\frac{h_j}{j^{w-1}}-\sum_{m\ge2}\frac{h_{m-1}}{m^{w-1}}=\zeta(w).
+\]
+Here the two double series have nonnegative terms and converge for $w\ge3$, which justifies the splitting.
+
+Together with the relation $\zeta(s)\zeta(t)=\zeta(s,t)+\zeta(t,s)+\zeta(s+t)$ (split $\sum_{m,j}$ into $m>j$, $m<j$, $m=j$):
+\begin{itemize}
+\item Weight $4$: \eqref{eq:sumthm} gives $\zeta(3,1)+\zeta(2,2)=\zeta(4)$, and $\zeta(2)^2=2\zeta(2,2)+\zeta(4)$. With $\zeta(2)^2=\frac52\zeta(4)$ (from $\zeta(2)=\pi^2/6$, $\zeta(4)=\pi^4/90$), this yields $\zeta(3,1)=\zeta(4)/4$.
+\item Weight $5$: $\zeta(4,1)+\zeta(3,2)+\zeta(2,3)=\zeta(5)$ and $\zeta(2)\zeta(3)=\zeta(2,3)+\zeta(3,2)+\zeta(5)$ yield $\zeta(4,1)=2\zeta(5)-\zeta(2)\zeta(3)$.
+\end{itemize}
+
+\paragraph{The constant.} Consequently,
+\[
+ I_3=A_3+\tfrac52\zeta(4),\qquad I_4=-2A_3+5\zeta(4)+8\zeta(4,1),\qquad B_0=2\zeta(4)+\tfrac54\zeta(4)-\tfrac14\zeta(4)=3\zeta(4).
+\]
+Hence
+\[
+ \begin{aligned}
+ K_0&=3I_4-6I_3+6B_0=-12A_3+18\zeta(4)+24\zeta(4,1)\\
+ &=24\zeta(2)-48\zeta(3)+18\zeta(4)+48\zeta(5)-24\zeta(2)\zeta(3)=K,
+ \end{aligned}
+\]
+which completes the proof of Theorem~\ref{thm:cum3}.
+
+The program \texttt{cum3\_integrals.py} evaluates each of $I_1$, $I_2$, $A_3$, $I_3$, $I_4$, $B_0$, $P_1$, $P_2$, $P_3$ by quadrature to $40$ digits; $I_2$ and $B_0$ are also evaluated as double integrals. It compares them with the closed forms above, together with the two identities of Euler and the value of $K$; all differences are below $10^{-35}$.
+
+\paragraph{Numerical behaviour.}
+The program \texttt{cum3\_rate.py} evaluates the exact formula \eqref{eq:conn3}--\eqref{eq:ET} in $40$-digit arithmetic, reducing every double sum to single sums, for $n$ up to $10^5$. The table shows $n^2\kappa_3(C_n)-K$.
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+$n$ & $n^2\kappa_3(C_n)-K$ & $n\bigl(n^2\kappa_3(C_n)-K\bigr)$\\
+\midrule
+$10$ & $-1.1756\times10^{-1}$ & $-1.1756$\\
+$100$ & $-1.3262\times10^{-2}$ & $-1.3262$\\
+$1{,}000$ & $-1.3527\times10^{-3}$ & $-1.3527$\\
+$10{,}000$ & $-1.3555\times10^{-4}$ & $-1.3555$\\
+$100{,}000$ & $-1.3558\times10^{-5}$ & $-1.3558$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus $n^2\kappa_3(C_n)-K$ behaves like $-1.356/n$ over this range, and the error term of Theorem~\ref{thm:cum3} is far from sharp. Proposition~\ref{prop:sixlim} bounds each retained sum $S_j$ separately and uses no cancellation between them. At $n=10^5$ the individual sums $S_j$ still differ from their limits by up to about $1.4\times10^{-2}$, much more than their combination does.
+
 \section{Discussion}
 A general reason to expect late-order log-convexity is visible from the rational factorization. If the positive pole of smallest modulus $R$ has multiplicity $d$, and all other poles and all zeros lie strictly farther away, then $a_p=dR^{-p}(1+O(\rho^p))/p$ for some $\rho<1$. Consequently
 \[
  D_p\sim-\frac{d^2R^{-2p}}{p^2(p^2-1)}.
 \]
-Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three, seven, eight and nine address those gaps separately, and Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough.
+Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three, seven, eight and nine address those gaps separately, and Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough. Theorem~\ref{thm:cum3} is of a different kind: it concerns the single order three on the square, where Theorem~\ref{thm:allk} does not apply.
 
 \section{How this work was carried out}
 
 {\sloppy The work in this paper was carried out by the author with the use of two AI systems, Astra~6.2 (OpenAI) and Claude Fable~5.2 (Anthropic), under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
 
-\textbf{Status of the claims:} \emph{Proved in the text:} Theorem~\ref{thm:allk}, in full, with no computer assistance; Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$); for $k=9$ the arguments that turn the certified facts into the theorem (Lemmas~\ref{lem:counts9}, \ref{lem:bulkzero9} and~\ref{lem:edgezeros9} given the certified circles, cuts and identities, the bounds of Lemmas~\ref{lem:absorb9} and~\ref{lem:perturb9}, the passage from the orders $54$ and $116$ to all larger orders in Proposition~\ref{prop:tails9}, the Schur--Cohn criterion and the formal expansion of $b_p$). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=9$: the numerator $P_9$ (computed in two ways that agree, with the case $m=9$ computed separately), the identities of Lemma~\ref{lem:axis9}, the absence of zeros on the six circles and the signs on the three cuts (exact Bernstein-coefficient certificates), the exact comparisons at the orders $54$ and $116$, the nested identity \eqref{eq:nested9}, the orders below $54$ and $116$ for $n\ge64$ (one interval certificate for $m=9$ and one affine-interval certificate for $m\ge10$, both with directed rounding) and the $1{,}596$ rectangles with $n\le64$ (exact integer arithmetic, with the Schur--Cohn test in directed interval arithmetic). For $k=7$, $8$ and $9$ the rectangles with $n\ge64$ are covered by a single interval certificate (for $k=9$ one for $m=9$ and one for $m\ge10$), not by two separately written ones. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function.
+\textbf{Status of the claims:} \emph{Proved in the text:} Theorem~\ref{thm:allk} and Theorem~\ref{thm:cum3}, in full, with no computer assistance (the programs for the third cumulant check its finite formula and its integrals and tabulate the remainder; no step of the proof rests on them); Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$); for $k=9$ the arguments that turn the certified facts into the theorem (Lemmas~\ref{lem:counts9}, \ref{lem:bulkzero9} and~\ref{lem:edgezeros9} given the certified circles, cuts and identities, the bounds of Lemmas~\ref{lem:absorb9} and~\ref{lem:perturb9}, the passage from the orders $54$ and $116$ to all larger orders in Proposition~\ref{prop:tails9}, the Schur--Cohn criterion and the formal expansion of $b_p$). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=9$: the numerator $P_9$ (computed in two ways that agree, with the case $m=9$ computed separately), the identities of Lemma~\ref{lem:axis9}, the absence of zeros on the six circles and the signs on the three cuts (exact Bernstein-coefficient certificates), the exact comparisons at the orders $54$ and $116$, the nested identity \eqref{eq:nested9}, the orders below $54$ and $116$ for $n\ge64$ (one interval certificate for $m=9$ and one affine-interval certificate for $m\ge10$, both with directed rounding) and the $1{,}596$ rectangles with $n\le64$ (exact integer arithmetic, with the Schur--Cohn test in directed interval arithmetic). For $k=7$, $8$ and $9$ the rectangles with $n\ge64$ are covered by a single interval certificate (for $k=9$ one for $m=9$ and one for $m\ge10$), not by two separately written ones. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function; for the third cumulant, the urn identity \cite[Theorem~5.2]{W05} and the predicted value of the constant \cite[\S1.4]{W26}.
 
-\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$ and $k=7,8,9$. For every other size the inequality is proved only when $\max(m,n)\ge10^{9}k^{8}$, a threshold that is explicit and polynomial in $k$ but very large; for $k=4,5,6$ and $k\ge10$ nothing is asserted for the rectangles below it. The main statement concerns an unnumbered observation. The conjecture of \cite{W26} on positivity of the cumulants is not addressed. On zero-free disks the paper contains only the by-products for $k=7$, $8$ and $9$ stated at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, which rest on the same certificates as Theorem~\ref{thm:seven} and were reported earlier by others, as said there. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. No priority is claimed.
+\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$ and $k=7,8,9$. For every other size the inequality is proved only when $\max(m,n)\ge10^{9}k^{8}$, a threshold that is explicit and polynomial in $k$ but very large; for $k=4,5,6$ and $k\ge10$ nothing is asserted for the rectangles below it. The main statement concerns an unnumbered observation. The conjecture of \cite{W26} on positivity of the cumulants is not addressed. On zero-free disks the paper contains only the by-products for $k=7$, $8$ and $9$ stated at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, which rest on the same certificates as Theorem~\ref{thm:seven} and were reported earlier by others, as said there. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. The exponent $13/6$ of the remainder in Theorem~\ref{thm:cum3} is not sharp, and the theorem gives no rate of convergence in distribution. No priority is claimed.
 
-{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity only) and Node.js for the two interval certificates of size three and the programs of sizes seven, eight and nine.\par}
+{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity and mpmath for two programs of Section~\ref{sec:cum3} only) and Node.js for the two interval certificates of size three and the programs of sizes seven, eight and nine.\par}
 
-\begin{thebibliography}{10}
+\begin{thebibliography}{99}
 \bibitem{A01} D.~J. Aldous, The $\zeta(2)$ limit in the random assignment problem, \emph{Random Structures \& Algorithms} 18 (2001), 381--418. \href{https://doi.org/10.1002/rsa.1015}{doi:10.1002/rsa.1015}.
 \bibitem{AHT26} AI-Has-Taste project, Result note on the zero-free disk of the matching moment generating function for four edges, September 2026. Repository \href{https://github.com/ArtificialZeng/AI-Has-Taste}{github.com/ArtificialZeng/AI-Has-Taste}, folder \texttt{assets/BigWIN2/gates/BW2-PR20260914-matching\_mgf\_zero\_free}.
 \bibitem{AS02} S.~E. Alm and G.~B. Sorkin, Exact expectations and distributions for the random assignment problem, \emph{Combinatorics, Probability and Computing} 11 (2002), 217--248. \href{https://doi.org/10.1017/S0963548302005114}{doi:10.1017/S0963548302005114}.
@@ -623,6 +1144,8 @@ Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, wh
 \bibitem{MO26} GitHub user zianyan233, Zero-free disks for minimum bipartite matching costs, report and programs, 7 December 2026. Repository \href{https://github.com/zianyan233/mo-open-problems-notes}{github.com/zianyan233/mo-open-problems-notes}, folder \texttt{matching-2602.07563}.
 
 \bibitem{TM26} GitHub user tharunekam, Research notes on arXiv:2602.07563, 3--8 December 2026. Repository \href{https://github.com/tharunekam/math-work}{github.com/tharunekam/math-work}, folder \texttt{research/lefttosolve/arxiv-2602.07563}, commit \texttt{ce124cf}.
+
+\bibitem{W05} J. W\"astlund, \emph{The variance and higher moments in the random assignment problem}, Link\"oping Studies in Mathematics, No.~8, Link\"oping University Electronic Press, 2005.
 
 \bibitem{W26} J. W\"astlund, Moment generating functions in combinatorial optimization: Bipartite matching, arXiv preprint, v1, 7 February 2026. \href{https://arxiv.org/abs/2602.07563}{arXiv:2602.07563}.
 \end{thebibliography}
