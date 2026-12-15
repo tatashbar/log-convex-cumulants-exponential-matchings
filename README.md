@@ -2,6 +2,8 @@
 
 Tohid Atashbar. Version v0.1, 15 December 2026. Work in progress. Not yet peer reviewed.
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
+
 **Work in progress.** This is a preliminary version that has had only a first check. A revised version is
 expected within a day or two. Please look here for the latest version before relying on any statement.
 
