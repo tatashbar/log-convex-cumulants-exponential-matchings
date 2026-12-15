@@ -1,0 +1,18 @@
+closed form beta_1 = 1.644934066848226436472415  in box: True
+closed form beta_2 = 0.885754327377264302145354  in box: True
+closed form beta_3 = 0.5964553832073409751023486  in box: True
+closed form beta_4 = 0.451161986549768702702042  in box: True
+limit equation beta_1 = 1.644934066848  box midpoint 1.644934066848227  |diff| = 3.6e-15 < 1e-07: True
+limit equation beta_2 = 0.885754327377  box midpoint 0.885754327377264  |diff| = 6.7e-16 < 1e-07: True
+limit equation beta_3 = 0.596455383207  box midpoint 0.596455383207341  |diff| = 2.0e-15 < 1e-07: True
+limit equation beta_4 = 0.451161986550  box midpoint 0.451161986549769  |diff| = 7.2e-15 < 1e-07: True
+limit equation beta_5 = 0.363743085148  box midpoint 0.363743085149295  |diff| = 1.1e-12 < 1e-07: True
+limit equation beta_6 = 0.305143093346  box midpoint 0.305143093303694  |diff| = 4.2e-11 < 1e-07: True
+Delta_2: program interval [0.19656905072522, 0.19656905072522], limit equation 0.1965690507
+Delta_3: program interval [0.043859657777565, 0.043859657777565], limit equation 0.0438596578
+Delta_4: program interval [0.013409383134209, 0.013409383134209], limit equation 0.0134093831
+Delta_5: program interval [0.0053599321629092, 0.0053599321629092], limit equation 0.0053599322
+N = 200: N^(p-1) a_p = 1.639946546 0.8845331311 0.5953381839 0.4503318199 0.3630620869 0.3045676275
+N = 200: N^(2p-2) D_p = 0.1939239383 0.0439058615 0.01334597546 0.005342415034
+a_{p-1}a_{p+1} - a_p^2 > 0 for p = 2..5 and N = 1..200
+all checks passed

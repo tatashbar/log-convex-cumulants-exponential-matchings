@@ -7,16 +7,17 @@
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
 \newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
 \newcommand{\E}{\mathbb E}
 \newcommand{\PP}{\mathbb P}
 \title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings\\[6pt] \large Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles,\\ and Cumulants and Normal Approximation of the Square Assignment Cost}
 \author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
 represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version 1.9, 15 December 2026}
+\date{Version 2.0, 15 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$, $k=8$ or $k=9$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. For $k=7$ the same scheme is carried out with a numerator of degree $21$: a nested expansion against Janson's comparison numerator gives the zero separation, exact Schur--Cohn and Newton-sum computations cover the $1{,}711$ rectangles with $7\le m\le n\le64$, and a directed-rounding interval cover handles $n\ge64$. For $k=8$ (degree $28$) the same steps go through. For $k=9$ (degree $36$) some zeros lie close to the smallest pole; the high orders then follow from certified counts of the zeros inside circles, which locate the real zeros nearest to the unit circle, and from a bound in which those zeros are absorbed into the poles of modulus one. For every $k\ge2$ we prove the same strict inequality, without computer assistance, for all rectangles with $\max(m,n)\ge10^{9}k^{8}$: there the transform is a small analytic perturbation of an explicit product of $k$ pole factors. For $k=4,5,6$ and $k\ge10$ the rectangles below this threshold are not treated. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness; for $k=7$, $8$ and $9$ the location of the zeros used in the proof gives a zero-free closed disk of radius $mn/k$, as reported earlier by others. For the perfect matching of an $n\times n$ matrix, with cost $C_n$, we also prove that $n^2\kappa_3(C_n)$ converges to the constant $24\zeta(2)-48\zeta(3)+18\zeta(4)+48\zeta(5)-24\zeta(2)\zeta(3)=3.5787\ldots$ that W\"astlund predicted from a preliminary calculation, with an explicit rate for the remainder. For the same cost we prove $|\kappa_p(C_n)|\le M_pn^{1-p}$ for every fixed $p$, express the limit $K_p$ of $n^{p-1}\kappa_p(C_n)$ by an integral, and show that $n^{p-1}\kappa_p(C_n)=K_p+O(n^{-1}(\log n)^{A_p})$. For $p=4$ we give a closed form in ordinary zeta values, $K_4=10.8278\ldots$; its evaluation is computer-assisted. The standardized cost has Edgeworth expansions of every fixed order, with constants that are not explicit. The first term gives the Kolmogorov and Wasserstein distances of the standardized cost to the normal law as $0.1009\ldots/\sqrt n$ and $0.2448\ldots/\sqrt n$ up to smaller terms. The normal limit itself was known: Mordant proved it for uniform costs, and public research notes state it for exponential costs, together with cumulant bounds of every fixed order and a Kolmogorov bound of order $1/\sqrt n$ with an unspecified constant.
+Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs, and let $a_p=\kappa_p/p!$. W\"astlund observed that $a_p$ appeared log-concave. We prove the opposite strict inequality $a_p^2<a_{p-1}a_{p+1}$ at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$, $8$ or $9$, and for every $k\ge2$ when $\max(m,n)\ge3\cdot10^{8}k^{6}$, or when $\min(m,n)=k$ and $\max(m,n)\ge3\cdot10^{8}k^{5}$. The proofs are analytic for $k\le2$ and for the long rectangles, and computer-assisted, with exact arithmetic and directed-rounding interval certificates, for $k=3,7,8,9$. In all these cases every cumulant is positive, and for the long rectangles the moment generating function has no zero in the closed disk of radius $(1+1/(8k))\,mn/k$; these cases of W\"astlund's Conjectures 10 and 11 are largely not new: earlier public notes state positivity in the wider range $\max(m,n)\ge1024k^4$ and for $k=3$ on every rectangle, and a zero-free open disk of radius $mn/k$ when $\max(m,n)\ge18k^{5/2}$. For $k=4,5,6$ and $k\ge10$ the rectangles below the thresholds are not treated. For the $n\times n$ perfect matching cost $C_n$ we prove that $n^{p-1}\kappa_p(C_n)=K_p+O(n^{-1}(\log n)^{A_p})$ for every fixed $p$. For $p=3$ we prove that $K_3$ is the zeta-value constant that W\"astlund predicted, with an explicit rate; for $p=4$ we give a closed form in zeta values, $K_4=10.8278\ldots$, by a computer-assisted evaluation. The standardized cost has Edgeworth expansions of every fixed order, with constants that are not explicit; the first term gives its Kolmogorov and Wasserstein distances to the normal law as $0.1009\ldots/\sqrt n$ and $0.2448\ldots/\sqrt n$ up to smaller terms. The normal limit itself was known, from Mordant for uniform costs and from public notes for exponential costs. A computer-assisted enclosure of the limits gives $a_p^2<a_{p-1}a_{p+1}$ on the square for $p=2,\dots,5$ and all sufficiently large $n$, without an explicit cutoff. With Mordant's change of variables, the $k\times k$ cost is a positive mixture of Gamma distributions of shape $2k-1$ with rates at least $k$. The $2\times2$ case gives $a_2^2-a_1a_3=-97/3072$.
 \end{abstract}
 
 \section{Statement and related work}
@@ -44,14 +45,18 @@ The proof is computer-assisted.
 \end{theorem}
 
 \begin{theorem}\label{thm:allk}
-Let $k\ge2$ and $m,n\ge k$ be integers. If
+Let $k\ge2$ and $m,n\ge k$ be integers, and write $M=\max(m,n)$ and
+$N=\min(m,n)$. If one of the conditions
 \[
- \max(m,n)\ge10^{9}\,k^{8},
+ \text{(i)}\ \ M\ge3\cdot10^{8}\,k^{6},\qquad
+ \text{(ii)}\ \ M\ge6\cdot10^{10}\,(N-k+1)\,k^{5},\qquad
+ \text{(iii)}\ \ N=k\ \text{and}\ M\ge3\cdot10^{8}\,k^{5}
 \]
-then $a_p^2<a_{p-1}a_{p+1}$ for all integers $p\ge2$. The proof is analytic and uses no computer certificate.
+holds, then $a_p^2<a_{p-1}a_{p+1}$ for all integers $p\ge2$. The proof is
+analytic and uses no computer certificate.
 \end{theorem}
 
-Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, and Theorem~\ref{thm:allk} in Section~\ref{sec:allk}. Theorem~\ref{thm:allk} covers every matching size, but only rectangles in which one side is very long compared with $k$; the threshold is explicit and polynomial in $k$, and its constants are not optimized. For $k=4,5,6$ and $k\ge10$ the rectangles below the threshold are not treated.
+Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, and Theorem~\ref{thm:allk} in Section~\ref{sec:allk}. Theorem~\ref{thm:allk} covers every matching size, but only rectangles in which one side is very long compared with $k$; the thresholds are explicit and polynomial in $k$, and their constants are not optimized. For $k=4,5,6$ and $k\ge10$ the rectangles below the thresholds are not treated. Corollary~\ref{cor:positive} in Section~\ref{sec:allk} draws two consequences: all cumulants are positive in every case covered by Theorems~\ref{thm:main}, \ref{thm:seven} and~\ref{thm:allk}, and in the range of Theorem~\ref{thm:allk} the moment generating function has no zero in the closed disk of radius $(1+1/(8k))\,mn/k$. The proofs for $k=7$, $8$ and $9$ also give a zero-free closed disk of radius $mn/k$ (remarks at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}), reported earlier by others. The main results concern an unnumbered observation and do not refute W\"astlund's numbered Conjectures 10 and 11; in the cases of Corollary~\ref{cor:positive} they agree with them.
 
 Section~\ref{sec:cum3} treats a different question about the same cumulants. For the square case $k=m=n$ it proves the asymptotic value of the third cumulant, with a remainder (Theorem~\ref{thm:cum3}). The value itself was predicted in \cite[\S1.4]{W26}.
 
@@ -59,11 +64,13 @@ Section~\ref{sec:connected} studies all cumulants of the same square cost. Bound
 
 Section~\ref{sec:cum4} evaluates the fourth limit. The integral of Proposition~\ref{prop:limits} for $p=4$ is written with iterated integrals, the limit equation is solved exactly in these terms, and the result is reduced to ordinary zeta values: $K_4/24$ is a rational combination of $\zeta(2),\dots,\zeta(7)$ and of four products of two of them, and $K_4=10.8278876771944\ldots$ (Theorem~\ref{thm:cum4}). The evaluation of the iterated integrals, one step of the reduction and the enclosures are done by programs; the other steps are by hand, and a further program, which uses no iterated integrals, confirms the value to sixty digits. Section~\ref{sec:edgeall} shows that $n^{p-1}\kappa_p(C_n)=K_p+O(n^{-1}(1+\log n)^{A_p})$ for every fixed $p$ (Proposition~\ref{prop:rate}). With it, the distribution function and the density of the standardized cost have Edgeworth expansions of every fixed order $r$, with error $O(n^{-(r+1)/2})$ and constants that are not explicit (Theorem~\ref{thm:edgeworth}); at order two the expansion is written with $K_3$ and $K_4$ (Proposition~\ref{cor:second}).
 
+Section~\ref{sec:squaresigns} returns to the signs of $D_p$ on the square. With $\beta_p=K_p/p!$, the scaled determinant $n^{2p-2}D_p$ tends to $\beta_p^2-\beta_{p-1}\beta_{p+1}$, and certified enclosures of $\beta_1,\dots,\beta_6$ give $a_p^2<a_{p-1}a_{p+1}$ for $p=2,\dots,5$ and all sufficiently large $n$ (Theorem~\ref{thm:squaresigns}). The proof is computer-assisted; the size beyond which the inequality holds is not explicit, and nothing is claimed for $p\ge6$. Section~\ref{sec:mixture} shows, with Mordant's change of variables to shortest-path potentials \cite{M26}, that the $k\times k$ cost is a positive mixture of Gamma distributions of shape $2k-1$ with rates at least $k$ (Proposition~\ref{prop:mixture}). This gives a zero-free wedge for the moment generating function (Corollary~\ref{cor:wedge}), but neither log-convexity nor a case of W\"astlund's Conjecture~11.
+
 \paragraph{Earlier work.}
 Coppersmith and Sorkin \cite{CS99} studied exact finite expectations for rectangular partial assignments. Aldous \cite{A01} established the $\zeta(2)$ asymptotic assignment limit. Linusson and W\"astlund \cite{LW04} and Nair, Prabhakar and Sharma \cite{NPS05} independently proved finite expectation formulas in the exponential model. W\"astlund \cite{W05} expressed every moment as an expectation over an urn process and proved the asymptotic value of the variance in the square case. Mordant \cite{M26} proved the normal limit of the square assignment cost for uniform costs. Alm and Sorkin \cite{AS02} computed Laplace transforms for small matching sizes, including $k\le4$ with general admissible rectangular dimensions. The distributional transforms used here are not claimed as new. W\"astlund \cite{W26} provides a general triangular recurrence and rational representation for the moment generating function; his \S4.3 recalls the comparison functions $J_{k,m,n}$ suggested by Svante Janson, as reported by Alm and Sorkin; these agree with $F_{k,m,n}$ for $k\le2$ but not for $k=3$, where W\"astlund compares the zeros of $F_{3,m,n}$ with those of $J_{3,m,n}$.
 
 \paragraph{Recent related work and scope.}
-The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. A public result note of September 2026 \cite{AHT26} treats the zero-free disk for $k=4$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks of radius $mn/k$ for $k=4,5$, and of the smaller radius $mn/(5k^2)$ for every $k$, and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. Public research notes of December 2026 \cite{TM26} contain results close to ours. A note of 8 December observes that the log-concavity suggestion already fails on the $1\times1$ board, and shows that on each fixed rectangle with $k\le3$ the strict inequality $a_p^2<a_{p-1}a_{p+1}$ holds at all sufficiently large orders; Theorem~\ref{thm:main} gives it at every order $p\ge2$. The same repository contains a proof, dated 3 December and quoted in these notes, of positivity of all cumulants when $\max(m,n)\ge1024k^4$, and the notes give zero-free closed disks of radius $mn/k$, and slightly larger apart from one boundary zero on the square, for several sizes, among them $k=7,8,9$; see the remarks at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}. These notes do not state the inequality at every order for $k=2,3$, for $k=7,8,9$, or in the range of Theorem~\ref{thm:allk}. For growing boards the same notes contain cumulant bounds of every fixed order, the normal limit and a Kolmogorov bound of order $1/\sqrt k$ with an unspecified constant; Section~\ref{sec:connected} says how its results relate to these. No priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
+The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. A public result note of September 2026 \cite{AHT26} treats the zero-free disk for $k=4$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks of radius $mn/k$ for $k=4,5$, and of the smaller radius $mn/(5k^2)$ for every $k$, and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. Public research notes of December 2026 \cite{TM26} contain results close to ours. A note of 8 December observes that the log-concavity suggestion already fails on the $1\times1$ board, and shows that on each fixed rectangle with $k\le3$ the strict inequality $a_p^2<a_{p-1}a_{p+1}$ holds at all sufficiently large orders; Theorem~\ref{thm:main} gives it at every order $p\ge2$. The same repository contains a proof, dated 3 December and quoted in these notes, of positivity of all cumulants when $\max(m,n)\ge1024k^4$ (and $\max(m,n)\ge1024k^3$ when $\min(m,n)=k$), by a comparison with the same product of pole factors as in Section~\ref{sec:allk} on the same disk; the notes also state positivity for $k=3$ on every rectangle and a zero-free open disk of radius $mn/k$ when $\max(m,n)\ge18k^{5/2}$, and they give zero-free closed disks of radius $mn/k$, and slightly larger apart from one boundary zero on the square, for several sizes, among them $k=7,8,9$; see the remarks at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}. Corollary~\ref{cor:positive} overlaps with these notes: its positivity statement is contained in theirs for the long rectangles and for $k=3$, and its zero-free disk overlaps with theirs in the range of Theorem~\ref{thm:allk}. These notes do not state the inequality at every order for $k=2,3$, for $k=7,8,9$, or in the range of Theorem~\ref{thm:allk}. For growing boards the same notes contain cumulant bounds of every fixed order, the normal limit and a Kolmogorov bound of order $1/\sqrt k$ with an unspecified constant; Section~\ref{sec:connected} says how its results relate to these. No priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
 
 \section{Analytic proof for matching sizes one and two}
 Write $M=mn$. For $k=1$, the minimum of $M$ independent unit exponentials has rate $M$. Thus $a_p=M^{-p}/p$, and
@@ -470,14 +477,14 @@ The edge and bulk cells give the orders $2\le p\le53$ for $m=9$ and $2\le p\le11
 \paragraph{A zero-free disk.} By Lemmas~\ref{lem:circles9} and~\ref{lem:counts9}, when $n\ge64$ the numerator $P_9$ has no zero in the closed disk $|z|\le283/256$, both for $m=9$ and for $m\ge10$. When $n\le64$ it has no zero in $|z|\le512/508$, by the bound on the zeros in Section~\ref{sec:nine-finite}. Hence, by \eqref{eq:F9}, $F_{9,m,n}$ has no zero in the closed disk $|t|\le mn/9$ for all $m,n\ge9$. This is the case $k=9$ of \cite[Conjecture~11]{W26}, with the same computer assistance as the rest of this section. As for $k=7$ and $k=8$, this disk was reported earlier in \cite{TM26}.
 
 \section{Every size in elongated rectangles}\label{sec:allk}
-This section proves Theorem~\ref{thm:allk}. Its notation is local. Let $k\ge2$ and, by transposition, assume $m\ge n$ (the opposite of the convention of Sections 3 to 7). Put $x=1/m$, $y=1/n$, $R=mn/k$ and $t=Rz$. Under the hypothesis of Theorem~\ref{thm:allk} we have $m>k$, so $jx<1$ for $0\le j\le k$.
+This section proves Theorem~\ref{thm:allk}. Its notation is local. Let $k\ge2$ and, by transposition, assume $m\ge n$ (the opposite of the convention of Sections 3 to 7), so that $M=m$ and $N=n$ in Theorem~\ref{thm:allk}; write $n=k+b$ with an integer $b\ge0$. Put $x=1/m$, $y=1/n$, $R=mn/k$ and $t=Rz$. In each of the three cases of Theorem~\ref{thm:allk} we have $m\ge3\cdot10^8k^5\ge12000k^3>k$, so $jx<1$ for $0\le j\le k$.
 
 \subsection{A normalized form of the recurrence}
 We use the recurrence \cite[Eq.~(9)]{W26}, whose triangular form is \cite[Eq.~(41)]{W26}; it is the recurrence of Section~3.1 for general $k$, indexed here by the row $i$ and the column $j$, with multiplicity $d=i-j$. For $0\le j\le i\le k$ let $\Phi_{i,j}(z)$ be $m^{d}$ times the function of row $i$ and multiplicity $d$, which has second dimension $n-k+i$, evaluated at $t=Rz$. With
 \[
  \beta_i=1-(k-i)y,\qquad \theta_i=\frac{z}{k\beta_i},
 \]
-the recurrence reads
+the recurrence reads (for $d=0$ after multiplication by $1-ix$, which is nonzero)
 \begin{equation}\label{eq:rowrec}
  (1-jx-d\theta_i)\,\Phi_{i,j}=\Phi_{i-1,j}+(1-jx)\,\Phi_{i-1,j-1}+(d+1)(1-jx)\,\theta_i\,\Phi_{i,j-1}.
 \end{equation}
@@ -487,11 +494,11 @@ Set $\lambda_i=i/(k\beta_i)$, $\pi_i=1-i\theta_i=1-\lambda_iz$ and $G_i=\prod_{a
 \[
  \Phi_{i,j}=G_i\binom{i}{j}U_{i,j}.
 \]
-For $j=0$ the recurrence is $\pi_i\Phi_{i,0}=\Phi_{i-1,0}$; hence $\Phi_{i,0}=G_i$ and $U_{i,0}=1$. For $1\le j\le i$, dividing \eqref{eq:rowrec} by $G_i\binom{i}{j}$ and using $\binom{i-1}{j}/\binom{i}{j}=d/i$, $\binom{i-1}{j-1}/\binom{i}{j}=j/i$ and $(d+1)\binom{i}{j-1}/\binom{i}{j}=j$ gives
+For $j=0$ the recurrence is $\pi_i\Phi_{i,0}=\Phi_{i-1,0}$; hence $\Phi_{i,0}=G_i$ and $U_{i,0}=1$. For $1\le j\le i$, dividing \eqref{eq:rowrec} by $G_i\binom{i}{j}$ and using $G_{i-1}=\pi_iG_i$, $\binom{i-1}{j}/\binom{i}{j}=d/i$, $\binom{i-1}{j-1}/\binom{i}{j}=j/i$ and $(d+1)\binom{i}{j-1}/\binom{i}{j}=j$ gives
 \begin{equation}\label{eq:Urec}
  (1-jx-d\theta_i)\,U_{i,j}=\pi_i\left[\frac{d}{i}\,U_{i-1,j}+\frac{j}{i}(1-jx)\,U_{i-1,j-1}\right]+j\,\theta_i(1-jx)\,U_{i,j-1},
 \end{equation}
-where the first term in the bracket has weight zero at $j=i$. At $x=0$ the right-hand side with all $U$ equal to one is $\pi_i+j\theta_i=1-d\theta_i$, so $U_{i,j}=1$ for all cells by induction; thus $G_k$ is the limit of $F_{k,m,n}(Rz)$ as $m\to\infty$ with $n$ fixed. Since $n\ge k$ we have $\beta_i\ge i/k$, so $0<\lambda_i\le1$, and $\lambda_k=1$.
+where the first term in the bracket has weight zero at $j=i$. These are identities between rational functions of $z$, so $F_{k,m,n}(Rz)=G_k(z)\,U_{k,k}(z)$ as rational functions. At $x=0$ the right-hand side of \eqref{eq:Urec} with all $U$ equal to one is $\pi_i+j\theta_i=1-d\theta_i$, so $U_{i,j}=1$ for all cells by induction. Since $n\ge k$ we have $\beta_i\ge i/k$, so $0<\lambda_i\le1$, and $\lambda_k=1$.
 
 From here on the $U_{i,j}$ are regarded as the functions of $x$ and $z$ defined by \eqref{eq:Urec} and $U_{i,0}=1$, for complex $x$. Take
 \[
@@ -499,9 +506,9 @@ From here on the $U_{i,j}$ are regarded as the functions of $x$ and $z$ defined 
 \]
 Then $|i\theta_i|=\lambda_i|z|\le r$, and for $1\le j\le i$
 \begin{equation}\label{eq:denom}
- |1-d\theta_i|\ge1-\Bigl(1-\frac ji\Bigr)r\ge\frac ji-\frac1{8k}\ge\frac{7j}{8i},\qquad |jx|\le\frac{j}{16i} .
+ |1-d\theta_i|\ge1-\Bigl(1-\frac ji\Bigr)r=\frac ji-\frac{i-j}{8ki}\ge\frac ji-\frac{j}{8i}=\frac{7j}{8i},\qquad |jx|\le\frac{j}{16k}\le\frac{j}{16i},
 \end{equation}
-The coefficient of $U_{i,j}$ in \eqref{eq:Urec} therefore has modulus at least $7j/(8i)-j/(16i)=13j/(16i)>0$, and by induction along the rows and, inside a row, along the columns, every $U_{i,j}$ is analytic in $(x,z)$ on this closed bidisc. For fixed $z$ write
+where $i-j\le jk$ was used. The coefficient of $U_{i,j}$ in \eqref{eq:Urec} therefore has modulus at least $7j/(8i)-j/(16i)=13j/(16i)>0$, and by induction along the rows and, inside a row, along the columns, every $U_{i,j}$ is a rational function of $(x,z)$ without poles on this closed bidisc, hence analytic on a neighborhood of it. The factor $\pi_i$, which may vanish in the disk (for instance $\pi_k=1-z$), appears in \eqref{eq:Urec} only as a coefficient. For fixed $z$ the Taylor series in $x$ converges to $U_{i,j}$:
 \[
  U_{i,j}=\sum_{s\ge0}f_{i,s}(j)\,x^s,\qquad |x|<\frac1{16k},
 \]
@@ -512,7 +519,7 @@ Fix $z$ with $|z|\le r$. Functions on the grid $\{0,1,\dots,i\}$ of row $i$ are 
 \[
  \phi_{i,\ell}(j)=\binom{j}{\ell}\Big/\binom{i}{\ell},\qquad0\le\ell\le i,
 \]
-and $\|g\|_i$ denotes the sum of the absolute values of the coefficients of $g$ in this basis. Since $\phi_{i,\ell}(i)=1$, we have $|g(i)|\le\|g\|_i$; since $\phi_{i,\ell}(0)=0$ for $\ell\ge1$, a function that vanishes at $j=0$ has no component along $\phi_{i,0}$. For $g$ on the grid of row $i$ and $h$ on the grid of row $i-1$ define
+and $\|g\|_i$ denotes the sum of the absolute values of the coefficients of $g$ in this basis. We call $\ell$ the index of $\phi_{i,\ell}$. Since $\phi_{i,\ell}(i)=1$, we have $|g(i)|\le\|g\|_i$; since $\phi_{i,\ell}(0)=0$ for $\ell\ge1$ and $\phi_{i,0}=1$, the coefficient of $\phi_{i,0}$ in $g$ is $g(0)$, so a function that vanishes at $j=0$ has no component along $\phi_{i,0}$. For $g$ on the grid of row $i$ and $h$ on the grid of row $i-1$ define
 \begin{align*}
  (\mathcal D_ig)(j)&=\bigl(1-(i-j)\theta_i\bigr)g(j)-j\theta_i\,g(j-1), & (\mathcal E_ih)(j)&=\frac{i-j}{i}\,h(j)+\frac ji\,h(j-1),\\
  (\mathcal A_ig)(j)&=j\,g(j)-j^2\theta_i\,g(j-1), & (\mathcal A'_ih)(j)&=-\pi_i\,\frac{j^2}{i}\,h(j-1).
@@ -521,84 +528,177 @@ Comparing the coefficients of $x^s$ in \eqref{eq:Urec} gives, for $s\ge1$ and $1
 \begin{equation}\label{eq:frec}
  \mathcal D_if_{i,s}=\pi_i\,\mathcal E_if_{i-1,s}+\mathcal A_if_{i,s-1}+\mathcal A'_if_{i-1,s-1},
 \end{equation}
-with $f_{0,s}=0$ for $s\ge1$ (at $j=0$ both sides vanish). The identities $j\binom{j-1}{\ell}=(j-\ell)\binom{j}{\ell}$ and $j\binom{j}{\ell}=\ell\binom{j}{\ell}+(\ell+1)\binom{j}{\ell+1}$ give
+with $f_{0,s}=0$ for $s\ge1$; at $j=0$ both sides vanish. The identities $j\binom{j-1}{\ell}=(j-\ell)\binom{j}{\ell}$ and $j\binom{j}{\ell}=\ell\binom{j}{\ell}+(\ell+1)\binom{j}{\ell+1}$ give
 \begin{gather*}
  \mathcal D_i\phi_{i,\ell}=\bigl(1-(i-\ell)\theta_i\bigr)\phi_{i,\ell},\qquad \mathcal E_i\phi_{i-1,\ell}=\phi_{i,\ell},\\
  j\,\phi_{i,\ell}(j)=\ell\,\phi_{i,\ell}(j)+(i-\ell)\,\phi_{i,\ell+1}(j),\\
  j\,\phi_{i,\ell}(j-1)=(i-\ell)\,\phi_{i,\ell+1}(j),\qquad \frac ji\,\phi_{i-1,\ell}(j-1)=\phi_{i,\ell+1}(j),
 \end{gather*}
-where a term whose second index exceeds $i$ has coefficient zero or vanishes on the grid. Consequently
+where a term whose index exceeds $i$ has coefficient zero or vanishes on the grid. Consequently
 \begin{align*}
  \mathcal A_i\phi_{i,\ell}&=\ell\,\phi_{i,\ell}+(i-\ell)\,\phi_{i,\ell+1}-\theta_i(i-\ell)\bigl[(\ell+1)\phi_{i,\ell+1}+(i-\ell-1)\phi_{i,\ell+2}\bigr],\\
  \mathcal A'_i\phi_{i-1,\ell}&=-\pi_i\bigl[(\ell+1)\phi_{i,\ell+1}+(i-\ell-1)\phi_{i,\ell+2}\bigr].
 \end{align*}
-Three facts follow. First, since $|\theta_i|\le r/i\le2/i$ and $|\pi_i|\le1+r\le3$,
+Three facts follow.
+
+First, since $|\theta_i|\le r/i\le2/i$ and $|\pi_i|\le1+r\le3$, the sums of the moduli of the coefficients on the right are at most $\ell+(i-\ell)+|\theta_i|(i-\ell)i\le i+|\theta_i|i^2\le3i$ and $|\pi_i|\,i\le3i$, so that
 \[
- \|\mathcal A_ig\|_i\le\bigl(i+|\theta_i|\,i^2\bigr)\|g\|_i\le3i\,\|g\|_i,\qquad \|\mathcal A'_ih\|_i\le3i\,\|h\|_{i-1},
+ \|\mathcal A_ig\|_i\le3i\,\|g\|_i,\qquad \|\mathcal A'_ih\|_i\le3i\,\|h\|_{i-1};
 \]
-and both operators map into the span of the $\phi_{i,\ell}$ with $\ell\ge1$, raising the largest index by at most two. Second, on that span $\mathcal D_i$ is diagonal with entries $1-(i-\ell)\theta_i$, $\ell\ge1$, of modulus at least $7\ell/(8i)\ge7/(8i)$ by the computation in \eqref{eq:denom}; hence $\mathcal D_i^{-1}$ has norm at most $8i/7$ there, and
+both operators map into the span of the $\phi_{i,\ell}$ with $\ell\ge1$, and they raise the largest index by at most two.
+
+Second, on that span $\mathcal D_i$ is diagonal with entries $1-(i-\ell)\theta_i$, $\ell\ge1$, of modulus at least $7\ell/(8i)\ge7/(8i)$ by the computation in \eqref{eq:denom} with $\ell$ in place of $j$; hence $\mathcal D_i^{-1}$ has norm at most $8i/7$ there, and, since $3i\cdot8i/7\le6i^2$,
 \begin{equation}\label{eq:lower}
- \|\mathcal D_i^{-1}\mathcal A_ig\|_i\le6k^2\|g\|_i,\qquad \|\mathcal D_i^{-1}\mathcal A'_ih\|_i\le6k^2\|h\|_{i-1}.
+ \|\mathcal D_i^{-1}\mathcal A_ig\|_i\le6i^2\|g\|_i,\qquad \|\mathcal D_i^{-1}\mathcal A'_ih\|_i\le6i^2\|h\|_{i-1}.
 \end{equation}
-Third, the operator $\mathcal T_i=\mathcal D_i^{-1}\pi_i\mathcal E_i$ sends $\phi_{i-1,\ell}$ to $\phi_{i,\ell}$ times $(1-w)/(1-qw)$, with $w=i\theta_i$ and $q=1-\ell/i$. For $\ell\ge1$ we have $qr<1$, so this quotient is analytic on $|w|\le r$ and its modulus is largest on the circle $|w|=r$; there its square is $(1+r^2-2rc)/(1+q^2r^2-2qrc)$ with $c=\cos\arg w$, a monotone function of $c$, so the maximum is at $w=r$ or $w=-r$. At $w=r$ the quotient is $(r-1)/(1-qr)\le(1/(8k))\cdot8i/(7\ell)\le1/7$, and at $w=-r$ it is $(1+r)/(1+qr)\le1+r\ell/i\le e^{r\ell/i}$. Hence, on functions in the span of the $\phi_{i-1,\ell}$ with $1\le\ell\le2s$,
+
+Third, the operator $\mathcal T_i=\mathcal D_i^{-1}\pi_i\mathcal E_i$ sends $\phi_{i-1,\ell}$, $1\le\ell\le i-1$, to $\phi_{i,\ell}$ times $(1-w)/(1-qw)$, with $w=i\theta_i$ and $q=1-\ell/i$. Put
+\[
+ a=\frac r{1+r}=\frac{8k+1}{16k+1},\qquad\text{so that}\qquad a-\frac12=\frac1{2(16k+1)}\le\frac1{32k},\qquad \frac1{1-a}=1+r\le3.
+\]
+We show that for $1\le\ell\le i$ and $|w|\le r$
+\begin{equation}\label{eq:mult}
+ \left|\frac{1-w}{1-qw}\right|\le\frac1{1-a\ell/i}.
+\end{equation}
+Since $\ell/i\ge1/k>1/(8k+1)=1-1/r$, we have $qr<1$, so the quotient is analytic on $|w|\le r$ and its modulus is largest on the circle $|w|=r$. There, with $c=\cos\arg w$, its square is $(1+r^2-2rc)/(1+q^2r^2-2qrc)$; the denominator is at least $(1-qr)^2>0$, and a quotient of two affine functions of $c$ whose denominator does not vanish on $[-1,1]$ is monotone there (its derivative has constant sign). So the maximum is at $w=r$ or $w=-r$. At $w=-r$ the quotient equals $(1+r)/(1+r-r\ell/i)=(1-a\ell/i)^{-1}$. At $w=r$ it equals
+\[
+ \frac{r-1}{1-qr}=\frac{1/(8k)}{r\ell/i-1/(8k)}\le\frac{1/(8k)}{r/k-1/(8k)}=\frac1{8r-1}<1\le\frac1{1-a\ell/i}.
+\]
+This proves \eqref{eq:mult}. The bound increases with $\ell$; hence, on functions in the span of the $\phi_{i-1,\ell}$ with $1\le\ell\le\ell^*$, where $\ell^*\le i-1$,
 \begin{equation}\label{eq:transfer}
- \|\mathcal T_ih\|_i\le e^{2rs/i}\,\|h\|_{i-1}.
+ \|\mathcal T_ih\|_i\le\bigl(1-a\ell^*/i\bigr)^{-1}\|h\|_{i-1}.
 \end{equation}
+
 By induction on $s$ and $i$ in \eqref{eq:frec}, for $s\ge1$ the function $f_{i,s}$ lies in the span of the $\phi_{i,\ell}$ with $1\le\ell\le\min(i,2s)$: it vanishes at $j=0$, the first term on the right keeps the indices, and the other two raise the largest index of an order-$(s-1)$ function by at most two. In particular $\mathcal D_i$ can be inverted in \eqref{eq:frec}:
 \begin{equation}\label{eq:unroll}
  f_{i,s}=\mathcal T_if_{i-1,s}+\mathcal D_i^{-1}\bigl(\mathcal A_if_{i,s-1}+\mathcal A'_if_{i-1,s-1}\bigr).
 \end{equation}
 
 \subsection{A polynomial bound}
-Let $h_i=\sum_{a=1}^{i}1/a$, with $h_0=0$. We claim that for all $s\ge0$ and $0\le i\le k$,
-\begin{equation}\label{eq:claim}
- \|f_{i,s}\|_i\le(12k^3)^s\,e^{2rs\,h_i}.
+Write $\mathcal P_i=\mathcal D_i^{-1}\mathcal A_i$, which maps row $i$ to row $i$, and $\mathcal P'_i=\mathcal D_i^{-1}\mathcal A'_i$, which maps row $i-1$ to row $i$; and for $0\le c\le b'\le k$ write $\mathcal T_{b'\leftarrow c}=\mathcal T_{b'}\mathcal T_{b'-1}\cdots\mathcal T_{c+1}$, the identity when $b'=c$. A \emph{schedule} of length $s\ge1$ is a sequence $\sigma=((e_1,\tau_1),\dots,(e_s,\tau_s))$ with rows $e_t\in\{1,\dots,k\}$ and types $\tau_t\in\{0,1\}$. Put $\iota_t=e_t-\tau_t$, the row on which the $t$-th step takes its input, and $\mathcal Q_t=\mathcal P_{e_t}$ if $\tau_t=0$, $\mathcal Q_t=\mathcal P'_{e_t}$ if $\tau_t=1$. The schedule is admissible for row $i$ if $\iota_{t+1}\ge e_t$ for $1\le t<s$ and $e_s\le i$. For such a schedule let
+\[
+ \Omega^{(i)}_\sigma=\mathcal T_{i\leftarrow e_s}\,\mathcal Q_s\,\mathcal T_{\iota_s\leftarrow e_{s-1}}\,\mathcal Q_{s-1}\cdots\mathcal T_{\iota_2\leftarrow e_1}\,\mathcal Q_1\,\phi_{\iota_1,0}.
+\]
+We claim that for $s\ge1$ and $1\le i\le k$
+\begin{equation}\label{eq:schedule}
+ f_{i,s}=\sum_{\sigma}\Omega^{(i)}_\sigma,
 \end{equation}
-For $s=0$ this is $\|\phi_{i,0}\|_i=1$. Let $s\ge1$ and assume the claim for order $s-1$. Iterating \eqref{eq:unroll} down the rows, with $f_{0,s}=0$,
+the sum running over the schedules of length $s$ admissible for row $i$. Iterating \eqref{eq:unroll} down the rows, with $f_{0,s}=0$,
 \[
- f_{i,s}=\sum_{a=1}^{i}\mathcal T_i\mathcal T_{i-1}\cdots\mathcal T_{a+1}\,\mathcal D_a^{-1}\bigl(\mathcal A_af_{a,s-1}+\mathcal A'_af_{a-1,s-1}\bigr).
+ f_{i,s}=\sum_{e=1}^{i}\mathcal T_{i\leftarrow e}\bigl(\mathcal P_ef_{e,s-1}+\mathcal P'_ef_{e-1,s-1}\bigr).
 \]
-By \eqref{eq:transfer} the product of the $\mathcal T$ has norm at most $e^{2rs(h_i-h_a)}$, and by \eqref{eq:lower}, the claim for order $s-1$ and $h_{a-1}\le h_a$, the term it is applied to has norm at most $2\cdot6k^2(12k^3)^{s-1}e^{2r(s-1)h_a}$. Since there are $i\le k$ terms,
+For $s=1$ this is \eqref{eq:schedule}, because $f_{e,0}=\phi_{e,0}$ and $f_{e-1,0}=\phi_{e-1,0}$. For $s\ge2$, insert \eqref{eq:schedule} for order $s-1$ and row $e$ or $e-1$ (the term with $e-1=0$ vanishes): the last step has row $e_s=e$ and type $\tau_s$, its input row is $\iota_s=e-\tau_s$, and the preceding steps form a schedule of length $s-1$ admissible for row $\iota_s$, which is exactly the condition $e_{s-1}\le\iota_s$. This proves \eqref{eq:schedule}. There are at most $(2k)^s$ schedules of length $s$.
+
+Fix a schedule $\sigma$ admissible for row $k$ and read $\Omega^{(k)}_\sigma$ from right to left. The propagations $\mathcal T_b$ that occur are those with $b$ in the intervals $(e_t,\iota_{t+1}]$, $1\le t<s$, and $(e_s,k]$; since $e_t\le\iota_{t+1}\le e_{t+1}$, these intervals are disjoint, so each row $b$ occurs at most once as a propagation. Let $J_\sigma$ be the set of these rows and, for every row $b$, let $N_b=\#\{t:e_t<b\}$. If $b\in(e_t,\iota_{t+1}]$, then the steps already applied when $\mathcal T_b$ acts are exactly those with index at most $t$: they satisfy $e_u\le e_t<b$, while the steps with index $u\ge t+1$ satisfy $e_u\ge\iota_{u}\ge\iota_{t+1}\ge b$. The same holds with $t=s$ for $b\in(e_s,k]$. Hence $N_b$ steps have been applied. The constant $\phi_{\iota_1,0}$ has index zero, each step raises the largest index by at most two and leaves no component of index zero, and each propagation keeps the indices. So $\mathcal T_b$ acts on a function in the span of the $\phi_{b-1,\ell}$ with
 \[
- \|f_{i,s}\|_i\le k\cdot12k^2\,(12k^3)^{s-1}e^{2rs\,h_i}=(12k^3)^se^{2rs\,h_i},
+ 1\le\ell\le\ell_b:=\min(2N_b,\,L,\,b-1),\qquad L=\min(2s,k).
 \]
-which is \eqref{eq:claim}. Now $h_k\le1+\log k\le k$, so $2rh_k\le2+2\log k+(1+\log k)/(4k)\le9/4+2\log k$ and $e^{2rh_k}\le e^{9/4}k^2$. With $|f_{k,s}(k)|\le\|f_{k,s}\|_k$ and $12e^{9/4}<500$ this gives, for every $|z|\le r$ and $s\ge1$,
+By \eqref{eq:lower}, \eqref{eq:transfer} and $\|\phi_{\iota_1,0}\|_{\iota_1}=1$,
+\begin{equation}\label{eq:charge}
+ \bigl\|\Omega^{(k)}_\sigma\bigr\|_k\le\prod_{t=1}^s6e_t^2\;\prod_{b\in J_\sigma}\bigl(1-a\ell_b/b\bigr)^{-1}.
+\end{equation}
+The numbers $\ell_b$ depend only on $\sigma$, not on the function being propagated, which is why the bound of each propagation can be taken outside the norm.
+
+We bound the second product. For $b\le2L$ each factor is at most $1/(1-a)\le3$, and there are at most $2L$ such rows. For $b>2L$ put $u_b=a\ell_b/b\le aL/(2L)<1/2$. For $0\le u\le1/2$,
+\[
+ -\log(1-u)=\sum_{n\ge1}\frac{u^n}{n}\le u+\frac{u^2}2\sum_{n\ge0}u^n=u+\frac{u^2}{2(1-u)}\le u+u^2,
+\]
+and $u_b=\ell_b/(2b)+(a-1/2)\ell_b/b$. Using $\ell_b\le L$, $a-1/2\le1/(32k)$, $\sum_{b\le k}1/b\le k$, $a<1$ and $\sum_{b>2L}b^{-2}\le1/(2L)$,
+\[
+ \sum_{b>2L}\Bigl(\frac{a-1/2}{b}\,\ell_b+u_b^2\Bigr)\le\frac{L}{32k}\cdot k+a^2L^2\cdot\frac1{2L}\le\frac{L}{32}+\frac L2=\frac{17L}{32}.
+\]
+For the main term we use $\ell_b\le2N_b$ and exchange the order of summation; every step is counted once, also when several steps have the same row:
+\[
+ \sum_{b\in J_\sigma}\frac{\ell_b}{2b}\le\sum_{b=1}^{k}\frac{N_b}{b}=\sum_{t=1}^s\ \sum_{b=e_t+1}^{k}\frac1b\le\sum_{t=1}^s\int_{e_t}^{k}\frac{d\xi}{\xi}=\sum_{t=1}^s\log\frac k{e_t}.
+\]
+Hence the second product in \eqref{eq:charge} is at most $3^{2L}\mathrm e^{17L/32}\prod_t(k/e_t)$. Since $9\mathrm e^{17/32}<9\mathrm e^{0.54}<9\cdot1.72<18$ and $L\le2s$, this is at most $18^{2s}\prod_t(k/e_t)=324^s\prod_t(k/e_t)$. Therefore
+\[
+ \bigl\|\Omega^{(k)}_\sigma\bigr\|_k\le324^s\prod_{t=1}^s6e_t^2\cdot\frac k{e_t}=324^s\prod_{t=1}^s6ke_t\le(1944\,k^2)^s .
+\]
+By \eqref{eq:schedule}, summing over at most $(2k)^s$ schedules and using $|f_{k,s}(k)|\le\|f_{k,s}\|_k$, we obtain for every $|z|\le r$ and $s\ge1$
 \begin{equation}\label{eq:coef}
- \bigl|[x^s]\,U_{k,k}\bigr|\le(500\,k^5)^s .
+ \bigl|[x^s]\,U_{k,k}\bigr|\le(3888\,k^3)^s\le(6000\,k^3)^s .
 \end{equation}
-Let now $x=1/m$ with $0<x\le10^{-9}k^{-8}$. Then $500k^5x\le1/2$ and $x<1/(16k)$, so the series in $x$ represents $U_{k,k}$ and
+Let now $x=1/m$ with $m\ge12000k^3$, which holds in all cases of Theorem~\ref{thm:allk}. Then $x<1/(16k)$, so the series in $x$ represents $U_{k,k}$, and $6000k^3x\le1/2$, so that
 \begin{equation}\label{eq:eta}
- \sup_{|z|\le r}|U_{k,k}(z)-1|\le\sum_{s\ge1}(500k^5x)^s\le\eta:=1000\,k^5x\le10^{-6}k^{-3}.
+ \sup_{|z|\le r}|U_{k,k}(z)-1|\le\sum_{s\ge1}(6000k^3x)^s\le2\cdot6000k^3x=\eta:=\frac{12000\,k^3}{m}.
 \end{equation}
 
 \subsection{Comparison of the coefficients}
-Under the hypothesis of Theorem~\ref{thm:allk}, $x\le10^{-9}k^{-8}$. By \eqref{eq:eta}, $|U_{k,k}-1|\le\eta<1/2$ on $|z|\le r$, so $U_{k,k}$ has no zero there and its principal logarithm, which vanishes at $z=0$ because $U_{k,k}(0)=1$, satisfies $|\log U_{k,k}|\le\eta/(1-\eta)\le2\eta$. Write
+In the three cases of Theorem~\ref{thm:allk}, \eqref{eq:eta} gives respectively
+\[
+ \text{(i)}\ \eta\le\frac{4\cdot10^{-5}}{k^{3}},\qquad
+ \text{(ii)}\ \eta\le\frac{2\cdot10^{-7}}{(b+1)k^{2}},\qquad
+ \text{(iii)}\ \eta\le\frac{4\cdot10^{-5}}{k^{2}},
+\]
+so $\eta<1/2$ in every case. Hence $|U_{k,k}-1|\le\eta<1/2$ on $|z|\le r$, so $U_{k,k}$ has no zero there and its principal logarithm, which vanishes at $z=0$ because $U_{k,k}(0)=1$, satisfies $|\log U_{k,k}|\le\eta/(1-\eta)\le2\eta$. Write
 \[
  \gamma_j=[z^j]\log F_{k,m,n}(Rz),\qquad \gamma_j^0=[z^j]\log G_k(z),\qquad
  \sigma_j=j\gamma_j,\qquad \sigma_j^0=j\gamma_j^0=\sum_{i=1}^k\lambda_i^{\,j},
 \]
-with logarithms vanishing at $z=0$. Since $F_{k,m,n}(Rz)=G_kU_{k,k}$ near $z=0$, Cauchy's coefficient bound gives $|\gamma_j-\gamma_j^0|\le2\eta r^{-j}$. The sequence $\sigma_j^0$ is log-convex by Cauchy--Schwarz, and $\sigma_j^0\ge\lambda_k^{\,j}=1$. For $j=p-1,p,p+1$ the relative difference between $\sigma_j$ and $\sigma_j^0$ is therefore, since $jr^{-j}\le(p+1)r^{-(p-1)}$ and $\sigma_j^0\ge1$, at most
+with logarithms vanishing at $z=0$. Since $F_{k,m,n}(Rz)=G_kU_{k,k}$, the difference $\log F_{k,m,n}(Rz)-\log G_k(z)$ is the Taylor series of $\log U_{k,k}$ at $0$, and Cauchy's coefficient bound on the circle $|z|=r$ gives $|\gamma_j-\gamma_j^0|\le2\eta r^{-j}$, that is $|\sigma_j-\sigma_j^0|\le2\eta jr^{-j}$. The sequence $\sigma_j^0$ is positive and log-convex by Cauchy--Schwarz. For $p\ge2$ let $\mu_p=\min\{\sigma_{p-1}^0,\sigma_p^0,\sigma_{p+1}^0\}$. Since $jr^{-j}\le(p+1)r^{-(p-1)}$ for $j=p-1,p,p+1$, the relative difference between $\sigma_j$ and $\sigma_j^0$ is at most
 \[
- e=2\eta\,(p+1)\,r^{-(p-1)} .
+ e_p=\frac{2\eta\,(p+1)\,r^{-(p-1)}}{\mu_p}
 \]
-If $e<1$, then as in Section~3.2
+for these three $j$. If $e_p<1$, then $\sigma_{p\pm1}\ge(1-e_p)\sigma_{p\pm1}^0>0$, $|\sigma_p|\le(1+e_p)\sigma_p^0$ and $\sigma_{p-1}^0\sigma_{p+1}^0\ge(\sigma_p^0)^2$, so, as in Section~3.2,
 \[
  p^2\sigma_{p-1}\sigma_{p+1}-(p^2-1)\sigma_p^2
- \ge(\sigma_p^0)^2\bigl[p^2(1-e)^2-(p^2-1)(1+e)^2\bigr],
+ \ge(\sigma_p^0)^2\bigl[p^2(1-e_p)^2-(p^2-1)(1+e_p)^2\bigr],
 \]
-and the bracket $1-(4p^2-2)e+e^2$ is positive once $4p^2e<1$.
+and the bracket $1-(4p^2-2)e_p+e_p^2$ is positive once $4p^2e_p<1$. The inequality $p^2\sigma_{p-1}\sigma_{p+1}>(p^2-1)\sigma_p^2$ is $\gamma_p^2<\gamma_{p-1}\gamma_{p+1}$, after division by $p^2(p^2-1)$, and $a_j=R^{-j}\gamma_j$. It therefore remains to show $4p^2e_p<1$ for all $p\ge2$.
 
-It remains to bound $4p^2e\le12\,\eta\,p^3r^{-(p-1)}$, where we used $p+1\le3p/2$. For $p\ge6$ the binomial theorem gives
+We use two elementary bounds: for $k\ge2$ and every integer $p\ge2$,
+\begin{equation}\label{eq:powbounds}
+ p^3r^{-(p-1)}\le1000\,k^3,\qquad p^4r^{-(p-1)}\le30000\,k^4.
+\end{equation}
+Indeed $\log(1+u)\ge u/(1+u)$ for $u>0$ gives $\log r\ge1/(8k+1)$; put $c'=8k+1\le17k/2$. Then $r^{-(p-1)}=r\cdot r^{-p}\le\frac{17}{16}\mathrm e^{-p/c'}$, because $r\le17/16$. For $J>0$ the function $\xi\mapsto\xi^J\mathrm e^{-\xi/c'}$ on $\xi>0$ has its maximum $(Jc'/\mathrm e)^J$ at $\xi=Jc'$. With $\mathrm e\ge8/3$, where $\mathrm e$ is Euler's number, this gives
 \[
- r^{p-1}\ge\binom{p-1}{3}(8k)^{-3}\ge\frac{p^3}{24576\,k^3},
+ p^Jr^{-(p-1)}\le\frac{17}{16}\Bigl(\frac{3Jc'}{8}\Bigr)^J\le\frac{17}{16}\Bigl(\frac{51J}{16}\,k\Bigr)^J,
 \]
-because $(p-1)(p-2)(p-3)\ge p^3/8$ for $p\ge6$. For $2\le p\le5$ we have $p^3r^{-(p-1)}\le125\le24576\,k^3$. Therefore, for every $p\ge2$,
-\[
- 4p^2e\le12\cdot24576\,k^3\eta=294912\,k^3\eta\le\frac{294912}{10^{6}}<1 .
-\]
-The resulting inequality $p^2\sigma_{p-1}\sigma_{p+1}>(p^2-1)\sigma_p^2$ is $\gamma_p^2<\gamma_{p-1}\gamma_{p+1}$, and $a_j=R^{-j}\gamma_j$. This proves Theorem~\ref{thm:allk}.
+which is $\frac{17}{16}(153/16)^3k^3<930\,k^3$ for $J=3$ and $\frac{17}{16}(51/4)^4k^4<28079\,k^4$ for $J=4$.
 
-\paragraph{Size of the threshold.} The threshold $10^{9}k^{8}$ is polynomial in $k$; no attempt was made to optimize its constants. Versions 1.3 and 1.4 of this paper proved the same statement under the hypothesis $\max(m,n)\ge5000\,k^4\,144^k$, by bounding the weights of the recurrence cell by cell. That threshold is smaller than the present one only for $k=2$ and $k=3$, where Theorem~\ref{thm:main} covers every rectangle.
+Since $p+1\le3p/2$, the first bound in \eqref{eq:powbounds} gives
+\begin{equation}\label{eq:margin}
+ 4p^2e_p=\frac{8\eta\,p^2(p+1)\,r^{-(p-1)}}{\mu_p}\le\frac{12\eta\,p^3r^{-(p-1)}}{\mu_p}\le\frac{12000\,\eta\,k^3}{\mu_p}.
+\end{equation}
+
+\emph{Case (i).} Since $\sigma_j^0\ge\lambda_k^{\,j}=1$, we have $\mu_p\ge1$, and \eqref{eq:margin} gives $4p^2e_p\le12000\eta k^3\le12000\cdot12000\,k^6/(3\cdot10^8k^6)=0.48$.
+
+\emph{Case (iii).} If $n=k$, then $\beta_i=i/k$ and $\lambda_i=1$ for every $i$, so $\sigma_j^0=k$ and \eqref{eq:margin} gives $4p^2e_p\le12000\eta k^2\le12000\cdot12000\,k^5/(3\cdot10^8k^5)=0.48$.
+
+\emph{Case (ii).} Let $n=k+b$. For $0\le d\le k/2$ the pole with index $i=k-d\ge1$ has
+\[
+ \lambda_{k-d}=\frac{(k-d)(k+b)}{k(k+b-d)},\qquad 1-\lambda_{k-d}=\frac{bd}{k(k+b-d)}\le\frac{2bd}{k^2},
+\]
+because $k+b-d\ge k/2$. Put $D_p=\min\{k/2,\ k^2/(4(b+1)(p+1))\}$. For an integer $d$ with $0\le d\le D_p$ we get $0\le1-\lambda_{k-d}\le2b/(4(b+1)(p+1))\le1/(2(p+1))$, so Bernoulli's inequality gives, for $j\le p+1$,
+\[
+ \lambda_{k-d}^{\,j}\ge1-j\,(1-\lambda_{k-d})\ge\frac12 .
+\]
+There are $\lfloor D_p\rfloor+1>D_p$ such integers $d$, all with $d\le k/2\le k-1$, so for $j=p-1,p,p+1$ we have $\sigma_j^0\ge D_p/2$, that is
+\[
+ \frac1{\mu_p}\le\frac2{D_p}=\max\Bigl\{\frac4k,\ \frac{8(b+1)(p+1)}{k^2}\Bigr\}.
+\]
+If the maximum is $4/k$, \eqref{eq:margin} gives $4p^2e_p\le48000\,\eta k^2$. Otherwise, using $(p+1)^2\le9p^2/4$ and the second bound in \eqref{eq:powbounds},
+\[
+ 4p^2e_p\le8\eta\,p^2(p+1)\,r^{-(p-1)}\cdot\frac{8(b+1)(p+1)}{k^2}\le\frac{144\,\eta\,(b+1)\,p^4r^{-(p-1)}}{k^2}\le4320000\,\eta\,(b+1)\,k^2 .
+\]
+Under $m\ge6\cdot10^{10}(b+1)k^5$ we have $\eta\le2\cdot10^{-7}/((b+1)k^2)$, so the two bounds are at most $0.0096$ and $0.864$.
+
+In all three cases $4p^2e_p<1$ for every $p\ge2$. This proves Theorem~\ref{thm:allk}.
+
+\paragraph{Size of the threshold.} The thresholds are polynomial in $k$. The constants are not optimized. The general threshold $3\cdot10^8k^6$ is about $1.9\times10^{10}$ for $k=2$, $2.2\times10^{11}$ for $k=3$, $1.2\times10^{12}$ for $k=4$ and $3.0\times10^{14}$ for $k=10$. When the shorter side equals $k$, the threshold drops to $3\cdot10^8k^5$. Condition (ii) is weaker than condition (iii) when $n=k$ (by a factor $200$), and it improves on condition (i) only when $200(b+1)<k$, that is, only for $k\ge201$ and shorter sides $n<k+k/200-1$; for $k\le200$ it adds nothing to (i).
+
+\begin{corollary}\label{cor:positive}
+Let $1\le k\le\min(m,n)$, and suppose that $k\le3$, or $k\in\{7,8,9\}$, or $k\ge2$ and $(m,n)$ satisfies one of the conditions of Theorem~\ref{thm:allk}. Then all cumulants $\kappa_p(C_{k,m,n})$, $p\ge1$, are positive. In the last case, moreover, $F_{k,m,n}$ has no zero in the closed disk $|t|\le(1+1/(8k))\,mn/k$.
+\end{corollary}
+
+\begin{proof}
+In each of these cases Theorem~\ref{thm:main}, \ref{thm:seven} or~\ref{thm:allk} gives $a_p^2<a_{p-1}a_{p+1}$ for every $p\ge2$. The cost $C_{k,m,n}$ is positive and has a density, so $a_1=\E C_{k,m,n}>0$ and $a_2=\operatorname{Var}(C_{k,m,n})/2>0$. If $a_{p-1}>0$ and $a_p>0$ for some $p\ge2$, then $a_{p+1}>a_p^2/a_{p-1}>0$. By induction $a_p>0$ for all $p\ge1$, and $\kappa_p=p!\,a_p>0$. This is the case of \cite[Conjecture~10]{W26} for these $k,m,n$.
+
+For the disk, use the notation of Section~\ref{sec:allk}, after the transposition there, which does not change $F_{k,m,n}$. By Section~\ref{sec:allk}, $F_{k,m,n}(Rz)=G_k(z)\,U_{k,k}(z)$ as rational functions of $z$, where $G_k=\prod_{a=1}^k(1-\lambda_az)^{-1}$ has no zero, and $U_{k,k}$ is analytic on $|z|\le r$ with $|U_{k,k}-1|\le\eta<1$ there, by \eqref{eq:eta}. Let $|z_0|\le r$. If no factor $1-\lambda_az$ vanishes at $z_0$, then $F_{k,m,n}(Rz_0)=G_k(z_0)U_{k,k}(z_0)\ne0$. If some factors vanish at $z_0$, then $U_{k,k}(z_0)\ne0$ shows that $F_{k,m,n}(Rz)$ has a pole at $z_0$, not a zero. Since $R=mn/k$, the rational function $F_{k,m,n}$ has no zero with $|t|\le r\,mn/k$. In particular there is no zero in the open disk of radius $mn/k$, which is the case of \cite[Conjecture~11]{W26} for these $k,m,n$.
+\end{proof}
+
+\noindent The positivity of all cumulants also gives a zero-free disk through \cite[Proposition~13]{W26}, which excludes zeros of modulus smaller than the pole closest to the origin; the argument above does not use it, and it gives the larger closed disk of radius $(1+1/(8k))\,mn/k$. Both parts of Corollary~\ref{cor:positive} overlap with earlier reports. The notes \cite{TM26} state the positivity of all cumulants when $\max(m,n)\ge1024k^4$, by a comparison with the same product of pole factors on the same disk $|z|\le1+1/(8k)$, and for $k=3$ on every rectangle, and they state a zero-free open disk of radius $mn/k$ when $\max(m,n)\ge18k^{5/2}$. Since their comparison uses the same disk, the larger closed disk above is not claimed as new.
 
 \section{The third cumulant of the square assignment cost}\label{sec:cum3}
 In this section $k=m=n$, and the cost $C_{n,n,n}$ of a minimum perfect matching in an $n\times n$ matrix of independent unit-rate exponential costs is written $C_n$. The letters $A,B,D,E,F,H,I,K,L,M,P,Q,R,S,T,U,V$ and the constant $c_0$ (an absolute constant, possibly different at each occurrence) have their local meaning in this section only. We write $\zeta(s,t)=\sum_{m>j\ge1}m^{-s}j^{-t}$ for $s\ge2$, $t\ge1$.
@@ -3249,22 +3349,373 @@ Section~\ref{sec:rate} suggests that the logarithm is absent, but this is not
 proved. Without the rate of Proposition~\ref{prop:rate}, the replacements of
 \(\kappa_{4,n}\) and \(\kappa_{3,n}^2\) would cost only \(o(1/n)\).
 
+\section{Large square assignments: low orders}\label{sec:squaresigns}
+
+In this section $m=n=k=N$. We write $C_N=C_{N,N,N}$ for the cost of the
+optimal perfect matching of an $N\times N$ matrix of independent unit-rate
+exponential costs, and
+\[
+ a_p(N)=\frac{\kappa_p(C_N)}{p!},\qquad D_p(N)=a_p(N)^2-a_{p-1}(N)a_{p+1}(N).
+\]
+The square case is not covered by the theorems of Section~\ref{sec:allk}.
+The limits $K_p=\lim_{N\to\infty}N^{p-1}\kappa_p(C_N)$ of
+Proposition~\ref{prop:limits} give the sign of $D_p(N)$ for large $N$ at each
+fixed order. We put
+\[
+ \beta_p=\frac{K_p}{p!}=\int_0^1[t^p]\{-\log(1-t\,h_*(u,t)/u)\}\,du,
+ \qquad
+ \Delta_p=\beta_{p-1}\beta_{p+1}-\beta_p^2 ,
+\]
+where the integral is \eqref{cc:Kp} divided by $p!$. These numbers $\beta_p$
+are unrelated to the numbers $\beta_i$ of Section~\ref{sec:allk} and to the
+Edgeworth coefficients of Section~\ref{sec:edgeworth}.
+
+\begin{theorem}\label{thm:squaresigns}
+For each $p\in\{2,3,4,5\}$ there is an integer $N_0(p)$ such that
+\[
+ a_p(N)^2<a_{p-1}(N)\,a_{p+1}(N)\qquad\text{for all }N\ge N_0(p).
+\]
+The proof is computer-assisted. It gives no explicit value of $N_0(p)$, and
+it says nothing about orders $p\ge6$.
+\end{theorem}
+
+The theorem follows from two statements. Lemma~\ref{lem:squarelimit} reduces
+the sign of $D_p(N)$ for large $N$ to the sign of $\Delta_p$.
+Proposition~\ref{prop:squarebox} encloses $\Delta_2,\dots,\Delta_5$.
+
+\begin{lemma}\label{lem:squarelimit}
+For every integer $p\ge2$,
+\[
+ \lim_{N\to\infty}N^{2p-2}D_p(N)=-\Delta_p .
+\]
+Hence, if $\Delta_p>0$, there is $N_0(p)$ with $D_p(N)<0$ for all $N\ge N_0(p)$.
+\end{lemma}
+
+\begin{proof}
+By Proposition~\ref{prop:limits}, for each fixed $j\ge1$ the limit
+$\lim_{N\to\infty}N^{j-1}\kappa_j(C_N)=K_j$ exists, so
+$N^{j-1}a_j(N)\to\beta_j$. For $j=1$ this is $a_1(N)=\E C_N\to\beta_1$. Since
+$(p-2)+p=2(p-1)$,
+\[
+ N^{2p-2}D_p(N)=\big(N^{p-1}a_p(N)\big)^2
+   -\big(N^{p-2}a_{p-1}(N)\big)\big(N^{p}a_{p+1}(N)\big)
+ \longrightarrow\beta_p^2-\beta_{p-1}\beta_{p+1}=-\Delta_p .
+\]
+If $\Delta_p>0$, then $N^{2p-2}D_p(N)<-\Delta_p/2<0$ for all large $N$.
+\end{proof}
+
+The lemma uses only the existence of the three limits $\beta_{p-1}$,
+$\beta_p$, $\beta_{p+1}$ of Proposition~\ref{prop:limits}. It gives no rate,
+and so no explicit $N_0(p)$.
+
+\begin{proposition}\label{prop:squarebox}
+The numbers $\beta_1,\dots,\beta_6$ and $\Delta_2,\dots,\Delta_5$ lie in the
+open intervals of Table~\ref{sq:table}. In particular
+$\Delta_2,\Delta_3,\Delta_4,\Delta_5>0$.
+\end{proposition}
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}ccc@{\qquad}ccc@{}}
+\toprule
+$p$ & lower bound for $\beta_p$ & upper bound for $\beta_p$ &
+$p$ & lower bound for $\Delta_p$ & upper bound for $\Delta_p$\\
+\midrule
+1 & 1.644934066848226 & 1.644934066848227 & & & \\
+2 & 0.885754327377264 & 0.885754327377265 & 2 & 0.1965690507252 & 0.1965690507253\\
+3 & 0.596455383207340 & 0.596455383207341 & 3 & 0.0438596577775 & 0.0438596577776\\
+4 & 0.451161986549768 & 0.451161986549769 & 4 & 0.0134093831342 & 0.0134093831343\\
+5 & 0.363743085149294 & 0.363743085149295 & 5 & 0.0053599321629 & 0.0053599321630\\
+6 & 0.305143093303694 & 0.305143093303695 & & & \\
+\bottomrule
+\end{tabular}
+\caption{Certified enclosures. The program prints integer bounds at scale
+$10^{80}$ for $\beta_p$ and $10^{160}$ for $\Delta_p$; the digits shown are
+those bounds rounded outward.}\label{sq:table}
+\end{table}
+
+Theorem~\ref{thm:squaresigns} follows from Lemma~\ref{lem:squarelimit} and
+Proposition~\ref{prop:squarebox}. The rest of this section proves the
+proposition. The computer-assisted part consists of two steps, carried out
+by one program, \texttt{square\_signs.js}. The first step is an exact
+reduction of each $\beta_p$, $p\le6$, to a rational combination of values
+$\zeta(w)$ of convergent words. The second step evaluates these values in
+interval arithmetic with directed rounding.
+
+\subsection{The exact reduction}
+
+We use the iterated integrals $H_w$, the forms $\omega_0,\omega_1$, the algebra
+$\mathcal A$, the finite parts $\operatorname{fp}_0,\operatorname{fp}_1$ and the
+regularised values $\operatorname{reg}$ of Subsection~\ref{ss:cum4-hpl}, with
+Lemmas~\ref{lem:cum4-local}, \ref{lem:cum4-fp} and~\ref{lem:cum4-prim}.
+Subsection~\ref{ss:cum4-eval} computes the coefficients $\mathcal L_{d,s}$ of
+the solution of \eqref{cc:limit} for $d+s\le4$. The same argument holds for
+$d+s\le6$, for the following reasons.
+\begin{itemize}
+\item The triangular order of the paragraph ``The equation used'' does not
+ depend on $d+s$: at $z^dt^s$ the right side involves only coefficients
+ $\mathcal L_{d',s'}$ with $d'+s'<d+s$, or with $d'+s'=d+s$ and $s'<s$, for
+ every $(d,s)$.
+\item The induction of the paragraph ``Each coefficient lies in $\mathcal A$''
+ uses, for each $(d,s)$, only Lemmas~\ref{lem:cum4-fp} and~\ref{lem:cum4-prim}
+ and the properties of $\mathcal L_{d,s}$ given by Proposition~\ref{prop:limits}
+ ($\mathcal L_{d,s}=\int_0^uf_{d,s}$ with $\mathcal L_{d,s}(u)\to0$ as
+ $u\to0$). Proposition~\ref{prop:limits} gives them for every $(d,s)$.
+ So $\mathcal L_{d,s}=G_{d,s}-\operatorname{fp}_0(G_{d,s})$ for every $(d,s)$,
+ where $G_{d,s}\in\mathcal A$ is the primitive of $f_{d,s}$ given by
+ Lemma~\ref{lem:cum4-prim}.
+\item The paragraph ``The integral'' is stated for every $p$: with
+ $g_p=[t^p]\{-\log(1-th_*/u)\}$ and a primitive $G_p\in\mathcal A$,
+ $\beta_p=K_p/p!=\operatorname{fp}_1(G_p)-\operatorname{fp}_0(G_p)$.
+\end{itemize}
+The integrand $g_p$ involves $\mathcal L_{1,0},\dots,\mathcal L_{1,p-1}$, and
+$\mathcal L_{1,p-1}$ is preceded by all coefficients with $d+s\le p$. For
+$p\le6$ these are the $21$ coefficients with $d\ge1$ and $d+s\le6$. By the
+paragraph ``The algebra and finite parts'' of Subsection~\ref{ss:cum4-hpl},
+$\operatorname{fp}_0(G_p)$ is rational and $\operatorname{fp}_1(G_p)$ is a
+rational combination of values $\zeta(w)$ of convergent words $w$. So
+\[
+ \beta_p=r_p+\sum_wc_{p,w}\,\zeta(w),
+\]
+a finite sum with rational $c_{p,w}$ and a rational number $r_p$.
+
+Taking a finite part discards the local terms with negative powers and with
+positive powers of the logarithm. In each case where the program takes a
+finite part, the function has a finite limit, by Proposition~\ref{prop:limits}
+as above. So these terms vanish by Lemma~\ref{lem:cum4-fp}, and the program
+does not need to check this separately.
+
+The program stores elements of $\mathcal A$ as rational combinations of
+$u^i(1-u)^jH_w$. It multiplies them by the shuffle. It reduces $u^i(1-u)^j$ by
+the partial fractions $u^i(1-u)^j=u^i(1-u)^{j-1}-u^{i+1}(1-u)^{j-1}$ ($j>0$),
+$u^i(1-u)^j=u^{i-1}(1-u)^j-u^{i-1}(1-u)^{j+1}$ ($i>0>j$) and
+$u^i(1-u)^j=u^{i+1}(1-u)^j+u^i(1-u)^{j+1}$ ($i,j<0$), and it forms primitives by
+the rules in the proof of Lemma~\ref{lem:cum4-prim}. The finite part of
+$u^i(1-u)^jH_w$ at $1$ is $\sum_{l=0}^{-j}\binom il(-1)^lc_{-j-l}$, where
+$c_n$ is the coefficient of $(1-u)^n(\log(1-u))^0$ in the local form of $H_w$
+at $1$; it is zero for $j>0$. The constants $\operatorname{reg}(w)$ are reduced
+to convergent words by the two steps of Subsection~\ref{ss:cum4-hpl}. The local
+forms are carried to the power $12$, and the program stops with an error if a
+higher power is needed. It never does. For $p=1$ the program uses
+$\beta_1=\zeta(2)=\zeta(01)$. For $2\le p\le6$ it performs the reduction
+above. All arithmetic in this step is exact rational arithmetic. The finite
+parts at $0$ of the primitives $G_p$ are zero, and $\operatorname{fp}_1(G_p)$
+has no rational constant term, so $r_p=0$. The values obtained
+for $p\le4$ agree with $K_2=4\zeta(2)-4\zeta(3)$, with the constant of
+Theorem~\ref{thm:cum3} and with Theorem~\ref{thm:cum4}, each divided by $p!$.
+This agreement is used as a check, not as an input.
+
+\subsection{Interval evaluation}
+
+For a word $y=y_1\cdots y_j$, $\tau(y)=(1-y_j)(1-y_{j-1})\cdots(1-y_1)$ is the
+word read backwards with the letters exchanged, as in
+Subsection~\ref{ss:cum4-hpl}.
+
+\begin{lemma}\label{lem:sqsplit}
+If $w$ is convergent, then
+\begin{equation}\label{sq:split}
+ \zeta(w)=\sum_{w=yz}H_{\tau(y)}(\tfrac12)\,H_{z}(\tfrac12),
+\end{equation}
+summed over the $|w|+1$ factorizations of $w$ into a prefix $y$ and a suffix $z$.
+Every nonempty word $\tau(y)$ and $z$ in \eqref{sq:split} ends with $1$. Every
+factor is a positive number, given by the nested series of the paragraph
+``Series and values at one'' of Subsection~\ref{ss:cum4-hpl} at $u=\frac12$.
+\end{lemma}
+
+\begin{proof}
+Let $n=|w|$. For a convergent word, and for a word ending with $1$ at a point
+$x<1$, repeated use of the definition gives
+$H_w(x)=\int_{x>t_1>\cdots>t_n>0}\prod_i\omega_{w_i}(t_i)\,dt$ with a positive
+integrand. For $x=1$ the left side is $\zeta(w)$. Split the simplex for $x=1$
+according to the number $j$ of coordinates larger than $\frac12$. By Tonelli's
+theorem,
+\[
+ \zeta(w)=\sum_{j=0}^{n}\Big(\int_{1>t_1>\cdots>t_j>\frac12}\prod_{i\le j}\omega_{w_i}(t_i)\Big)
+   \Big(\int_{\frac12>t_{j+1}>\cdots>t_n>0}\prod_{i>j}\omega_{w_i}(t_i)\Big).
+\]
+The second factor is $H_z(\frac12)$ with $z=w_{j+1}\cdots w_n$. In the first,
+put $s_i=1-t_i$. Then $\omega_a(1-s)=\omega_{1-a}(s)$ and the order reverses to
+$\frac12>s_j>\cdots>s_1>0$. So the first factor is $H_{\tau(y)}(\frac12)$ with
+$y=w_1\cdots w_j$. The change of variables has Jacobian of absolute value
+one, so no sign appears. Since $w$ begins with $0$, $\tau(y)$ ends with $1$.
+Since $w$ ends with $1$, so does $z$.
+\end{proof}
+
+Each $\zeta(w)$ is evaluated by \eqref{sq:split}. Let $y=0^{a_1-1}1\cdots0^{a_d-1}1$
+end with $1$, with depth $d$. Then
+$H_y(\frac12)=\sum_{n_1>\cdots>n_d\ge1}2^{-n_1}n_1^{-a_1}\cdots n_d^{-a_d}$. Its
+$n_1$-th outer term is $2^{-n_1}n_1^{-a_1}$ times a sum over
+$n_1>n_2>\cdots>n_d\ge1$ of terms at most one. There are at most $n_1^{d-1}$
+such terms, so the outer term is at most $n_1^{d-1}2^{-n_1}$. The program sums
+the outer terms with $n_1\le192$. For $n\ge193$ the ratio of consecutive
+majorants is
+\[
+ \frac{(n+1)^{d-1}2^{-n-1}}{n^{d-1}2^{-n}}\le\frac{194^{d-1}}{2\cdot193^{d-1}}\le\frac34 .
+\]
+The program verifies the last inequality, $2\cdot194^{d-1}\le3\cdot193^{d-1}$,
+in integers for every depth that occurs. So the tail after $192$ terms lies in
+$[0,\,4\cdot193^{d-1}2^{-193}]$. All quantities are integers at scale $10^{80}$.
+The inner sums and the outer sum are accumulated with every division rounded
+down for the lower bound and up for the upper bound. All terms are positive,
+so these are a lower and an upper bound for the truncated sum, and the tail
+bound is added to the upper bound. The products in \eqref{sq:split} multiply
+positive lower bounds rounded down and positive upper bounds rounded up. In
+the rational combination for $\beta_p$, a negative coefficient multiplies the
+upper bound into the lower sum and the lower bound into the upper sum. Each
+product is rounded outward. This gives integers $\ell_p<\beta_p10^{80}<h_p$.
+All lower bounds are positive. Hence
+\[
+ \ell_{p-1}\ell_{p+1}-h_p^2<\Delta_p\,10^{160}<h_{p-1}h_{p+1}-\ell_p^2 ,
+\]
+computed exactly in integers. The program stops with an error unless the left
+side is positive. It prints the integers from which Table~\ref{sq:table} was
+rounded outward. This proves Proposition~\ref{prop:squarebox}.
+
+\paragraph{Programs.}
+The certificate is \texttt{square\_signs.js}. It runs in about $45$ seconds
+under Node.js and needs no input. Its output file \texttt{square\_signs.out}
+contains the twelve integers for $\beta_1,\dots,\beta_6$ at scale $10^{80}$ and
+the eight integers for $\Delta_2,\dots,\Delta_5$ at scale $10^{160}$. A separate
+program, \texttt{square\_signs\_check.py}, is not part of the proof. It needs
+Python~3 with numpy, scipy and mpmath, and runs in about $90$ seconds. It reads
+that output and checks three things. First, the closed forms for
+$\beta_1,\dots,\beta_4$ lie in the boxes. Second, a floating-point solution of
+\eqref{cc:limit} gives $\beta_1,\dots,\beta_6$ within $10^{-7}$ of the boxes.
+Here a Taylor series at $u=0$ is computed by Picard iteration and summed on
+$[0,\frac12]$, and an ODE in $-\log(1-u)$ for the rescaled coefficients
+$(1-u)^{d-1}\mathcal L_{d,s}$ covers $[\frac12,1)$; the observed differences are
+below $5\cdot10^{-11}$. Third, the exact recurrence for $C_N$, evaluated in
+$90$-digit arithmetic, gives $D_p(N)<0$ for $p=2,\dots,5$ and $N=1,\dots,200$.
+
+\paragraph{Finite sizes.}
+The third check is a computation, not a proof. At every size $N\le200$ it
+finds $D_p(N)<0$ for $p=2,3,4,5$. At $N=200$ the scaled values
+$-N^{2p-2}D_p(N)$ are $0.193924$, $0.043906$, $0.013346$ and $0.005342$ for
+$p=2,3,4,5$, to be compared with the values of $\Delta_p$ in
+Table~\ref{sq:table}. Theorem~\ref{thm:squaresigns} asserts the inequality only
+for $N\ge N_0(p)$, with $N_0(p)$ not explicit.
+
+\section{A Gamma mixture for perfect matchings}\label{sec:mixture}
+In this section $m=n=k$. Write $C_k=C_{k,k,k}$ for the minimum cost of a perfect matching in a $k$ by $k$ matrix $(w_{ij})$ of independent unit-rate exponentials, and $F_{k,k,k}(t)=\E e^{tC_k}$. The distribution of $C_k$ has a representation that does not come from the recurrence of \cite{W26}. It uses the description of an optimal assignment by dual variables (potentials) in the form of shortest-path distances, and the exact change of variables to rooted shortest-path potentials of Mordant \cite[Lemma~2.1 and Proposition~2.3]{M26}, here for exponential instead of uniform costs.
+
+\begin{proposition}\label{prop:mixture}
+Let $k\ge1$. There is a probability measure $\mu_k$ on $[k,\infty)$ such that
+\[
+ F_{k,k,k}(t)=\int_{[k,\infty)}\Big(\frac{\lambda}{\lambda-t}\Big)^{2k-1}d\mu_k(\lambda)
+ \qquad\text{for every complex $t$ with $\Re t<k$.}
+\]
+Equivalently, $C_k$ has the law of $G/\Lambda$, where $G$ has the Gamma distribution of shape $2k-1$ and rate one, and $\Lambda\ge k$ is independent of $G$ with law $\mu_k$.
+\end{proposition}
+
+\begin{proof}
+\emph{Reduction to the identity.} For a permutation $\sigma$ of $\{1,\dots,k\}$ let $\mathcal D_\sigma$ be the event that $\sigma$ is an optimal assignment. The law of the matrix is invariant under permutations of the columns, and such a permutation does not change $C_k$. Hence $\PP(C_k\in A,\,\mathcal D_\sigma)$ does not depend on $\sigma$. Two distinct permutations have equal cost only on a null set, so the events $\mathcal D_\sigma$ cover the sample space and overlap only in a null set. Therefore
+\begin{equation}\label{eq:mix-red}
+ \PP(C_k\in A)=k!\,\PP(C_k\in A,\,\mathcal D)\qquad\text{for every Borel set }A,
+\end{equation}
+where $\mathcal D=\mathcal D_{\mathrm{id}}$ is the event that the diagonal is optimal.
+
+\emph{Optimality as a cycle condition.} Write $x_i=w_{ii}$ and $y_{ij}=w_{ij}$ for $i\ne j$. On the complete directed graph with vertex set $\{1,\dots,k\}$ give the edge $i\to j$ ($i\ne j$) the weight $y_{ij}-x_i$. A permutation $\sigma$ is a disjoint union of directed cycles $i\to\sigma(i)$, and the cost of $\sigma$ minus the cost of the identity equals the sum of the weights of these cycles, because every vertex $i$ moved by $\sigma$ contributes $y_{i\sigma(i)}-x_i$. Conversely, every simple directed cycle is the cycle of the permutation that moves exactly its vertices along it. Since the weight of a closed walk is a sum of weights of simple cycles, $\mathcal D$ holds exactly when no directed cycle has negative weight. Apart from a null set, no directed cycle has weight zero and no two distinct directed paths with the same endpoints have equal weight. Indeed each such equality is a nontrivial linear equation in the independent continuous variables $x_i,y_{ij}$, because two distinct edge sets differ in at least one variable $y_{ij}$. We discard this null set.
+
+\emph{Shortest-path potentials.} On $\mathcal D$ let $u_j$ be the minimum weight of a directed path from $1$ to $j$, with $u_1=0$. This is finite, and shortest walks are simple paths, because there is no negative cycle. By the uniqueness above, the shortest path to each vertex is unique. Its initial segments are shortest paths, so the last edges of these paths form a spanning arborescence $T$ rooted at $1$ (a tree in which every vertex other than $1$ has exactly one incoming edge). Put
+\[
+ a_{ij}=x_i+u_j-u_i\qquad(i\ne j).
+\]
+Bellman's inequalities $u_j\le u_i+y_{ij}-x_i$ hold for every edge, with equality on the edges of $T$. That is, $y_{ij}=a_{ij}$ for $ij\in T$ and $y_{ij}\ge a_{ij}$ for $ij\notin T$. The inequality off $T$ is strict, since equality would give a second shortest path or a directed cycle of weight zero. As $y_{ij}\ge0$, we get $a_{ij}\ge0$ on $T$ and $y_{ij}>(a_{ij})_+$ off $T$, apart from a further null set.
+
+\emph{The converse.} Fix an arborescence $T$ rooted at $1$. Take $x\in(0,\infty)^k$ and $u\in\mathbb R^k$ with $u_1=0$ and $a_{ij}\ge0$ for $ij\in T$. Set $y_{ij}=a_{ij}$ for $ij\in T$ and choose $y_{ij}>(a_{ij})_+$ for $ij\notin T$. The reduced weights $y_{ij}-a_{ij}$ are then nonnegative and vanish exactly on $T$. Along a directed cycle the terms $u_j-u_i$ cancel, so the weight of the cycle equals the sum of its reduced weights. An arborescence contains no directed cycle, so every directed cycle uses an edge outside $T$, and its weight is positive; hence the diagonal is optimal. Along a directed path from $1$ to $j$ the weight equals $u_j$ plus the sum of its reduced weights. So every such path has weight at least $u_j$, the path in $T$ has weight exactly $u_j$, and every other path has larger weight. Hence $u$ is the vector of shortest distances and $T$ is the shortest-path arborescence. Consequently, up to null sets, the map $(x,y)\mapsto(x,u,(y_{ij})_{ij\notin T})$ is a bijection from $\mathcal D\cap\{\text{the arborescence is }T\}$ onto
+\[
+ R_T=\{x\in(0,\infty)^k,\ u_1=0,\ a_{ij}\ge0\ (ij\in T),\ y_{ij}>(a_{ij})_+\ (ij\notin T)\}.
+\]
+For fixed $x$, the map from the $k-1$ tree values $(y_{ij})_{ij\in T}$ to $(u_2,\dots,u_k)$ is $u_j=u_{q(j)}+y_{q(j)j}-x_{q(j)}$, where $q(j)$ is the parent of $j$ in $T$. Listing the vertices so that each parent precedes its children, this map is affine with a unit triangular matrix. Its Jacobian is one.
+
+\emph{The density.} The joint density of the matrix is $\exp(-\sum_{i,j}w_{ij})$. Under the bijection, the tree entries equal $a_{ij}=(a_{ij})_+$, and integrating each non-tree entry over $y_{ij}>(a_{ij})_+$ gives the factor $e^{-(a_{ij})_+}$. Hence $(x,u_2,\dots,u_k)$ has density
+\[
+ \mathbf 1\{a_{ij}\ge0\text{ for all }ij\in T\}\exp\Big(-\sum_i x_i-\sum_{i\ne j}(a_{ij})_+\Big)
+\]
+on $\mathcal D\cap\{\text{the arborescence is }T\}$. Several arborescences can satisfy the indicator for the same $(x,u)$, and all of them carry the same exponential. Summing over $T$, the density of $(x,u_2,\dots,u_k)$ on $\mathcal D$ is
+\[
+ \mathcal N(x,u)\exp\Big(-\sum_i x_i-\sum_{i\ne j}(a_{ij})_+\Big),
+\]
+where $\mathcal N(x,u)$ is the number of arborescences rooted at $1$ all of whose edges satisfy $a_{ij}\ge0$. Next,
+\[
+ \sum_{i\ne j}a_{ij}=(k-1)\sum_i x_i+\sum_{i\ne j}(u_j-u_i)=(k-1)\sum_i x_i,
+\]
+and $a_+=a+(-a)_+$ for real $a$. Therefore the exponent equals
+\[
+ -k\sum_i x_i-\sum_{i\ne j}(u_i-u_j-x_i)_+ .
+\]
+
+\emph{Scaling.} On $\mathcal D$ the cost is $C_k=r:=\sum_i x_i$. Write $x=rp$ with $p$ in the unit simplex, in the coordinates $p_1,\dots,p_{k-1}$, and $u=rv$ with $v_1=0$. The first change has Jacobian $r^{k-1}$ and the second $r^{k-1}$. The count $\mathcal N$ depends only on the signs of the $a_{ij}$, so $\mathcal N(x,u)=\mathcal N(p,v)$, and the exponent becomes $-r(k+\eta(p,v))$ with
+\[
+ \eta(p,v)=\sum_{i\ne j}(v_i-v_j-p_i)_+\ \ge0 .
+\]
+By \eqref{eq:mix-red}, $C_k$ has density
+\begin{equation}\label{eq:mix-density}
+ \rho_k(r)=k!\int \mathcal N(p,v)\,r^{2k-2}e^{-r(k+\eta(p,v))}\,dp\,dv\qquad(r>0),
+\end{equation}
+the integral being over the open simplex in $p$ and over $v\in\{0\}\times\mathbb R^{k-1}$.
+
+\emph{Gamma integration.} For real $t<k$ the integrand $e^{tr}\rho_k(r)$ is nonnegative. By Tonelli's theorem and $\int_0^\infty r^{2k-2}e^{-r(\lambda-t)}dr=(2k-2)!\,(\lambda-t)^{-(2k-1)}$,
+\[
+ F_{k,k,k}(t)=\int k!\,(2k-2)!\,\mathcal N(p,v)\,(k+\eta)^{-(2k-1)}\Big(\frac{k+\eta}{k+\eta-t}\Big)^{2k-1}dp\,dv .
+\]
+Let $\mu_k$ be the image of the measure $k!\,(2k-2)!\,\mathcal N(p,v)(k+\eta(p,v))^{-(2k-1)}\,dp\,dv$ under $(p,v)\mapsto k+\eta(p,v)$. It is carried by $[k,\infty)$, and $t=0$ gives $\mu_k([k,\infty))=F_{k,k,k}(0)=1$. This proves the formula for real $t<k$. For complex $t$ with $\Re t<k$ we have $|e^{tr}|=e^{r\Re t}$, so the integrals above converge absolutely, and Fubini's theorem gives the same identity. Finally, a Gamma variable of shape $2k-1$ and rate $\lambda$ has moment generating function $(\lambda/(\lambda-t))^{2k-1}$, which gives the equivalent form.
+\end{proof}
+
+\begin{corollary}\label{cor:wedge}
+Let $k\ge2$, $t\in\mathbb C$ and $z=t/k\ne1$. If $|\arg(1-z)|<\pi/(2k-1)$, with the principal argument, then $F_{k,k,k}(t)\ne0$. (For $k=1$, $F_{1,1,1}(t)=1/(1-t)$ has no zeros in $\Re t<1$.)
+\end{corollary}
+
+\begin{proof}
+Since $k\ge2$, we have $|\arg(1-z)|<\pi/3<\pi/2$, so $\Re(1-z)>0$, hence $\Re t<k$ and Proposition~\ref{prop:mixture} applies. Write $\theta=\arg(1-z)$ and $s=k/\lambda\in(0,1]$ for $\lambda\ge k$. Then $\lambda/(\lambda-t)=(1-sz)^{-1}$. The point $1-sz=(1-s)\cdot1+s(1-z)$ lies on the segment from $1$ to $1-z$. Both endpoints lie in the closed sector between the rays of angle $0$ and $\theta$, which has opening $|\theta|<\pi/2$ and is convex. Since $\Re(1-sz)=(1-s)+s\Re(1-z)>0$, we have $1-sz\ne0$, and $\arg(1-sz)$ lies in the closed interval between $0$ and $\theta$. It follows that $(1-sz)^{-(2k-1)}$ is nonzero, with argument in the closed interval $J$ between $0$ and $-(2k-1)\theta$, of length $(2k-1)|\theta|<\pi$. Let $\varphi$ be the midpoint of $J$. Then $\Re\big(e^{-i\varphi}(1-sz)^{-(2k-1)}\big)>0$ for every $\lambda\ge k$. Integrating against the probability measure $\mu_k$ gives $\Re\big(e^{-i\varphi}F_{k,k,k}(t)\big)>0$.
+\end{proof}
+
+\paragraph{Sharpness for the class.}
+Corollary~\ref{cor:wedge} uses only that $\mu_k$ is a probability measure on $[k,\infty)$, and for that class and $k\ge2$ the angle cannot be enlarged. Put $\alpha=2k-1$, fix $c>0$, and let $\mu=(\delta_k+c\,\delta_\Lambda)/(1+c)$. As $\Lambda\to\infty$, the corresponding transform $\big((1-z)^{-\alpha}+c(1-zk/\Lambda)^{-\alpha}\big)/(1+c)$ converges, locally uniformly on $\Re z<1$, to $\big((1-z)^{-\alpha}+c\big)/(1+c)$. This limit vanishes at $1-z=c^{-1/\alpha}e^{\pm i\pi/\alpha}$, on the boundary rays $|\arg(1-z)|=\pi/\alpha$; since $\alpha\ge3$, these points satisfy $\Re z<1$. By Hurwitz's theorem, for every $\delta>0$ some such mixture has a zero with $|\arg(1-z)|<\pi/(2k-1)+\delta$.
+
+\paragraph{Larger shapes.}
+Let $\alpha>\alpha'>0$. If $G_\alpha$ has the Gamma distribution of shape $\alpha$ and rate one, and $B$ has the Beta$(\alpha',\alpha-\alpha')$ distribution and is independent of $G_\alpha$, then $BG_\alpha$ has the Gamma distribution of shape $\alpha'$ and rate one. Take $\alpha'=2k-1$, with $G_\alpha$, $B$ and $\Lambda$ independent. Then $G/\Lambda$ in Proposition~\ref{prop:mixture} has the law of $G_\alpha/(\Lambda/B)$, where $\Lambda/B\ge\Lambda\ge k$ is independent of $G_\alpha$. So Proposition~\ref{prop:mixture} implies the same representation with any real shape $\alpha\ge2k-1$ and rates at least $k$. A larger shape gives a narrower wedge $\pi/\alpha$ in the argument of Corollary~\ref{cor:wedge}, so the shape $2k-1$ gives the widest one.
+
+\paragraph{Size two.}
+For $k=2$ there is one arborescence, $1\to2$. With $p=(p_1,1-p_1)$ and $v=(0,v_2)$ we have $\mathcal N=\mathbf 1\{v_2\ge-p_1\}$, and $\eta=0$ for $-p_1\le v_2\le p_2$ and $\eta=v_2-p_2$ for $v_2>p_2$. The weight $k!\,(2k-2)!=4$ then gives
+\[
+ \mu_2=\tfrac12\,\delta_2+4\lambda^{-3}\,d\lambda\quad\text{on }(2,\infty),
+\]
+of total mass $\tfrac12+\tfrac12=1$, and
+\[
+ F_{2,2,2}(t)=\frac12\Big(\frac{2}{2-t}\Big)^3+4\int_2^\infty\frac{d\lambda}{(\lambda-t)^3}
+ =\frac{4}{(2-t)^3}+\frac{2}{(2-t)^2}=\frac{8-2t}{(2-t)^3}.
+\]
+This agrees with the direct computation. $C_2$ is the minimum of two independent Gamma variables of shape two and rate one, so $\PP(C_2>x)=(1+x)^2e^{-2x}$, its density is $(2x+2x^2)e^{-2x}$, and its transform is $2(2-t)^{-2}+4(2-t)^{-3}$. The only zero, $t=4$, has $z=2$ and lies outside the wedge of Corollary~\ref{cor:wedge}.
+
+\paragraph{The atom at the smallest rate.}
+For every $k$ the measure $\mu_k$ has an atom at $\lambda=k$. The set where $\eta=0$, that is $v_i-v_j\le p_i$ for all $i\ne j$, contains a neighbourhood of every point with $v=0$ and $p$ in the open simplex. On this set all $a_{ij}$ are nonnegative, so $\mathcal N$ equals the number $k^{k-2}$ of arborescences rooted at $1$ in the complete directed graph. The atom therefore has mass $k!\,(2k-2)!\,k^{-(2k-1)}k^{k-2}$ times the volume of $\{\eta=0\}$, which is positive. For $k=2$ the mass is $\tfrac12$. In particular the bound $\lambda\ge k$ on the rates cannot be raised.
+
+\paragraph{What the representation does not give.}
+In the variable $z=t/k$ the wedge of Corollary~\ref{cor:wedge} is the cone with vertex $z=1$, opening towards the negative real axis, with half-angle $\pi/(2k-1)$. Inside the unit disk it contains the segment $[-1,1)$. Its points on the unit circle are the $e^{i\phi}$ with $|\phi|>\pi(2k-3)/(2k-1)$. It shrinks to the ray $(-\infty,1)$ as $k$ grows. It does not contain the zero-free disk of radius $mn/k=k$ in $t$ conjectured in \cite[Conjecture~11]{W26}, and Corollary~\ref{cor:wedge} proves no case of that conjecture. The representation also gives no information on the signs of the cumulants or on the log-convexity studied in this paper. A mixture of the form in Proposition~\ref{prop:mixture} can have negative cumulants. For example, let $k\in\{2,3\}$, so that the shape $5$ is at least $2k-1$ and the remark on larger shapes applies. If $G$ has shape $5$ and $\Lambda$ takes the values $k$ and $10k$ with probability $\tfrac12$ each, then $\kappa_5(G/\Lambda)<0$ and $\kappa_6(G/\Lambda)<0$. This follows from the exact moments $\E(G/\Lambda)^j=\frac{(j+4)!}{4!}\E\Lambda^{-j}$.
+
+\paragraph{An exact moment test.}
+If $C_k$ has the law of $G/\Lambda$ with $G$ of shape $\alpha$ and $\Lambda\ge k$ independent, then $m_j=\E C_k^j\,\Gamma(\alpha)/\Gamma(\alpha+j)$ is the $j$-th moment of $1/\Lambda\in(0,1/k]$. So the Hankel matrices $(m_{i+j})$, $(m_{i+j+1})$, $(m_{i+j}/k-m_{i+j+1})$ and $(m_{i+j+1}/k-m_{i+j+2})$ are positive semidefinite (the fourth family follows from the first three; it is kept as a further check), and all their leading principal minors are nonnegative. The moments $\E C_k^j$ are rational and follow exactly from the recurrence of \cite{W26}. In exact rational arithmetic, with moments up to order $20$ and matrices up to order $10$, all these minors are positive for $\alpha=2k-1$ and $2\le k\le8$, as Proposition~\ref{prop:mixture} requires. For $\alpha=2k-2$ and each $k$ with $2\le k\le7$, one of these leading minors is negative. Hence for $2\le k\le7$, $C_k$ is not a mixture of Gamma distributions of shape $2k-2$ with rates at least $k$. The computation is in the program \texttt{gamma\_mixture\_checks.py}, which also verifies the identity for $k=2$ and the cumulant example above. The program \texttt{gamma\_mixture\_k3\_simulation.py} evaluates \eqref{eq:mix-density} for $k=3$ by Monte Carlo integration with a fixed seed and compares the resulting transform with the exact one at several real and complex points. It is an illustration only and is not part of the proof.
+
+\paragraph{Relation to the literature.}
+The first part of the proof (the reduction to the diagonal with the factor $k!$, optimality as the absence of negative cycles, the charts given by shortest-path potentials and arborescences with Jacobian one, and the sum over arborescences) follows Mordant \cite[Section~2]{M26}, with the root fixed at the vertex $1$. For uniform costs Mordant obtains in this way an exact finite-$n$ density of the diagonal costs and the potentials, and uses it to prove a central limit theorem for $C_n$. For exponential costs the non-tree entries integrate to $e^{-(a_{ij})_+}$, and the identity $\sum_{i\ne j}a_{ij}=(k-1)\sum_ix_i$ together with the scaling in $r$ then gives the Gamma mixture of Proposition~\ref{prop:mixture}.
+
 \section{Discussion}
 A general reason to expect late-order log-convexity is visible from the rational factorization. If the positive pole of smallest modulus $R$ has multiplicity $d$, and all other poles and all zeros lie strictly farther away, then $a_p=dR^{-p}(1+O(\rho^p))/p$ for some $\rho<1$. Consequently
 \[
  D_p\sim-\frac{d^2R^{-2p}}{p^2(p^2-1)}.
 \]
-Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three, seven, eight and nine address those gaps separately, and Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough. Theorem~\ref{thm:cum3} is of a different kind: it concerns the single order three on the square, where Theorem~\ref{thm:allk} does not apply. Theorem~\ref{thm:cum4} gives the limit at order four in the same way. Sections~\ref{sec:connected} and~\ref{sec:edgeall} treat all orders on the square at once, but only their sizes, their limits, the rate of these limits and the resulting Edgeworth expansions, not the signs of the determinants $D_p$.
+Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three, seven, eight and nine address those gaps separately, and Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough. Theorem~\ref{thm:cum3} is of a different kind: it concerns the single order three on the square, where Theorem~\ref{thm:allk} does not apply. Theorem~\ref{thm:cum4} gives the limit at order four in the same way. Sections~\ref{sec:connected} and~\ref{sec:edgeall} treat all orders on the square at once, but only their sizes, their limits, the rate of these limits and the resulting Edgeworth expansions. Theorem~\ref{thm:squaresigns} uses these limits for the signs of the determinants $D_p$ on the square, but only for $p=2,\dots,5$ and only for all sufficiently large sizes, with no explicit size; the inequality on the square at every order, or at every size, is not proved here. Proposition~\ref{prop:mixture} represents the square cost in a different way; it does not imply log-convexity.
 
 \section{How this work was carried out}
 
-{\sloppy The work in this paper was carried out by the author with the use of two AI systems, Astra~6.2 (OpenAI) and Claude Fable~5.2 (Anthropic), under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
+{\sloppy The modeling work in this paper was carried out by the author with the use of two AI systems, Astra~6.2 (OpenAI) and Claude Fable~5.2 (Anthropic), under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
 
-\textbf{Status of the claims:} \emph{Proved in the text:} Theorem~\ref{thm:allk} and Theorem~\ref{thm:cum3}, in full, with no computer assistance (the programs for the third cumulant check its finite formula and its integrals and tabulate the remainder; no step of the proof rests on them); Theorem~\ref{thm:cumbound}, Propositions~\ref{prop:limits} and~\ref{prop:fact}, Theorem~\ref{thm:edge1} and Proposition~\ref{cor:dist}, in full, with no computer assistance (the programs of Section~\ref{sec:connected} check the connected identity, tabulate cumulants, solve the limit equation numerically, evaluate the constants and simulate the distances; no step of the proofs rests on them); Proposition~\ref{prop:rate}, Theorem~\ref{thm:edgeworth} and Proposition~\ref{cor:second}, in full, with no computer assistance (the program of Subsection~\ref{sec:rate} tabulates the remainders; no step of the proofs rests on it; the constant $K_4$ in Proposition~\ref{cor:second} is the value of Theorem~\ref{thm:cum4}); for Theorem~\ref{thm:cum4}, the setting up of the iterated integrals, the justification of each finite part, the duality merge, the reductions to ordinary zeta values and the checking of Table~\ref{tab:cum4-cert}; Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$); for $k=9$ the arguments that turn the certified facts into the theorem (Lemmas~\ref{lem:counts9}, \ref{lem:bulkzero9} and~\ref{lem:edgezeros9} given the certified circles, cuts and identities, the bounds of Lemmas~\ref{lem:absorb9} and~\ref{lem:perturb9}, the passage from the orders $54$ and $116$ to all larger orders in Proposition~\ref{prop:tails9}, the Schur--Cohn criterion and the formal expansion of $b_p$). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=9$: the numerator $P_9$ (computed in two ways that agree, with the case $m=9$ computed separately), the identities of Lemma~\ref{lem:axis9}, the absence of zeros on the six circles and the signs on the three cuts (exact Bernstein-coefficient certificates), the exact comparisons at the orders $54$ and $116$, the nested identity \eqref{eq:nested9}, the orders below $54$ and $116$ for $n\ge64$ (one interval certificate for $m=9$ and one affine-interval certificate for $m\ge10$, both with directed rounding) and the $1{,}596$ rectangles with $n\le64$ (exact integer arithmetic, with the Schur--Cohn test in directed interval arithmetic). For $k=7$, $8$ and $9$ the rectangles with $n\ge64$ are covered by a single interval certificate (for $k=9$ one for $m=9$ and one for $m\ge10$), not by two separately written ones. For Theorem~\ref{thm:cum4}: the exact solution of the limit equation in iterated integrals and the coefficients of $K_4$ in them (exact rational arithmetic), the coefficient bookkeeping of the duality merge, the elimination among the multiple zeta values of weight six (exact rational arithmetic) and the enclosures of $K_4$ (rounding to a grid in both directions); a further program confirms the value by a method without iterated integrals. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function; for the third cumulant, the urn identity \cite[Theorem~5.2]{W05} and the predicted value of the constant \cite[\S1.4]{W26}; for Section~\ref{sec:connected}, the ghost recurrence \cite[Eq.~(9) and Theorem~8]{W26}, the exact mean \cite{LW04,NPS05}, the variance asymptotic with its rate \cite[Theorem~7.1]{W05}, the formula of \cite{Vallender73} for the Wasserstein distance, the Fourier inversion theorem and, for Section~\ref{sec:edgeall}, the classical form of Edgeworth expansions \cite[Ch.~XVI]{Feller71}; for Section~\ref{sec:cum4}, the duality and the shuffle and stuffle product relations of multiple zeta values, which are standard (see \cite{Hoffman92}) and are proved again in Subsections~\ref{ss:cum4-hpl} and~\ref{ss:cum4-zeta}.
+\textbf{Status of the claims:} \emph{Proved in the text:} Theorem~\ref{thm:allk} and Corollary~\ref{cor:positive} in the range of Theorem~\ref{thm:allk}, in full, with no computer assistance (a program checks the numerical constants of Section~\ref{sec:allk}; no step of the proof rests on it); Theorem~\ref{thm:cum3}, in full, with no computer assistance (the programs for the third cumulant check its finite formula and its integrals and tabulate the remainder; no step of the proof rests on them); Theorem~\ref{thm:cumbound}, Propositions~\ref{prop:limits} and~\ref{prop:fact}, Theorem~\ref{thm:edge1} and Proposition~\ref{cor:dist}, in full, with no computer assistance (the programs of Section~\ref{sec:connected} check the connected identity, tabulate cumulants, solve the limit equation numerically, evaluate the constants and simulate the distances; no step of the proofs rests on them); Proposition~\ref{prop:rate}, Theorem~\ref{thm:edgeworth} and Proposition~\ref{cor:second}, in full, with no computer assistance (the program of Subsection~\ref{sec:rate} tabulates the remainders; no step of the proofs rests on it; the constant $K_4$ in Proposition~\ref{cor:second} is the value of Theorem~\ref{thm:cum4}); Lemma~\ref{lem:squarelimit}; Proposition~\ref{prop:mixture} and Corollary~\ref{cor:wedge}, in full, with no computer assistance (a program checks the case $k=2$ and the cumulant example of Section~\ref{sec:mixture}, and a simulation illustrates the case $k=3$; no step of the proofs rests on them); for Theorem~\ref{thm:cum4}, the setting up of the iterated integrals, the justification of each finite part, the duality merge, the reductions to ordinary zeta values and the checking of Table~\ref{tab:cum4-cert}; Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$); for $k=9$ the arguments that turn the certified facts into the theorem (Lemmas~\ref{lem:counts9}, \ref{lem:bulkzero9} and~\ref{lem:edgezeros9} given the certified circles, cuts and identities, the bounds of Lemmas~\ref{lem:absorb9} and~\ref{lem:perturb9}, the passage from the orders $54$ and $116$ to all larger orders in Proposition~\ref{prop:tails9}, the Schur--Cohn criterion and the formal expansion of $b_p$); Corollary~\ref{cor:positive} for $k\le3$ and $k=7,8,9$, given Theorems~\ref{thm:main} and~\ref{thm:seven}, which are computer-assisted for $k=3,7,8,9$. \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=9$: the numerator $P_9$ (computed in two ways that agree, with the case $m=9$ computed separately), the identities of Lemma~\ref{lem:axis9}, the absence of zeros on the six circles and the signs on the three cuts (exact Bernstein-coefficient certificates), the exact comparisons at the orders $54$ and $116$, the nested identity \eqref{eq:nested9}, the orders below $54$ and $116$ for $n\ge64$ (one interval certificate for $m=9$ and one affine-interval certificate for $m\ge10$, both with directed rounding) and the $1{,}596$ rectangles with $n\le64$ (exact integer arithmetic, with the Schur--Cohn test in directed interval arithmetic). For $k=7$, $8$ and $9$ the rectangles with $n\ge64$ are covered by a single interval certificate (for $k=9$ one for $m=9$ and one for $m\ge10$), not by two separately written ones. For Theorem~\ref{thm:cum4}: the exact solution of the limit equation in iterated integrals and the coefficients of $K_4$ in them (exact rational arithmetic), the coefficient bookkeeping of the duality merge, the elimination among the multiple zeta values of weight six (exact rational arithmetic) and the enclosures of $K_4$ (rounding to a grid in both directions); a further program confirms the value by a method without iterated integrals. For Theorem~\ref{thm:squaresigns}: the exact reduction of $\beta_1,\dots,\beta_6$ to multiple zeta values (exact rational arithmetic), their enclosures and the signs of $\Delta_2,\dots,\Delta_5$ (directed rounding), all by one program; a further program checks the values by a floating-point solution of the limit equation and the signs at the sizes $N\le200$. For Section~\ref{sec:mixture}: the exact moment test (exact rational arithmetic), which shows that for $2\le k\le7$ the cost is not a mixture of Gamma distributions of shape $2k-2$ with rates at least $k$. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function; for the third cumulant, the urn identity \cite[Theorem~5.2]{W05} and the predicted value of the constant \cite[\S1.4]{W26}; for Section~\ref{sec:connected}, the ghost recurrence \cite[Eq.~(9) and Theorem~8]{W26}, the exact mean \cite{LW04,NPS05}, the variance asymptotic with its rate \cite[Theorem~7.1]{W05}, the formula of \cite{Vallender73} for the Wasserstein distance, the Fourier inversion theorem and, for Section~\ref{sec:edgeall}, the classical form of Edgeworth expansions \cite[Ch.~XVI]{Feller71}; for Section~\ref{sec:cum4}, the duality and the shuffle and stuffle product relations of multiple zeta values, which are standard (see \cite{Hoffman92}) and are proved again in Subsections~\ref{ss:cum4-hpl} and~\ref{ss:cum4-zeta}; for Section~\ref{sec:mixture}, the change of variables to rooted shortest-path potentials of \cite[Section~2]{M26}.
 
-\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$ and $k=7,8,9$. For every other size the inequality is proved only when $\max(m,n)\ge10^{9}k^{8}$, a threshold that is explicit and polynomial in $k$ but very large; for $k=4,5,6$ and $k\ge10$ nothing is asserted for the rectangles below it. The main statement concerns an unnumbered observation. The conjecture of \cite{W26} on positivity of the cumulants is not addressed. On zero-free disks the paper contains only the by-products for $k=7$, $8$ and $9$ stated at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, which rest on the same certificates as Theorem~\ref{thm:seven} and were reported earlier by others, as said there. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. The exponent $13/6$ of the remainder in Theorem~\ref{thm:cum3} is not sharp, and that theorem alone gives no rate of convergence in distribution. In Section~\ref{sec:connected} the constants $M_p$ of Theorem~\ref{thm:cumbound} are not explicit and the constant $C_1=218$ of Proposition~\ref{prop:fact} is not optimized; the threshold beyond which the proof of Theorem~\ref{thm:edge1} works is not explicit and very large, so the Edgeworth expansion and the two distance formulas are asymptotic statements; the limits of $\sqrt n$ times the distances are given without a rate; closed forms of the limits of $n^{p-1}\kappa_p(C_n)$ are proved only for $p\le4$, and for $p=4$ the evaluation is computer-assisted. In Section~\ref{sec:edgeall} the exponents $A_p$ and the constants of Proposition~\ref{prop:rate} and Theorem~\ref{thm:edgeworth} are not explicit and not uniform in the order, so the expansions of every order are asymptotic statements; whether the power of $\log n$ in Proposition~\ref{prop:rate} is needed is not proved. Nothing in Sections~\ref{sec:connected} to~\ref{sec:edgeall} concerns rectangular boards. The normal limit itself was known \cite{M26,TM26}, and cumulant bounds of order $n^{1-p}$ and a Kolmogorov bound of order $n^{-1/2}$ were stated earlier in \cite{TM26}. No priority is claimed.
+\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$ and $k=7,8,9$. For every other size the inequality is proved only in the three ranges of Theorem~\ref{thm:allk}, whose thresholds ($3\cdot10^{8}k^{6}$ in general, $3\cdot10^{8}k^{5}$ when the shorter side equals $k$) are explicit and polynomial in $k$ but very large; for $k=4,5,6$ and $k\ge10$ nothing is asserted for the rectangles below them. The main statement concerns an unnumbered observation. The conjectures of \cite{W26} on positivity of the cumulants and on a zero-free disk are settled only in the cases of Corollary~\ref{cor:positive}, which overlap with earlier public notes \cite{TM26} (in particular, positivity was stated there for $\max(m,n)\ge1024k^4$ and for $k=3$), and in the by-products for $k=7$, $8$ and $9$ at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, which rest on the same certificates as Theorem~\ref{thm:seven} and were reported earlier by others, as said there. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. The exponent $13/6$ of the remainder in Theorem~\ref{thm:cum3} is not sharp, and that theorem alone gives no rate of convergence in distribution. In Section~\ref{sec:connected} the constants $M_p$ of Theorem~\ref{thm:cumbound} are not explicit and the constant $C_1=218$ of Proposition~\ref{prop:fact} is not optimized; the threshold beyond which the proof of Theorem~\ref{thm:edge1} works is not explicit and very large, so the Edgeworth expansion and the two distance formulas are asymptotic statements; the limits of $\sqrt n$ times the distances are given without a rate; closed forms of the limits of $n^{p-1}\kappa_p(C_n)$ are proved only for $p\le4$, and for $p=4$ the evaluation is computer-assisted. In Section~\ref{sec:edgeall} the exponents $A_p$ and the constants of Proposition~\ref{prop:rate} and Theorem~\ref{thm:edgeworth} are not explicit and not uniform in the order, so the expansions of every order are asymptotic statements; whether the power of $\log n$ in Proposition~\ref{prop:rate} is needed is not proved. Theorem~\ref{thm:squaresigns} holds only at the orders $p=2,\dots,5$ and only for all sufficiently large sizes, without an explicit size and not uniformly in $p$; nothing is asserted on the square for $p\ge6$ or for small sizes. Proposition~\ref{prop:mixture} does not imply log-convexity or a case of \cite[Conjecture~11]{W26}, and the exact moment test excludes the shape $2k-2$ only for $2\le k\le7$. Nothing in Sections~\ref{sec:connected} to~\ref{sec:mixture} concerns rectangular boards. The normal limit itself was known \cite{M26,TM26}, and cumulant bounds of order $n^{1-p}$ and a Kolmogorov bound of order $n^{-1/2}$ were stated earlier in \cite{TM26}. No priority is claimed.
 
-{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity, mpmath for two programs of Section~\ref{sec:cum3}, four of Section~\ref{sec:connected}, one of Section~\ref{sec:cum4} and one of Section~\ref{sec:edgeall}, and NumPy and SciPy for two programs of Section~\ref{sec:connected}) and Node.js for the two interval certificates of size three, the programs of sizes seven, eight and nine, and three programs of Section~\ref{sec:cum4}.\par}
+{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity, mpmath for two programs of Section~\ref{sec:cum3}, four of Section~\ref{sec:connected}, one of Section~\ref{sec:cum4}, one of Section~\ref{sec:edgeall} and one of Section~\ref{sec:squaresigns}, NumPy and SciPy for two programs of Section~\ref{sec:connected} and one of Section~\ref{sec:squaresigns}, and NumPy for one program of Section~\ref{sec:mixture}) and Node.js for the two interval certificates of size three, the programs of sizes seven, eight and nine, three programs of Section~\ref{sec:cum4} and the certificate of Section~\ref{sec:squaresigns}.\par}
 
 \begin{thebibliography}{99}
 \bibitem{A01} D.~J. Aldous, The $\zeta(2)$ limit in the random assignment problem, \emph{Random Structures \& Algorithms} 18 (2001), 381--418. \href{https://doi.org/10.1002/rsa.1015}{doi:10.1002/rsa.1015}.
@@ -3280,7 +3731,7 @@ Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, wh
 \bibitem{NPS05} C. Nair, B. Prabhakar and M. Sharma, Proofs of the Parisi and Coppersmith--Sorkin random assignment conjectures, \emph{Random Structures \& Algorithms} 27 (2005), 413--444. \href{https://doi.org/10.1002/rsa.20084}{doi:10.1002/rsa.20084}.
 \bibitem{MO26} GitHub user zianyan233, Zero-free disks for minimum bipartite matching costs, report and programs, 7 December 2026. Repository \href{https://github.com/zianyan233/mo-open-problems-notes}{github.com/zianyan233/mo-open-problems-notes}, folder \texttt{matching-2602.07563}.
 
-\bibitem{TM26} GitHub user tharunekam, Research notes on arXiv:2602.07563, 3--8 December 2026. Repository \href{https://github.com/tharunekam/math-work}{github.com/tharunekam/math-work}, folder \texttt{research/lefttosolve/arxiv-2602.07563}, commit \texttt{ce124cf}.
+\bibitem{TM26} {\raggedright GitHub user tharunekam, Research notes on arXiv:2602.07563, 3--8 December 2026. Repository \href{https://github.com/tharunekam/math-work}{github.com/tharunekam/math-work}, folder \texttt{research/lefttosolve/arxiv-2602.07563}, commit \texttt{ce124cf}, and file \texttt{research/math-fleet/workers/w08/runs/20261203T2155Z-resume/\allowbreak wastlund/analytic/rectangular-positive-cumulants.md}, commit \texttt{c553f89}.\par}
 
 \bibitem{Vallender73} S.~S. Vallender, Calculation of the Wasserstein distance between probability distributions on the line, \emph{Theory of Probability and Its Applications} 18 (1973), 784--786.
 

@@ -1,12 +1,12 @@
 # Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles, and Cumulants and Normal Approximation of the Square Assignment Cost
 
-Tohid Atashbar. Version v1.9, 15 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v2.0, 15 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 1.9: https://doi.org/10.5281/zenodo.25253060 . Version 1.8: https://doi.org/10.5281/zenodo.25252808 . Version 1.7: https://doi.org/10.5281/zenodo.25252424 . Version 1.6: https://doi.org/10.5281/zenodo.25252205 . Version 1.5: https://doi.org/10.5281/zenodo.25250928 . Version 1.3: https://doi.org/10.5281/zenodo.25250244 . Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
 
 ## What this is
 
-A short paper (`paper/log_convex_cumulants.pdf`, with its LaTeX source) and the programs behind its
+A paper (`paper/log_convex_cumulants.pdf`, with its LaTeX source) and the programs behind its
 computer-assisted parts, with their saved outputs (`code/`, `outputs/`).
 
 ## Summary
@@ -17,7 +17,8 @@ divided by p!). In Section 4.2 of arXiv:2602.07563, Wästlund suggests that the 
 paper shows that the opposite strict inequality, a_p^2 < a_{p-1} a_{p+1}, holds at every order p >= 2
 
 - for matching sizes k = 1, 2, 3 and k = 7, 8, 9, for every admissible m and n;
-- for every matching size k >= 2, whenever max(m, n) >= 10^9 k^8.
+- for every matching size k >= 2, whenever max(m, n) >= 3*10^8 k^6, or max(m, n) >= 6*10^10 (min(m, n) - k + 1) k^5,
+  or min(m, n) = k and max(m, n) >= 3*10^8 k^5.
 
 Already the 2 x 2 perfect matching gives a_2^2 - a_1 a_3 = -97/3072.
 
@@ -50,7 +51,10 @@ The statement for every size is proved in the text without computer assistance: 
 rectangle is very long, the transform is a small analytic perturbation of an explicit product of k pole factors, and a
 Cauchy estimate carries the log-convexity of the unperturbed coefficients over to the true ones. The size of the
 perturbation is bounded by expanding it in powers of 1/max(m, n), with coefficients written in a Newton basis
-on the rows of the recurrence; this gives a threshold that is polynomial in k.
+on the rows of the recurrence, and each perturbation is charged only to the rows above it; this gives thresholds
+that are polynomial in k. As a consequence all cumulants are positive in every case covered (for the long
+rectangles and for k = 3 this was stated earlier in public notes, referenced in the paper), and in the long
+rectangles the moment generating function has no zero in the closed disk of radius (1 + 1/(8k)) mn/k.
 
 Version 1.7 adds a result on a different question about the same cumulants. For the minimum cost C_n of a perfect
 matching in an n by n matrix, n^2 kappa_3(C_n) converges to
@@ -84,11 +88,25 @@ Edgeworth expansions of every fixed order r for the distribution function and th
 standardized cost, with error O(n^(-(r+1)/2)) and constants that are not explicit; at order two the expansion is
 written with K_3 and K_4. These proofs are in the text; one program tabulates the remainders of the limits.
 
+Version 2.0 lowers the thresholds for every size (Section 8, proof in the text, one program checks its constants)
+and adds two sections on the square cost. Section 13 shows that a_p^2 < a_(p-1) a_(p+1) for the n by n perfect
+matching for p = 2, 3, 4, 5 and all sufficiently large n, without an explicit size: n^(2p-2) (a_p^2 - a_(p-1) a_(p+1))
+tends to beta_p^2 - beta_(p-1) beta_(p+1) with beta_p = K_p/p!, and certified enclosures of beta_1, ..., beta_6
+give the signs. The enclosures are computer-assisted: one program reduces each beta_p exactly to multiple zeta
+values and encloses them with directed rounding; a second program checks the values in floating point and the
+signs for n <= 200. Section 14 shows, with Mordant's change of variables to shortest-path potentials, that the
+k by k perfect matching cost is a positive mixture of Gamma distributions of shape 2k - 1 with rates at least k;
+this gives a zero-free wedge for its moment generating function. The proof is in the text; programs check the
+case k = 2 and an exact moment test, and a simulation illustrates k = 3.
+
 Limits. All rectangles are covered only for k <= 3 and k = 7, 8, 9. For every other size the inequality is proved
-only above the threshold 10^9 k^8, which is explicit and polynomial in k but very large; below
-it nothing is asserted for k = 4, 5, 6 or k >= 10. The zero-free disks for
+only above the thresholds 3*10^8 k^6 (and 3*10^8 k^5 when the shorter side equals k), which are explicit and
+polynomial in k but very large; below them nothing is asserted for k = 4, 5, 6 or k >= 10. The zero-free disks for
 k = 7, 8, 9 were reported earlier by others (references in the paper). The result concerns an
-unnumbered observation; the conjecture of that paper on positivity of the cumulants is not addressed. The
+unnumbered observation. The conjectures of that paper on positivity of the cumulants and on a zero-free disk
+are settled only in the cases covered, and these are largely not new: earlier public notes state positivity in the
+wider range max(m,n) >= 1024 k^4 and for k = 3 on every rectangle, and a zero-free open disk of radius mn/k when
+max(m,n) >= 18 k^(5/2) (references in the paper). The
 counterexample itself is already implicit in the coefficients printed there, and the transforms used are known;
 no priority is claimed. The certificates are programs, not formal proofs, and for k = 7, 8 and 9 the
 rectangles with n >= 64 are covered by a single interval certificate (two separate regions for k = 9), not by two
@@ -99,12 +117,20 @@ explicit and very large, so the expansion and the two distance limits are asympt
 rate; closed forms of the limits of n^(p-1) kappa_p(C_n) are proved only for p <= 4, and for p = 4 the evaluation is
 computer-assisted. In Section 12 the exponents A_p and the constants are not explicit and not uniform in the order,
 so the expansions of every order are asymptotic statements, and whether the power of log n in the rate is needed
-is not proved. Nothing in Sections 10 to 12 concerns rectangular boards;
+is not proved. The signs on the square in Section 13 hold only for p = 2 to 5 and only for all sufficiently large n,
+without an explicit size and not uniformly in p; nothing is asserted there for p >= 6 or for small n. The Gamma
+mixture of Section 14 does not imply log-convexity or a zero-free disk of radius mn/k, and the exact moment test
+excludes the shape 2k - 2 only for 2 <= k <= 7. Nothing in Sections 10 to 14 concerns rectangular boards;
 the normal limit, cumulant bounds of order n^(1-p) and a Kolmogorov bound of order n^(-1/2)
 were stated earlier by others (references in the paper).
 
 ## Versions
 
+- v2.0 (15 December 2026): the thresholds for every size are now 3*10^8 k^6 in general and 3*10^8 k^5 when the
+  shorter side equals k (Theorem 3, new proof in Section 8); positivity of all cumulants in every case covered and a
+  zero-free disk for the long rectangles (Corollary 1); the signs for p = 2 to 5 on large squares (Theorem 9, new
+  Section 13) and a Gamma mixture for the k by k cost (Proposition 10 and Corollary 2, new Section 14); five
+  programs.
 - v1.9 (15 December 2026): adds the fourth cumulant limit in zeta values, the rate of every fixed cumulant limit and
   Edgeworth expansions of every order for the square assignment cost (Theorems 7 and 8, Propositions 7 and 8, new
   Sections 11 and 12, six programs).
@@ -132,7 +158,7 @@ paper: `pdflatex log_convex_cumulants.tex`, twice, in `paper/`.
 
 ## How this work was carried out
 
-The work in this paper was carried out by the author with the use of two AI systems, Astra 6.2 (OpenAI) and
+The modeling work in this paper was carried out by the author with the use of two AI systems, Astra 6.2 (OpenAI) and
 Claude Fable 5.2 (Anthropic), under the author's direction and step-by-step guidance; see the section of that
 name in the paper. The author is responsible for the content and for any errors.
 

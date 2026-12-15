@@ -1,0 +1,17 @@
+k=2: recurrence series = (8-2t)/(2-t)^3 = transform of mu_2 through t^40, mass 1: True
+k=2: shape 3, rates >= 2: all leading minors positive (sizes up to 10): True
+      shape 2: negative leading minor of order 2 of (m_{i+j}) (value -1.562e-02) -> not a Gamma(2) mixture with rates >= 2
+k=3: shape 5, rates >= 3: all leading minors positive (sizes up to 10): True
+      shape 4: negative leading minor of order 3 of (m_{i+j}) (value -1.459e-08) -> not a Gamma(4) mixture with rates >= 3
+k=4: shape 7, rates >= 4: all leading minors positive (sizes up to 10): True
+      shape 6: negative leading minor of order 5 of (m_{i+j}) (value -4.309e-28) -> not a Gamma(6) mixture with rates >= 4
+k=5: shape 9, rates >= 5: all leading minors positive (sizes up to 10): True
+      shape 8: negative leading minor of order 8 of (m_{i+j}) (value -1.832e-81) -> not a Gamma(8) mixture with rates >= 5
+k=6: shape 11, rates >= 6: all leading minors positive (sizes up to 10): True
+      shape 10: negative leading minor of order 6 of (b m_{i+j} - m_{i+j+1}) (value -2.978e-57) -> not a Gamma(10) mixture with rates >= 6
+k=7: shape 13, rates >= 7: all leading minors positive (sizes up to 10): True
+      shape 12: negative leading minor of order 9 of (b m_{i+j} - m_{i+j+1}) (value -1.358e-130) -> not a Gamma(12) mixture with rates >= 7
+k=8: shape 15, rates >= 8: all leading minors positive (sizes up to 10): True
+      shape 14: no negative leading minor found up to order 10
+shape 5, rates {k,10k} equal weights: kappa_5 = -211.476, kappa_6 = -1074.58 (in units of 1/k^p), both negative: True
+all checks passed
