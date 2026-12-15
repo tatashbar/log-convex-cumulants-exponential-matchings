@@ -2,7 +2,7 @@
 
 Tohid Atashbar. Version v1.3, 15 December 2026. Not yet peer reviewed.
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 1.3: https://doi.org/10.5281/zenodo.25250244 . Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
 
 ## What this is
 
