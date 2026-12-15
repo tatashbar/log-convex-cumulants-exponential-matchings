@@ -1,0 +1,6 @@
+Part A: 158 (k,m,n) cases, 1106 exact point tests passed (L41 = ghost = clock = forward, table identity, transfer); Taylor coefficients to order 10 agree for k <= 5.
+Part B: k=1, m,n,t symbolic: L_{k,k} = f_1(1): True
+Part B: k=2, m,n,t symbolic: L_{k,k} = f_1(1): True
+Part B: k=3, m,n,t symbolic: L_{k,k} = f_1(1): True
+Part B: k=4, m,n,t symbolic: L_{k,k} = f_1(1): True
+Part B: k=5, m,n,t symbolic: L_{k,k} = f_1(1): True
