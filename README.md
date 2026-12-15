@@ -1,6 +1,6 @@
 # Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Selected Sizes, Long Rectangles, and the Square Assignment Cost
 
-Tohid Atashbar. Version v2.1, 15 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v2.2, 15 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 2.1: https://doi.org/10.5281/zenodo.25256442 . Version 2.0: https://doi.org/10.5281/zenodo.25253545 . Version 1.9: https://doi.org/10.5281/zenodo.25253060 . Version 1.8: https://doi.org/10.5281/zenodo.25252808 . Version 1.7: https://doi.org/10.5281/zenodo.25252424 . Version 1.6: https://doi.org/10.5281/zenodo.25252205 . Version 1.5: https://doi.org/10.5281/zenodo.25250928 . Version 1.3: https://doi.org/10.5281/zenodo.25250244 . Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
 
@@ -19,8 +19,13 @@ paper shows that the opposite strict inequality, a_p^2 < a_{p-1} a_{p+1}, holds 
 - for matching sizes k = 1, 2, 3 and k = 7, 8, 9, for every admissible m and n;
 - for every matching size k >= 2, whenever max(m, n) >= 10^6 k^5, for every smaller side and also for the tilted
   laws at every tilt below the first pole; at a fixed order p it suffices that max(m, n) >= 600 p^3 k^2;
-- with an absolute constant C that is not given numerically, whenever max(m, n) >= C k^3, or min(m, n) = k and
-  max(m, n) >= C k^(5/2), or max(m, n) >= C beta^(-2) k^2 with beta = 1 - k/min(m, n) > 0.
+- with an absolute constant C that is not given numerically, whenever max(m, n) >= C k^(5/2), or
+  max(m, n) >= C (1 + min(m, n) - k)^(1/2) k^(9/4) (so C k^(9/4) when min(m, n) = k), or
+  max(m, n) >= C beta^(-2) k^2 with beta = 1 - k/min(m, n) > 0;
+- with a constant C(eta, M) that is not given numerically, whenever (1 + eta) k <= min(m, n) <= M k for fixed
+  eta > 0 and M > 1 + eta, and max(m, n) >= C(eta, M) k;
+- with an absolute constant C that is not given numerically, whenever min(m, n) >= 2k and
+  max(m, n) >= C k log(k + 1).
 
 Already the 2 x 2 perfect matching gives a_2^2 - a_1 a_3 = -97/3072.
 
@@ -49,18 +54,26 @@ with directed rounding (628 and 1,550 cells), and the 1,596 rectangles with 9 <=
 integer computations (largest tail start 2,241). As a by-product there is no zero in the closed disk of
 radius mn/9.
 
-The statements for every size are proved in the text without computer assistance (Sections 8 and 9). Both start
+The statements for every size are proved in the text without computer assistance (Sections 8 to 12). All start
 from an exact recurrence for the moment generating function, derived from Wästlund's recurrence, in which the
 transform is an explicit product of k pole factors times a correction; this recurrence is in earlier public notes
 (references in the paper). Section 8 bounds the logarithm of the correction on a disk slightly larger than the unit
 disk by writing it as a product of nearly diagonal operators, and a Cauchy estimate carries the log-convexity of
 the product part over to the true coefficients, at every tilt; this gives the explicit bounds 10^6 k^5 and
 600 p^3 k^2. Section 9 bounds the correction on a larger keyhole-shaped region and its coefficients more finely,
-with constants that are absolute but not given numerically. As a consequence all cumulants are positive in every
+with constants that are absolute but not given numerically. Section 10 refines both estimates when the shorter
+side stays between (1 + eta) k and M k, which gives a width linear in k, with a constant that depends on eta and M
+and is not given numerically. Section 11 shows that, when the shorter side is at least 2k, a width C k log(k + 1)
+suffices, with an absolute constant that is not given numerically; whether the logarithm is needed is not known.
+Section 12 lowers the width C k^3 of Section 9 to C k^(5/2) for every shape, and to
+C (1 + min(m, n) - k)^(1/2) k^(9/4), which is C k^(9/4) when min(m, n) = k, again with an absolute constant
+that is not given numerically.
+As a consequence all cumulants are positive in every
 case covered, and when max(m, n) >= 1000 k^2 the moment generating function has no zero in the closed disk of
 radius (1 + 1/(8k)) mn/k. Positivity was stated earlier in public notes for max(m, n) >= 1024 k^4, for
 min(m, n) = k and max(m, n) >= 1024 k^3, and for k = 3; the same notes state a zero-free open disk of radius mn/k
-when max(m, n) >= 10 k^2 and on every rectangle for 4 <= k <= 14 (references in the paper).
+when max(m, n) >= 10 k^2, when max(m, n) >= C k with an absolute constant C, and on every rectangle for
+4 <= k <= 14 (references in the paper).
 
 Version 1.7 adds a result on a different question about the same cumulants. For the minimum cost C_n of a perfect
 matching in an n by n matrix, n^2 kappa_3(C_n) converges to
@@ -69,7 +82,7 @@ n^(-13/6) (1 + log n)^4 in kappa_3(C_n) itself. Wästlund predicted this constan
 from a preliminary calculation; the paper gives a proof with a remainder. The proof is in the text; the programs check
 its finite formula and its integrals and tabulate the remainder.
 
-Version 1.8 adds all cumulants of the same square cost (Section 11). For every fixed order p, |kappa_p(C_n)| <= M_p n^(1-p);
+Version 1.8 adds all cumulants of the same square cost (Section 14). For every fixed order p, |kappa_p(C_n)| <= M_p n^(1-p);
 the limit of n^(p-1) kappa_p(C_n) exists and is given by an integral over the solution of an explicit limit
 equation; and a bound that holds for all orders at once, together with an independent Gamma component of the
 cost, gives the first Edgeworth term of the standardized cost with error O(1/n). As a consequence, sqrt(n) times
@@ -82,24 +95,24 @@ with an unspecified constant. The proofs are
 in the text; the programs check the identity used, tabulate cumulants, solve the limit equation numerically,
 evaluate the constants and simulate the two distances.
 
-Version 1.9 adds two sections on the same square cost. Section 12 evaluates the fourth limit:
+Version 1.9 adds two sections on the same square cost. Section 15 evaluates the fourth limit:
 K_4/24 = 8 zeta(2) - 24 zeta(3) + 17 zeta(4) + 92 zeta(5) - 48 zeta(2) zeta(3) + 18 zeta(3)^2 - (169/6) zeta(6)
 - 120 zeta(7) + 48 zeta(2) zeta(5) + 30 zeta(3) zeta(4), so that K_4 = 10.8278876771944 to thirteen
 decimals. The evaluation is computer-assisted: programs solve the limit equation exactly in iterated integrals,
 carry out one elimination among multiple zeta values of weight six in exact rational arithmetic, and
 enclose the value with rounding in both directions; the other steps are by hand, and a further program, which
 uses no iterated integrals, confirms the value to sixty digits.
-Section 13 proves n^(p-1) kappa_p(C_n) = K_p + O(n^(-1) (1 + log n)^(A_p)) for every fixed p and, with it,
+Section 16 proves n^(p-1) kappa_p(C_n) = K_p + O(n^(-1) (1 + log n)^(A_p)) for every fixed p and, with it,
 Edgeworth expansions of every fixed order r for the distribution function and the density of the
 standardized cost, with error O(n^(-(r+1)/2)) and constants that are not explicit; at order two the expansion is
 written with K_3 and K_4. These proofs are in the text; one program tabulates the remainders of the limits.
 
-Version 2.0 adds two sections on the square cost. Section 14 shows that a_p^2 < a_(p-1) a_(p+1) for the n by n perfect
+Version 2.0 adds two sections on the square cost. Section 17 shows that a_p^2 < a_(p-1) a_(p+1) for the n by n perfect
 matching for p = 2, 3, 4, 5 and all sufficiently large n, without an explicit size: n^(2p-2) (a_p^2 - a_(p-1) a_(p+1))
 tends to beta_p^2 - beta_(p-1) beta_(p+1) with beta_p = K_p/p!, and certified enclosures of beta_1, ..., beta_6
 give the signs. The enclosures are computer-assisted: one program reduces each beta_p exactly to multiple zeta
 values and encloses them with directed rounding; a second program checks the values in floating point and the
-signs for n <= 200. Section 15 shows, with Mordant's change of variables to shortest-path potentials, that the
+signs for n <= 200. Section 18 shows, with Mordant's change of variables to shortest-path potentials, that the
 k by k perfect matching cost is a positive mixture of Gamma distributions of shape 2k - 1 with rates at least k;
 the zero-free wedge that this gives for its moment generating function was stated earlier, for every rectangle,
 in public notes (references in the paper). The proof is in the text; programs check the case k = 2 and an exact
@@ -110,39 +123,54 @@ every tilt, with 600 p^3 k^2 at a fixed order p (Section 8), and adds the bounds
 C beta^(-2) k^2, whose constant is not numerical (Section 9). It also credits earlier public work more fully: the
 exact recurrence used in Sections 8 and 9, the zero-free disks of radius mn/k for max(m, n) >= 10 k^2,
 18000 k^(3/2) and C k and on every rectangle for 4 <= k <= 14, the coefficient criterion for Conjecture 11, and the
-zero-free wedge of Section 15, which was stated there for every rectangle. Six programs check the new sections;
+zero-free wedge of Section 18, which was stated there for every rectangle. Six programs check the new sections;
 no step of the proofs rests on them. The program that checked the constants of the earlier proof is removed.
+
+Version 2.2 adds three theorems. Theorem 5 (new Section 10): if (1 + eta) k <= min(m, n) <= M k with fixed
+eta > 0 and M > 1 + eta, strict log-convexity holds at every order and every tilt when max(m, n) >= C(eta, M) k.
+Theorem 6 (new Section 11): if min(m, n) >= 2k, the same holds when max(m, n) >= C k log(k + 1), with an
+absolute C. Theorem 9 (new Section 12): for every shape, the same holds when max(m, n) >= C k^(5/2), and when
+max(m, n) >= C (1 + min(m, n) - k)^(1/2) k^(9/4), with an absolute C. The constants are not given numerically;
+all cumulants are positive in these ranges. It also credits a zero-free disk of a fixed radius about the origin
+for every rectangle, stated in the same public notes; their zero-free disk at linear width is not used. No
+program is added.
 
 Limits. All rectangles are covered only for k <= 3 and k = 7, 8, 9. For every other size the inequality is proved
 only when max(m, n) >= 10^6 k^5, a bound that is explicit and polynomial in k but very large, and in the ranges of
-Section 9, whose constant C is absolute but not numerical, so that they settle no explicit rectangle; below these
+Sections 9 to 12, whose constants are not numerical (in Section 10 it depends on eta and M), so that they
+settle no explicit rectangle; Section 11 needs min(m, n) >= 2k; below these
 bounds nothing is asserted for k = 4, 5, 6 or k >= 10. The coefficient criterion for Conjecture 11 is not proved
 for general k. The zero-free disks for
 k = 7, 8, 9 were reported earlier by others (references in the paper). The result concerns an
 unnumbered observation. The conjectures of that paper on positivity of the cumulants and on a zero-free disk
-are settled only in the cases covered, and these are largely not new: earlier public notes state positivity when
+are settled only in the cases covered, and these are in part not new: earlier public notes state positivity when
 max(m,n) >= 1024 k^4, when min(m,n) = k and max(m,n) >= 1024 k^3, and for k = 3 on every rectangle, and a zero-free
-open disk of radius mn/k when max(m,n) >= 10 k^2 and on every rectangle for 4 <= k <= 14 (references in the paper). The
+open disk of radius mn/k when max(m,n) >= 10 k^2, when max(m,n) >= C k, and on every rectangle for 4 <= k <= 14
+(references in the paper). The
 counterexample itself is already implicit in the coefficients printed there, and the transforms used are known;
 no priority is claimed. The certificates are programs, not formal proofs, and for k = 7, 8 and 9 the
 rectangles with n >= 64 are covered by a single interval certificate (two separate regions for k = 9), not by two
 separately written ones. The exponent of the remainder for the third cumulant is not sharp, and that
-theorem alone gives no rate of convergence in distribution. In Section 11 the constants M_p are not explicit, the constant
+theorem alone gives no rate of convergence in distribution. In Section 14 the constants M_p are not explicit, the constant
 218 of the bound for all orders is not optimized, and the size beyond which the Edgeworth expansion is proved is not
 explicit and very large, so the expansion and the two distance limits are asymptotic statements, given without a
 rate; closed forms of the limits of n^(p-1) kappa_p(C_n) are proved only for p <= 4, and for p = 4 the evaluation is
-computer-assisted. In Section 13 the exponents A_p and the constants are not explicit and not uniform in the order,
+computer-assisted. In Section 16 the exponents A_p and the constants are not explicit and not uniform in the order,
 so the expansions of every order are asymptotic statements, and whether the power of log n in the rate is needed
-is not proved. The signs on the square in Section 14 hold only for p = 2 to 5 and only for all sufficiently large n,
+is not proved. The signs on the square in Section 17 hold only for p = 2 to 5 and only for all sufficiently large n,
 without an explicit size and not uniformly in p; nothing is asserted there for p >= 6 or for small n. The Gamma
-mixture of Section 15 does not imply log-convexity or a zero-free disk of radius mn/k, its wedge was stated earlier
+mixture of Section 18 does not imply log-convexity or a zero-free disk of radius mn/k, its wedge was stated earlier
 by others, and the exact moment test
-excludes the shape 2k - 2 only for 2 <= k <= 7. Nothing in Sections 11 to 15 concerns rectangular boards;
+excludes the shape 2k - 2 only for 2 <= k <= 7. Nothing in Sections 14 to 18 concerns rectangular boards;
 the normal limit, cumulant bounds of order n^(1-p) and a Kolmogorov bound of order n^(-1/2)
 were stated earlier by others (references in the paper).
 
 ## Versions
 
+- v2.2 (15 December 2026): width linear in k when the shorter side stays between (1 + eta) k and M k, at every order
+  and every tilt (Theorem 5, new Section 10); width C k log(k + 1) when the shorter side is at least 2k
+  (Theorem 6, new Section 11); width C k^(5/2) for every shape and C k^(9/4) when the shorter side equals k
+  (Theorem 9, new Section 12); a further zero-free disk of the public notes credited.
 - v2.1 (15 December 2026): Theorem 3 now holds for max(m, n) >= 10^6 k^5, for every smaller side and every tilt,
   and at a fixed order p for max(m, n) >= 600 p^3 k^2 (new proof in Section 8, which also gives the exact
   recurrence and a stopped-clock form of the law); Corollary 1 restated (positivity for max(m, n) >= 1000 k^3);

@@ -15,11 +15,11 @@
 \title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings\thanks{Related papers by the author on random matching markets and random games: \emph{Pittel's second-moment conjecture for nearly balanced stable matching markets is false}; \emph{The Typical Random Game Has Fewer Nash \mbox{Equilibria} Than the Average}; and \emph{The Second-Moment Exponent of the Number of Nash Equilibria in Random Bimatrix Games Is Attained at a Symmetric Point}. They are not used here. All papers, with programs: \url{https://github.com/tatashbar/tatashbar/blob/main/REPOSITORIES.md}}\\[6pt] \large Selected Sizes, Long Rectangles, and the Square Assignment Cost}
 \author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
 represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version 2.1, 15 December 2026}
+\date{Version 2.2, 15 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs, and let $a_p=\kappa_p/p!$. W\"astlund observed that $a_p$ appeared log-concave. We prove the opposite strict inequality $a_p^2<a_{p-1}a_{p+1}$ at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$, $8$ or $9$, and for every $k\ge2$ when $\max(m,n)\ge10^{6}k^{5}$, also for the tilted laws at every tilt below the first pole; at a fixed order $p$ it suffices that $\max(m,n)\ge600p^3k^2$. With an absolute constant $C$ that is not given numerically, the same holds when $\max(m,n)\ge Ck^3$, when $\min(m,n)=k$ and $\max(m,n)\ge Ck^{5/2}$, and when $\max(m,n)\ge C\beta^{-2}k^2$ with $\beta=1-k/\min(m,n)>0$. The proofs are analytic for $k\le2$ and for the long rectangles, where they use an exact recurrence for the moment generating function that is in earlier public notes, and computer-assisted, with exact arithmetic and directed-rounding interval certificates, for $k=3,7,8,9$. In all these cases every cumulant is positive. This case of W\"astlund's Conjecture 10 is largely not new: earlier public notes state positivity when $\max(m,n)\ge1024k^4$, when $\min(m,n)=k$ and $\max(m,n)\ge1024k^3$, and for $k=3$ on every rectangle; they also state his Conjecture 11 when $\max(m,n)\ge10k^2$ and on every rectangle for $4\le k\le14$. For $k=4,5,6$ and $k\ge10$ the rectangles below the bounds are not treated. For the $n\times n$ perfect matching cost $C_n$ we prove that $n^{p-1}\kappa_p(C_n)=K_p+O(n^{-1}(\log n)^{A_p})$ for every fixed $p$. For $p=3$ we prove that $K_3$ is the zeta-value constant that W\"astlund predicted, with an explicit rate; for $p=4$ we give a closed form in zeta values, $K_4=10.8278\ldots$, by a computer-assisted evaluation. The standardized cost has Edgeworth expansions of every fixed order, with constants that are not explicit; the first term gives its Kolmogorov and Wasserstein distances to the normal law as $0.1009\ldots/\sqrt n$ and $0.2448\ldots/\sqrt n$ up to smaller terms. The normal limit itself was known, from Mordant for uniform costs and from public notes for exponential costs. A computer-assisted enclosure of the limits gives $a_p^2<a_{p-1}a_{p+1}$ on the square for $p=2,\dots,5$ and all sufficiently large $n$, without an explicit cutoff. With Mordant's change of variables, the $k\times k$ cost is a positive mixture of Gamma distributions of shape $2k-1$ with rates at least $k$. The $2\times2$ case gives $a_2^2-a_1a_3=-97/3072$.
+Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs, and let $a_p=\kappa_p/p!$. W\"astlund observed that $a_p$ appeared log-concave. We prove the opposite strict inequality $a_p^2<a_{p-1}a_{p+1}$ at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$, $8$ or $9$, and for every $k\ge2$ when $\max(m,n)\ge10^{6}k^{5}$, also for the tilted laws at every tilt below the first pole; at a fixed order $p$ it suffices that $\max(m,n)\ge600p^3k^2$. With constants that are not given numerically, the same holds when $\max(m,n)\ge Ck^{5/2}$, when $\min(m,n)=k$ and $\max(m,n)\ge Ck^{9/4}$, when $\max(m,n)\ge C\beta^{-2}k^2$ with $\beta=1-k/\min(m,n)>0$, when $\min(m,n)\ge2k$ and $\max(m,n)\ge Ck\log(k+1)$, and when $(1+\eta)k\le\min(m,n)\le Mk$ with fixed $\eta>0$, $M>1+\eta$ and $\max(m,n)\ge C(\eta,M)k$. The proofs are analytic for $k\le2$ and for the long rectangles, where they use an exact recurrence for the moment generating function that is in earlier public notes, and computer-assisted, with exact and directed-rounding certificates, for $k=3,7,8,9$. In all these cases every cumulant is positive. This case of W\"astlund's Conjecture 10 is in part not new: earlier public notes state positivity when $\max(m,n)\ge1024k^4$, when $\min(m,n)=k$ and $\max(m,n)\ge1024k^3$, and for $k=3$ on every rectangle; they also state his Conjecture 11 when $\max(m,n)\ge10k^2$, when $\max(m,n)\ge Ck$, and on every rectangle for $4\le k\le14$. For $k=4,5,6$ and $k\ge10$ the rectangles below the bounds are not treated. For the $n\times n$ perfect matching cost $C_n$ we prove that $n^{p-1}\kappa_p(C_n)=K_p+O(n^{-1}(\log n)^{A_p})$ for every fixed $p$. For $p=3$ we prove that $K_3$ is the zeta-value constant that W\"astlund predicted, with an explicit rate; for $p=4$ we give a closed form in zeta values, $K_4=10.8278\ldots$, by a computer-assisted evaluation. The standardized cost has Edgeworth expansions of every fixed order, with constants that are not explicit; the first term gives its Kolmogorov and Wasserstein distances to the normal law as $0.1009\ldots/\sqrt n$ and $0.2448\ldots/\sqrt n$ up to smaller terms. The normal limit itself was known, from Mordant for uniform costs and from public notes for exponential costs. A computer-assisted enclosure of the limits gives $a_p^2<a_{p-1}a_{p+1}$ on the square for $p=2,\dots,5$ and all sufficiently large $n$, without an explicit cutoff. With Mordant's change of variables, the $k\times k$ cost is a positive mixture of Gamma distributions of shape $2k-1$ with rates at least $k$. The $2\times2$ case gives $a_2^2-a_1a_3=-97/3072$.
 \end{abstract}
 
 \section{Statement and related work}
@@ -58,7 +58,9 @@ $a_p(t_0)=(\log F_{k,m,n})^{(p)}(t_0)/p!$, so that $a_p(0)=a_p$.
 The proof is analytic and uses no computer certificate.
 \end{theorem}
 
-Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, and Theorem~\ref{thm:allk} in Section~\ref{sec:allk}. Theorem~\ref{thm:allk} covers every matching size, every smaller side and every tilt, but only rectangles in which one side is very long compared with $k$; its bounds are explicit and polynomial in $k$, and their constants are not optimized. Section~\ref{key:sec} lowers the order of the bound to $k^3$, to $k^{5/2}$ when the shorter side equals $k$, and to $\beta^{-2}k^2$ when $\beta=(\min(m,n)-k)/\min(m,n)>0$ (Theorem~\ref{key:thm}); its constant $C$ is absolute but is not given numerically, so that this theorem settles no explicit rectangle. For $k=4,5,6$ and $k\ge10$ the rectangles below the bounds are not treated. Both sections rest on an exact recurrence for $F_{k,m,n}$ derived from W\"astlund's recurrence; this recurrence is in the public notes \cite{TM26}, as are zero-free disks of radius $mn/k$ in a wider range than the one obtained here along the way. Corollary~\ref{cor:positive} in Section~\ref{sec:allk} draws two consequences: all cumulants are positive when $k\le3$, when $k\in\{7,8,9\}$ and when $\max(m,n)\ge1000k^3$, and the moment generating function has no zero in the closed disk of radius $(1+1/(8k))\,mn/k$ when $\max(m,n)\ge1000k^2$. The proofs for $k=7$, $8$ and $9$ also give a zero-free closed disk of radius $mn/k$ (remarks at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}), reported earlier by others. The main results concern an unnumbered observation and do not refute W\"astlund's numbered Conjectures 10 and 11; in the cases of Corollary~\ref{cor:positive} they agree with them.
+Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, and Theorem~\ref{thm:allk} in Section~\ref{sec:allk}. Theorem~\ref{thm:allk} covers every matching size, every smaller side and every tilt, but only rectangles in which one side is very long compared with $k$; its bounds are explicit and polynomial in $k$, and their constants are not optimized. Section~\ref{key:sec} lowers the order of the bound to $k^3$, to $k^{5/2}$ when the shorter side equals $k$, and to $\beta^{-2}k^2$ when $\beta=(\min(m,n)-k)/\min(m,n)>0$ (Theorem~\ref{key:thm}); its constant $C$ is absolute but is not given numerically, so that this theorem settles no explicit rectangle.
+
+Three further theorems improve these widths, at every order and every tilt below the first pole, with constants that are not given numerically. Theorem~\ref{rat:thm} (Section~\ref{rat:sec}) makes the width linear in $k$ when the shorter side stays proportional to $k$: if $(1+\eta)k\le\min(m,n)\le Mk$ with fixed $\eta>0$ and $M>1+\eta$, then $\max(m,n)\ge C(\eta,M)k$ suffices, with a constant depending on $\eta$ and $M$. Theorem~\ref{wid:main} (Section~\ref{wid:sec}) gives $\max(m,n)\ge Ck\log(k+1)$ when $\min(m,n)\ge2k$, with an absolute constant. Theorem~\ref{nar:thm} (Section~\ref{nar:sec}) improves cases (i) and (ii) of Theorem~\ref{key:thm}: $\max(m,n)\ge Ck^{5/2}$ suffices for every shape, and so does $\max(m,n)\ge C(1+\min(m,n)-k)^{1/2}k^{9/4}$, which is $Ck^{9/4}$ when $\min(m,n)=k$. As in Corollary~\ref{cor:positive}, all cumulants are positive in the ranges of Theorems~\ref{key:thm}, \ref{rat:thm}, \ref{wid:main} and~\ref{nar:thm}. For $k=4,5,6$ and $k\ge10$ the rectangles below the bounds are not treated. Sections~\ref{sec:allk}, \ref{key:sec}, \ref{rat:sec}, \ref{wid:sec} and~\ref{nar:sec} rest on an exact recurrence for $F_{k,m,n}$ derived from W\"astlund's recurrence; this recurrence is in the public notes \cite{TM26}, as are zero-free disks of radius $mn/k$ in a wider range than any obtained here along the way, down to $\max(m,n)\ge Ck$. Corollary~\ref{cor:positive} in Section~\ref{sec:allk} draws two consequences: all cumulants are positive when $k\le3$, when $k\in\{7,8,9\}$ and when $\max(m,n)\ge1000k^3$, and the moment generating function has no zero in the closed disk of radius $(1+1/(8k))\,mn/k$ when $\max(m,n)\ge1000k^2$. The proofs for $k=7$, $8$ and $9$ also give a zero-free closed disk of radius $mn/k$ (remarks at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}), reported earlier by others. The main results concern an unnumbered observation and do not refute W\"astlund's numbered Conjectures 10 and 11; in the cases of Corollary~\ref{cor:positive} they agree with them.
 
 Section~\ref{sec:cum3} treats a different question about the same cumulants. For the square case $k=m=n$ it proves the asymptotic value of the third cumulant, with a remainder (Theorem~\ref{thm:cum3}). The value itself was predicted in \cite[\S1.4]{W26}.
 
@@ -72,7 +74,7 @@ Section~\ref{sec:squaresigns} returns to the signs of $D_p$ on the square. With 
 Coppersmith and Sorkin \cite{CS99} studied exact finite expectations for rectangular partial assignments. Aldous \cite{A01} established the $\zeta(2)$ asymptotic assignment limit. Linusson and W\"astlund \cite{LW04} and Nair, Prabhakar and Sharma \cite{NPS05} independently proved finite expectation formulas in the exponential model. W\"astlund \cite{W05} expressed every moment as an expectation over an urn process and proved the asymptotic value of the variance in the square case. Mordant \cite{M26} proved the normal limit of the square assignment cost for uniform costs. Alm and Sorkin \cite{AS02} computed Laplace transforms for small matching sizes, including $k\le4$ with general admissible rectangular dimensions. The distributional transforms used here are not claimed as new. W\"astlund \cite{W26} provides a general triangular recurrence and rational representation for the moment generating function; his \S4.3 recalls the comparison functions $J_{k,m,n}$ suggested by Svante Janson, as reported by Alm and Sorkin; these agree with $F_{k,m,n}$ for $k\le2$ but not for $k=3$, where W\"astlund compares the zeros of $F_{3,m,n}$ with those of $J_{3,m,n}$.
 
 \paragraph{Recent related work and scope.}
-The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. A public result note of September 2026 \cite{AHT26} treats the zero-free disk for $k=4$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks of radius $mn/k$ for $k=4,5$, and of the smaller radius $mn/(5k^2)$ for every $k$, and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. Public research notes of December 2026 \cite{TM26} contain results close to ours. A note of 8 December observes that the log-concavity suggestion already fails on the $1\times1$ board, and shows that on each fixed rectangle with $k\le3$ the strict inequality $a_p^2<a_{p-1}a_{p+1}$ holds at all sufficiently large orders; Theorem~\ref{thm:main} gives it at every order $p\ge2$. On Conjecture~10 the notes state positivity of all cumulants when $\max(m,n)\ge1024k^4$, when $\min(m,n)=k$ and $\max(m,n)\ge1024k^3$, and for $k=3$ on every rectangle. On Conjecture~11 they state a zero-free open disk of radius $mn/k$ when $\max(m,n)\ge10k^2$, when $\max(m,n)\ge18000k^{3/2}$, and when $\max(m,n)\ge Ck$ with an absolute constant $C$; a zero-free half-plane $\Re t<\max(m,n)$ when $\min(m,n)=k$ and $\max(m,n)\ge18k$; and the conjecture on every rectangle for $4\le k\le14$, in Lean for $k=4,5$ and by exact certificates for the other sizes. The computation \cite{MO26} treats $k=4,\dots,8$ on every rectangle. The notes also contain the exact recurrence of Section~\ref{sec:allk}, derived from W\"astlund's Theorem~8, the coefficient criterion for Conjecture~11 recalled at the end of Section~\ref{key:sec}, and the zero-free wedge of Corollary~\ref{cor:wedge}, for every rectangle. Corollary~\ref{cor:positive} overlaps with these notes: its positivity statement extends the stated range substantially only when $\min(m,n)>k$ (when $\min(m,n)=k$ it lowers $1024k^3$ to $1000k^3$), and its zero-free disk lies in their range apart from the larger closed radius. The notes do not state the inequality at every order for $k=2,3$, for $k=7,8,9$, or in the ranges of Theorems~\ref{thm:allk} and~\ref{key:thm}. For growing boards the same notes contain cumulant bounds of every fixed order, the normal limit and a Kolmogorov bound of order $1/\sqrt k$ with an unspecified constant; Section~\ref{sec:connected} says how its results relate to these. No priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
+The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. A public result note of September 2026 \cite{AHT26} treats the zero-free disk for $k=4$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks of radius $mn/k$ for $k=4,5$, and of the smaller radius $mn/(5k^2)$ for every $k$, and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. Public research notes of December 2026 \cite{TM26} contain results close to ours. A note of 8 December observes that the log-concavity suggestion already fails on the $1\times1$ board, and shows that on each fixed rectangle with $k\le3$ the strict inequality $a_p^2<a_{p-1}a_{p+1}$ holds at all sufficiently large orders; Theorem~\ref{thm:main} gives it at every order $p\ge2$. On Conjecture~10 the notes state positivity of all cumulants when $\max(m,n)\ge1024k^4$, when $\min(m,n)=k$ and $\max(m,n)\ge1024k^3$, and for $k=3$ on every rectangle. On Conjecture~11 they state a zero-free open disk of radius $mn/k$ when $\max(m,n)\ge10k^2$, when $\max(m,n)\ge18000k^{3/2}$, and when $\max(m,n)\ge Ck$ with an absolute constant $C$; a zero-free disk of a fixed radius $r_*\,mn/k$, with an absolute $r_*>0$, about the origin, for every rectangle; a zero-free half-plane $\Re t<\max(m,n)$ when $\min(m,n)=k$ and $\max(m,n)\ge18k$; and the conjecture on every rectangle for $4\le k\le14$, in Lean for $k=4,5$ and by exact certificates for the other sizes. The computation \cite{MO26} treats $k=4,\dots,8$ on every rectangle. The notes also contain the exact recurrence of Section~\ref{sec:allk}, derived from W\"astlund's Theorem~8, the coefficient criterion for Conjecture~11 recalled at the end of Section~\ref{key:sec}, and the zero-free wedge of Corollary~\ref{cor:wedge}, for every rectangle. Their zero-free disk for $\max(m,n)\ge Ck$ is not used in Sections~\ref{rat:sec}, \ref{wid:sec} and~\ref{nar:sec}, which prove their own estimates of the correction factor. Corollary~\ref{cor:positive} overlaps with these notes: its positivity statement extends the stated range substantially only when $\min(m,n)>k$ (when $\min(m,n)=k$ it lowers $1024k^3$ to $1000k^3$), and its zero-free disk lies in their range apart from the larger closed radius. The notes do not state the inequality at every order for $k=2,3$, for $k=7,8,9$, or in the ranges of Theorems~\ref{thm:allk}, \ref{key:thm}, \ref{rat:thm}, \ref{wid:main} and~\ref{nar:thm}; they do not state strict log-convexity at every order for growing $k$. For growing boards the same notes contain cumulant bounds of every fixed order, the normal limit and a Kolmogorov bound of order $1/\sqrt k$ with an unspecified constant; Section~\ref{sec:connected} says how its results relate to these. No priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
 
 \section{Analytic proof for matching sizes one and two}
 Write $M=mn$. For $k=1$, the minimum of $M$ independent unit exponentials has rate $M$. Thus $a_p=M^{-p}/p$, and
@@ -1066,6 +1068,866 @@ H_{i,c}\,\pi_{i+1}(c)=E_i\,\pi_i(c)+k(a+i)(i-c+1)(1+s)\,\pi_{i+1}(c-1),
 \]
 where $E_i=2nmi+na(k-i)(1+s)$ and $H_{i,c}=2nm(i-c)+\{na(k-i)+c\,(k(k-i)+mb)\}(1+s)$. Then
 $\Phi_k=\sum_c\pi_{k+1}(c)\prod_{i,c}H_{i,c}$ is a polynomial in $a,b,s$ with nonnegative integer coefficients, of exact degree $k(k+1)/2$ in $s$ with positive leading coefficient, and $F_{k,m,n}(mnz/k)$ equals $\Phi_k(a,b,s)$ times a factor without zeros in $|z|\le1$ that is analytic there except for a pole at $z=1$. If every coefficient of $\Phi_k(a,b,iy)\,\Phi_k(a,b,-iy)$, as a polynomial in $a$, $b$ and $y^2$, is nonnegative, then $|\Phi_k(a,b,iy)|\ge\Phi_k(a,b,0)>0$ for real $a\ge0$, $b>0$, $y$, so no zero of $\Phi_k$ crosses the imaginary axis as $b$ varies over $(0,\infty)$, and none enters from infinity. As $b\to\infty$, $b^{-k(k+1)/2}\Phi_k$ tends to $\prod_{i,c}\{2m(i-c)+(a(k-i)+cm)(1+s)\}$, whose zeros are real and at most $-1$. Hence $\Phi_k$ has no zero with $\operatorname{Re}s\ge0$, and $F_{k,m,n}$ has no zero in $|t|\le mn/k$ when $\max(m,n)>k$; the square $m=n=k$ follows for the open disk by letting $n\downarrow k$ in the transfer and Hurwitz's theorem. So the sign condition for a given $k$ implies \cite[Conjecture~11]{W26} for that $k$ on every rectangle. This criterion is in the public notes \cite{TM26}, which state that its boundary faces hold for every $k$, report verifying it by exact computation for $11\le k\le14$, and state Conjecture~11 on every rectangle for $4\le k\le14$. Whether the sign condition holds for every $k$ is open, and so is Conjecture~11 in general.
+
+\section{Bounded positive slack: all orders and all tilts at linear width}\label{rat:sec}
+
+This section proves the following theorem. Its constant is not given numerically.
+
+\begin{theorem}\label{rat:thm}
+Let $\eta>0$ and $M>1+\eta$. There is a constant $C=C(\eta,M)$ with the following property. Let $1\le k\le m\le n$ with
+\[
+(1+\eta)k\le m\le Mk\qquad\text{and}\qquad n\ge Ck .
+\]
+Then for every real $t_0$ with $0\le t_0<mn/k$ and every $p\ge2$, $a_p(t_0)^2<a_{p-1}(t_0)\,a_{p+1}(t_0)$.
+\end{theorem}
+
+Since $F_{k,m,n}=F_{k,n,m}$, the theorem covers every rectangle whose smaller side lies between $(1+\eta)k$ and $Mk$ and whose larger side is at least $C(\eta,M)k$. Theorem~\ref{key:thm} needs $n\ge C\beta^{-2}k^2$ in this range; here the width is linear in $k$. What is new in this section: the region $G'$ and the stay bounds on it (Lemma~\ref{rat:stay}); an estimate of $\log U$ away from $z=1$ at linear width (Proposition~\ref{rat:away-b}); an estimate of $\log U$ near $z=1$ that grows with $|1-z|$ (Proposition~\ref{rat:near}); and the weighted coefficient bound (Lemma~\ref{rat:coef}). The proof of the determinant step is that of Subsection~\ref{key:det}, with the weighted bounds in place of \eqref{key:Ebounds}.
+
+\subsection{Notation and constants}\label{rat:not}
+We keep the notation of Subsection~\ref{key:setting}: $a=m-k$, $A_i=a+i$, $M_i=mn/(kA_i)$, $\gamma_i=mi/(kA_i)$, $z=kt/(mn)$, $B_i=n(1-\gamma_iz)$, $L_i=M_iz-1$, $D_i(c)=B_i+cL_i$, $R_i(c)=B_i/D_i(c)$, the forward rows $P_i(c)$ of \eqref{key:transfer} and $U=\sum_cP_{k+1}(c)$. Put
+\[
+\delta=\frac kn,\qquad \ell_i=k-i,\qquad \eta'=\frac{\eta}{1+\eta},\qquad \kappa=\frac1{3(M-1)},\qquad \tau_i=\frac{L_i}{B_i},\qquad \vartheta_i=\frac1{B_i},
+\]
+the last two wherever $B_i\ne0$; then $R_i(c)=1/(1+c\tau_i)$. We also use $R_i(c)$ for integers $c>i$ (``formal'' degrees), defined by the same formula whenever $D_i(c)\ne0$. For a power series $f(X)=\sum_df_dX^d$ we write $[X^d]f=f_d$ and $\|f\|_\rho=\sum_d|f_d|\rho^d$ as in Subsection~\ref{key:gauge}. Formal logarithms are taken of power series with constant term $1$.
+
+In this section the hypothesis $m\ge(1+\eta)k$ is used through the following facts. Since $k\le m/(1+\eta)$, $a\ge\eta'm\ge\eta'k$. Hence, for $1\le i\le k$,
+\begin{equation}\label{rat:facts}
+\frac{\gamma_i}{i}=\frac m{kA_i}\le\frac1{\eta'k},\qquad \frac nk\le M_i\le\frac n{\eta'k},\qquad 1-\gamma_i=\frac{a\ell_i}{kA_i}\in\Bigl[\frac{\eta'\ell_i}k,\frac{\ell_i}k\Bigr].
+\end{equation}
+The hypothesis $m\le Mk$ gives $a/m\le1-1/M=1/(1+3\kappa)$. The letters $C,c$ with or without indices denote positive constants that depend only on $\eta$ and $M$, unless other dependence is stated; they are unrelated to the cost $C_{k,m,n}$. Fix
+\[
+\theta=\frac{\eta'}{16384},\qquad \nu=\frac\theta{16},\qquad R_0=\frac{17}{16},\qquad
+G'=\{|z|<1+\nu/k\}\cup\{|z|<R_0,\ \operatorname{Re}z<1+\theta|\operatorname{Im}z|\}.
+\]
+$G'$ is star-shaped with respect to $0$ (for the second set, if $\operatorname{Re}z\ge0$ and $0\le s\le1$ then $\operatorname{Re}(sz)\le s+\theta|\operatorname{Im}(sz)|$), and $\overline{G'}\cap\mathbb R=[-R_0,1+\nu/k]$. By Lemma~\ref{key:poles}, if $n\ge2k$ then $U$ is analytic on a neighbourhood of $\overline{G'}$, because $\nu<1/2$.
+
+\begin{lemma}[stay factors on $\overline{G'}$]\label{rat:stay}
+Let $n\ge8k$ and $z\in\overline{G'}$. Then $D_i(c)\ne0$ for $1\le c\le i\le k$, and there are numbers $\xi_i\ge0$ with $|R_i(c)|\le e^{c\xi_i}$ for $1\le c\le i\le k$ and
+\[
+\text{(a) }\ \sum_{i=1}^k\xi_i\le C_{\rm st},\qquad\text{(b) }\ \xi_i\le C_{\rm st}\Bigl(\frac1k+\frac1{1+k|1-z|}\Bigr)\quad(1\le i\le k).
+\]
+\end{lemma}
+
+\begin{proof}
+Take $\xi_i$ from Lemma~\ref{key:stay-lemma}: case (a) with $r=1+\nu/k\le1+1/(16k)$ if $|z|\le1+\nu/k$; case (b) if $\operatorname{Re}z\le1$; case (c), with our $\theta\le1/64$, otherwise. In cases (a) and (b), $\xi_i=\xi^0_i\le\frac1{n-k}+\frac98\frac1{\eta'k}\le\frac2{\eta'k}$ by \eqref{rat:facts}, which gives (a) and (b). In case (c), $z=1+\delta'+\mathrm iy$ with $0<\delta'\le\theta|y|$ and $|z|>1+\nu/k$; since $|z|\le1+|z-1|\le1+(1+\theta)|y|$, we have $k|y|\ge\nu/2$, and $|1-z|\le2|y|$. Then $\varepsilon_i\le25\theta\frac{\gamma_i}{i|y|}\le\frac{50\theta}{\eta'k|y|}\le\frac{100\theta}{\eta'}\min\Bigl(\frac2\nu,\frac{1}{k|1-z|}\cdot2\Bigr)$, which is at most $C(1+k|1-z|)^{-1}$; this gives (b). For (a), the proof of Lemma~\ref{key:extra} (whose computation uses only $\theta\le\beta/16384$, true here since $\beta=a/m\ge\eta'$) gives $\sum_i\varepsilon_i\le25\theta\bigl(1/(k|y|)+2.25/\beta\bigr)\le25\theta(2/\nu+3/\eta')\le801$.
+\end{proof}
+
+\subsection{The region away from \texorpdfstring{$z=1$}{z=1}}\label{rat:awaysec}
+For $\theta_0\in(0,1/64]$ and $D_0\in(0,1/16]$ put
+\[
+\mathcal A_{\theta_0}(D_0)=\{z:\ |z|\le R_0,\ |1-z|\ge D_0,\ \operatorname{Re}z\le1+\theta_0|\operatorname{Im}z|\}.
+\]
+This set is closed, connected, and contains $[-R_0,1-D_0]$.
+
+\begin{proposition}[away from the pole]\label{rat:away-b}
+For all $\theta_0\in(0,1/64]$ and $D_0\in(0,1/16]$ there are $C_A$ and $k_A$, depending only on $\theta_0$, $D_0$ and $\eta$, such that for all integers $k_A\le k\le m\le n$ with $m\ge(1+\eta)k$ and $n\ge C_Ak$: $U$ has no zero on $\mathcal A_{\theta_0}(D_0)$, and the continuous logarithm $\mathcal L$ of $U$ on $\mathcal A_{\theta_0}(D_0)$ that is real at $z=0$ satisfies $|\mathcal L(z)|\le C_Ak^2/n$.
+\end{proposition}
+
+The continuous logarithm is unique because the set is connected. The hypothesis $m\ge(1+\eta)k$ enters through \eqref{rat:facts}; for $m$ close to $k$ the proof below does not apply, because then $\gamma_i/i$ is of order $1/i$ and not $1/k$.
+
+We use the forward rows as polynomials, $P_i(X)=\sum_cP_i(c)X^c$, so that $P_1=1$, $P_i(0)=1$, $\deg P_i<i$, and $U=P_{k+1}(1)$. Dividing \eqref{key:transfer} by $B_i\ne0$ gives
+\begin{equation}\label{rat:coefrec}
+(1+c\tau_i)\,P_{i+1}(c)=P_i(c)+(i-c+1)\,\vartheta_i\,P_{i+1}(c-1)\qquad(c\ge1),
+\end{equation}
+which holds for every $c\ge1$ (for $c>i$ both sides vanish), that is, $P_i=(1+\tau_iX\partial_X)P_{i+1}-\vartheta_i(iX-X^2\partial_X)P_{i+1}$.
+
+\begin{lemma}[formal logarithm without gauge]\label{rat:envA}
+Let $1\le H\le k$ and suppose that, at some point $z$, $B_i\ne0$, $|\tau_i|\le C_\tau/k$ and $|\vartheta_i|\le C_\vartheta/n$ for $1\le i\le k$, and $HC_\tau\le k/2$. Let $h_i=\log P_i$ (formal). There are $A,K,B>0$ depending only on $C_\tau,C_\vartheta$ such that, if $K\delta e^{2B}\le1/4$,
+\[
+|h_{i,d}|\le A\,i\,(K\delta)^d e^{Bdi/k}d^{-3}\qquad(1\le d\le H,\ 1\le i\le k+1).
+\]
+\end{lemma}
+
+\begin{proof}
+Since $P_i/P_{i+1}=1-\Theta_i$ with $\Theta_i=i\vartheta_iX-(\tau_i+\vartheta_iX)Xh_{i+1}'$, we have $h_i=h_{i+1}+\log(1-\Theta_i)$, that is,
+\begin{equation}\label{rat:logrecA}
+(1+d\tau_i)h_{i+1,d}=h_{i,d}+[X^d]\Bigl(i\vartheta_iX-\vartheta_iX^2h_{i+1}'+\sum_{r\ge2}\frac{\Theta_i^r}r\Bigr).
+\end{equation}
+The coefficients $\Theta_{i,1}=i\vartheta_i-\tau_ih_{i+1,1}$ and $\Theta_{i,j}=-j\tau_ih_{i+1,j}-(j-1)\vartheta_ih_{i+1,j-1}$ ($j\ge2$) involve $h_{i+1}$ only in degrees $\le j$, so the right side of \eqref{rat:logrecA} involves $h_{i+1}$ only in degrees $<d$, and \eqref{rat:logrecA} determines $h_{i+1,d}$ by induction on $d$. For $d\le H$, $|d\tau_i|\le1/2$, so $|1+d\tau_i|^{-1}\le e^{2C_\tau d/k}\le e$.
+
+We use $\omega_j=j^{-2}$: $\sum_{j=1}^{d-1}\omega_j\omega_{d-j}\le C_\omega\omega_d$ with $C_\omega=8\sum_{j\ge1}j^{-2}<14$ (split at $j=d/2$). Hence if $|f_j|\le s\rho^jj^{-2}$ for $j\ge1$ and $f_0=0$, then $|[X^d]f^r|\le s^rC_\omega^{r-1}\rho^dd^{-2}$, and $|[X^d]\sum_{r\ge2}f^r/r|\le2C_\omega s^2\rho^dd^{-2}$ when $C_\omega s\le1/2$.
+
+Write $E_{i,d}=Ai(K\delta)^de^{Bdi/k}d^{-3}$, $B=2C_\tau+1$, $c_0=1-e^{-1}$, and fix $i$; assume the bound for $h_i$, and for $h_{i+1,j}$ with $j<d$. Put $\rho=K\delta e^{B(i+1)/k}$ and $u=(i+1)/k\le2$. Then for $j<d$, using $\delta\le\rho/K$,
+\[
+j|\tau_i|E_{i+1,j}\le C_\tau Au\,\rho^jj^{-2},\quad (j-1)|\vartheta_i|E_{i+1,j-1}\le4C_\vartheta Au\,K^{-1}\rho^jj^{-2},\quad i|\vartheta_i|\le C_\vartheta u\delta\le C_\vartheta uK^{-1}\rho ,
+\]
+so $|\Theta_{i,j}|\le\sigma u\rho^jj^{-2}$ with $\sigma=C_\tau A+C_\vartheta(4A+1)/K$. The term $h_{i,d}$, multiplied by $(1+d\tau_i)^{-1}$, is at most $e^{2C_\tau d/k}E_{i,d}$, and
+\[
+E_{i+1,d}-e^{2C_\tau d/k}E_{i,d}=A\rho^dd^{-3}\bigl[(i+1)-i\,e^{-d/k}\bigr]\ge A\rho^dd^{-3}\bigl(1+c_0id/k\bigr),
+\]
+since $d\le k$. The other terms of \eqref{rat:logrecA}, multiplied by $|1+d\tau_i|^{-1}\le3$, must be at most this margin. Each is at most one third of it under the following choices. Nonlinear term: $3\cdot2C_\omega\sigma^2u^2\rho^dd^{-2}$; since $u^2d\le(8/c_0)(1+c_0id/k)$, it suffices that $\sigma\le1/(4C_\omega)$ and $\sigma^2\le c_0A/(144C_\omega)$. Shifted term ($d\ge2$): $3(d-1)|\vartheta_i|E_{i+1,d-1}\le12C_\vartheta AuK^{-1}\rho^dd^{-2}$; since $ud\le(4/c_0)(1+c_0id/k)$, it suffices that $K\ge144C_\vartheta/c_0$. Source ($d=1$): $3i|\vartheta_i|\le6C_\vartheta\delta\le6C_\vartheta\rho/K$; it suffices that $AK\ge18C_\vartheta$. These hold if first $A\le c_0/(600C_\omega(1+C_\tau)^2)$ and then $K$ is large. Since $h_1=0$, induction on $i$ and $d$ proves the lemma.
+\end{proof}
+
+\begin{lemma}[truncation]\label{rat:trunc}
+Let $P$ be a polynomial with $P(0)=1$, $H\ge1$, and $J=\sum_{d=1}^H([X^d]\log P)X^d$. If $\rho>0$ and $|X_0|\le\rho/2$, then
+\[
+|P(X_0)-e^{J(X_0)}|\le2^{-H}\bigl(\|P-1\|_\rho+e^{\|J\|_\rho}-1\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+$e^J-P=P(e^{J-\log P}-1)$ has no terms of degree $\le H$, because $J-\log P$ has none. So $|P(X_0)-e^{J(X_0)}|\le2^{-H}\|P-e^J\|_\rho\le2^{-H}(\|P-1\|_\rho+\|e^J-1\|_\rho)$, and $\|e^J-1\|_\rho\le e^{\|J\|_\rho}-1$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{rat:away-b}]
+Write $\mathcal A=\mathcal A_{\theta_0}(D_0)$ and let $n\ge16k$. \emph{Bounds on $\mathcal A$.} If $\operatorname{Re}z\le1$, the distance from $z$ to $[1,\infty)$ is $|1-z|\ge D_0$; if $\operatorname{Re}z>1$ it is $|\operatorname{Im}z|\ge|1-z|/\sqrt{1+\theta_0^2}\ge D_0/2$. For $0<\gamma\le1/2$, $|1-\gamma z|\ge1-R_0/2\ge15/32$; for $1/2<\gamma\le1$, $|1-\gamma z|=\gamma|1/\gamma-z|\ge D_0/4$. So $|1-\gamma_iz|\ge c_1:=D_0/4$, $B_i\ne0$, $|\vartheta_i|\le1/(c_1n)$, and by \eqref{rat:facts} $|\tau_i|\le(R_0M_i+1)/(c_1n)\le2/(c_1\eta'k)$. Points of $\mathcal A$ with $\operatorname{Re}z\le1$ are in case (b) of Lemma~\ref{key:stay-lemma}, the others in case (c) with $\theta_0$ and $|y|\ge D_0/2$, so $\varepsilon_i\le50\theta_0\gamma_i/(iD_0)$. With \eqref{rat:facts}, $|R_i(c)|\le e^{cC_0/k}$ for $1\le c\le i\le k$, with $C_0=C_0(\eta,D_0)$.
+
+\emph{Formal part.} Put $C_\tau=2/(c_1\eta')$, $C_\vartheta=1/c_1$, $\varepsilon=\min(1,1/(2C_\tau))$, $H=\lfloor\varepsilon k\rfloor$, and take $A,K,B$ from Lemma~\ref{rat:envA}. Let $J=\sum_{d\le H}h_{k+1,d}X^d$. If $2K\delta e^{2B}\le1/2$, then $\|J\|_2\le A(k+1)\sum_d(2K\delta e^{2B})^d\le4AKe^{2B}(k+1)\delta=:C_Jk\delta$ (using $k+1\le2k$ and adjusting $C_J$).
+
+\emph{Full norm.} Let $T_i$ be the linear map $Q\mapsto P'$ defined by $(1+c\tau_i)P'(c)=Q(c)+(i-c+1)\vartheta_iP'(c-1)$, $P'(0)=Q(0)$, for $c\le i$; so $P_{i+1}=T_iP_i$. Put $r_{k+1}=2$ and $r_i=r_{i+1}e^{C_0/k}$, so $r_i\le2e^{C_0}$. For $\deg Q<i$, with $a_c=|P'(c)|r_{i+1}^c$ and $b_c=|Q(c)|r_i^c$, the bound $|R_i(c)|r_{i+1}^c\le r_i^c$ gives
+\[
+a_c\le b_c+i|\vartheta_i|\,r_i\,(r_i/r_{i+1})^{c-1}a_{c-1}\le b_c+\sigma'a_{c-1},\qquad \sigma'=2e^{2C_0}\delta/c_1,
+\]
+since $c\le k$. If $\sigma'\le1/2$, then $\|T_iQ\|_{r_{i+1}}\le(1-\sigma')^{-1}\|Q\|_{r_i}$ and $\|T_i1-1\|_{r_{i+1}}\le\sigma'/(1-\sigma')$ (here $a_0=1$, $b_c=0$ for $c\ge1$). Since $P_{i+1}-1=T_i(P_i-1)+(T_i1-1)$ and $P_1=1$, induction gives $\|P_{k+1}-1\|_2\le2k\sigma'e^{2k\sigma'}\le C_Nk\delta e^{C_Nk\delta}$.
+
+\emph{Conclusion.} By Lemma~\ref{rat:trunc} with $\rho=2$, $X_0=1$, and $|e^{-J(1)}|\le e^{C_Jk\delta}$,
+\[
+\bigl|U(z)e^{-J(1)}-1\bigr|\le2^{-H}\bigl(C_Nk\delta e^{C_Nk\delta}+C_Jk\delta e^{C_Jk\delta}\bigr)e^{C_Jk\delta}\le C_5\,\delta\,k\,2^{-H}e^{C_5k\delta}.
+\]
+Let $k\ge4/\varepsilon$, so $H\ge\varepsilon k/2$, and $n\ge C_Ak$, so $k\delta\le k/C_A$. If $C_5/C_A\le(\varepsilon\log2)/4$ and $k\ge k_A$ with $C_5k2^{-\varepsilon k/4}\le1$, the right side is at most $\delta\le1/2$. Then $\mathcal L=J(1)+\operatorname{Log}(U e^{-J(1)})$ is a logarithm of $U$ with $|\mathcal L|\le C_Jk\delta+2\delta$. The coefficients $h_{k+1,d}$ are rational functions of $z$ without poles on $\mathcal A$ (every division in \eqref{rat:logrecA} is by $1+d\tau_i\ne0$), so $\mathcal L$ is continuous on $\mathcal A$ and real on $\mathcal A\cap\mathbb R$, in particular at $0$. The conditions on $\delta$ used above follow from $n\ge C_Ak$ for $C_A$ large.
+\end{proof}
+
+\subsection{The region near \texorpdfstring{$z=1$}{z=1}}\label{rat:nearsec}
+Fix $C_1\ge1$, to be chosen in Lemma~\ref{rat:damp}, and $D_0=\min\bigl(1/16,\eta'/4,1/(8C_1)\bigr)$. Let
+\[
+\mathcal N=\{z\in\overline{G'}:|1-z|\le D_0\},\qquad D=|1-z|,\qquad S=\lceil C_1(kD+1)\rceil,\qquad i^*=k-S,
+\]
+and $w_i=\ell_i$ for $i\le i^*$, $w_i=S+i-i^*$ for $i^*<i\le k+1$. We assume $k\ge8(C_1+1)$, so that $S\le k/4$, $i^*\ge3k/4$, and $w_i\le k$. $\mathcal N$ is the union of $\{|z|\le1+\nu/k\}\cap\{|1-z|\le D_0\}$ and $\{\operatorname{Re}(z-1)\le\theta|\operatorname{Im}z|\}\cap\{|1-z|\le D_0\}$, each star-shaped with respect to $1$, so it contains the segment $[1,z]$ for each of its points.
+
+\begin{lemma}[geometry near $z=1$]\label{rat:geom}
+Let $n\ge16k/\eta'$ and $z\in\mathcal N$. For $1\le i\le k$:
+\begin{itemize}
+\item[(i)] $n/(4k)\le|L_i|\le2n/(\eta'k)$ and $|\arg L_i|\le\pi/12$;
+\item[(ii)] $c_2(\ell_i/k+D)\le|1-\gamma_iz|\le\ell_i/k+D$ with $c_2=\eta'/4$;
+\item[(iii)] if $z\ne1$ then $B_i\ne0$, and $|1+j\tau_i|\ge\frac14(1+j|\tau_i|)$ for every integer $j\ge0$; moreover $c_3/(\ell_i+kD)\le|\tau_i|\le C_3/(\ell_i+kD)$ with $c_3=1/4$ and $C_3=8/\eta'^2$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) $L_i=M_i(z-1/M_i)$ and $z-1/M_i$ lies within $D_0+k/n\le1/8$ of $1$, with $M_i$ bounded by \eqref{rat:facts}.
+
+(ii) The upper bound is $|(1-\gamma_i)+\gamma_i(1-z)|\le\ell_i/k+D$. For the lower bound write $1-\gamma_iz=\alpha+b$ with $\alpha=1-\gamma_i\ge\eta'\ell_i/k$ and $b=\gamma_i(1-z)$. If $\operatorname{Re}z\le1$, the angle between $\alpha$ and $b$ is at most $\pi/2$; if $z=1+\delta'+\mathrm iy$ with $0<\delta'\le\theta|y|$ it is at most $\pi/2+\theta$. In both cases $|\alpha+b|\ge\cos(\pi/4+\theta/2)(\alpha+|b|)\ge\frac12(1-\gamma_i+\gamma_iD)$. If $\gamma_i\ge1/2$ this is at least $\frac{\eta'}4(\ell_i/k+D)$. If $\gamma_i<1/2$, then $\ell_i/k\ge1-\gamma_i>\frac12\ge D$ by \eqref{rat:facts}, so it is at least $\frac12(1-\gamma_i)\ge\frac{\eta'}2\frac{\ell_i}k\ge\frac{\eta'}4\bigl(\frac{\ell_i}k+D\bigr)$. The remaining points have $\operatorname{Re}z>1$, $|z|\le1+\nu/k$ and $\delta'>\theta|y|$, so $|y|<\nu/(\theta k)$ and $D\le(1+1/\theta)\nu/k\le1/(8k)$. For $i<k$, $\operatorname{Re}(1-\gamma_iz)\ge\eta'\ell_i/k-\nu/k\ge\eta'\ell_i/(2k)\ge\frac{\eta'}4(\ell_i/k+D)$, since $\nu\le\eta'/2$ and $\ell_i\ge1\ge8kD$. For $i=k$, $|1-z|=D$.
+
+(iii) $B_i=0$ only at $z=1/\gamma_i\ge1$ real; for $i<k$, $1/\gamma_i-1\ge1-\gamma_i\ge\eta'/k>\nu/k$, so in $\mathcal N$ this happens only for $i=k$, $z=1$. If $\operatorname{Re}z\le1$, or $z$ is a point of the wedge with $\operatorname{Re}z>1$, then $|\arg(1-\gamma_iz)|\le\pi/2+\theta$, so the angle between $1$ and $j\tau_i$ is at most $\pi/2+\theta+\pi/12\le2\pi/3$ and $|1+j\tau_i|\ge\cos(\pi/3)(1+j|\tau_i|)$, using $|x+y|\ge\cos(\phi/2)(|x|+|y|)$ when the angle between $x,y$ is $\phi$. For the remaining points and $i<k$, $\operatorname{Re}(1-\gamma_iz)>0$ by the proof of (ii), and the same holds. For the remaining points and $i=k$, $|\tau_k|=|L_k|/(nD)\ge2$, so $|1+j\tau_k|\ge j|\tau_k|-1\ge\frac14(1+j|\tau_k|)$ for $j\ge1$. The bounds on $|\tau_i|=|L_i|/(n|1-\gamma_iz|)$ follow from (i) and (ii).
+\end{proof}
+
+\begin{lemma}[consequences]\label{rat:Rbounds}
+Let $n\ge16k/\eta'$, $z\in\mathcal N\setminus\{1\}$, $1\le i\le k$. With $C_R=40C_1C_3/c_3$, for every integer $j\ge1$
+\[
+|R_i(j)|\le C_R\min(1,w_i/j),\qquad |1-R_i(j)|=|j\tau_iR_i(j)|\le C_R\min(1,j/w_i).
+\]
+If $i>i^*$ and $1\le j\le i$, then $|R_i(j)|\le e^{jC_4/S}$ with $C_4=C_{\rm st}(1+2C_1)$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{rat:geom}(iii), $|R_i(j)|\le4\min(1,1/(j|\tau_i|))\le4\min(1,(\ell_i+kD)/(c_3j))$ and $|j\tau_iR_i(j)|\le4\min(1,j|\tau_i|)\le4\min(1,C_3j/(\ell_i+kD))$. For $i\le i^*$, $\ell_i\ge S\ge C_1kD$, so $w_i=\ell_i\le\ell_i+kD\le2w_i$. For $i>i^*$, $\ell_i+kD\le2S\le2w_i$. If moreover $kD\ge1$, then $w_i\le2S+1\le10C_1kD\le10C_1(\ell_i+kD)$; if $kD<1$, then $w_i\le10C_1$ and $\min(1,j/w_i)\ge1/(10C_1)$, while $|j\tau_iR_i(j)|\le4$. This gives both bounds. The last statement is Lemma~\ref{rat:stay}(b), since $1/k\le1/S$ and $1/(1+kD)\le2C_1/S$.
+\end{proof}
+
+\begin{lemma}[damping]\label{rat:damp}
+There is $C_1=C_1(\eta,M)$ such that, if $\delta\le\kappa/(2+6\kappa)$, $n\ge16k/\eta'$ and $z\in\mathcal N$, then $\operatorname{Re}\tau_i\ge(1+2\kappa)/\ell_i$ for $1\le i\le i^*$. Hence $|R_i(j)|\le(1+(1+2\kappa)j/\ell_i)^{-1}$ for every $j\ge0$.
+\end{lemma}
+
+\begin{proof}
+At $z=1$, $M_i-1=(mn-kA_i)/(kA_i)$ and $n(1-\gamma_i)=na\ell_i/(kA_i)$, so
+\[
+\tau_i(1)=\frac{m-\delta A_i}{a\ell_i}\ge\frac{(1-\delta)m}{a\ell_i}\ge\frac{(1-\delta)(1+3\kappa)}{\ell_i}\ge\frac{1+\frac52\kappa}{\ell_i}.
+\]
+On the segment $[1,z]\subset\mathcal N$, $\tau_i'(\zeta)=(M_i-\gamma_i)/(n(1-\gamma_i\zeta)^2)$, and by \eqref{rat:facts} and Lemma~\ref{rat:geom}(ii) (also valid at $\zeta=1$, where $|1-\gamma_i|\ge\eta'\ell_i/k$), $|\tau_i'(\zeta)|\le k/(\eta'c_2^2\ell_i^2)$. Since $kD\le S/C_1\le\ell_i/C_1$, $|\tau_i(z)-\tau_i(1)|\le1/(\eta'c_2^2C_1\ell_i)\le\kappa/(2\ell_i)$ when $C_1\ge2/(\eta'c_2^2\kappa)$. Finally $|1+j\tau_i|\ge1+j\operatorname{Re}\tau_i$.
+\end{proof}
+
+From now on $C_1=\max\bigl(2/(\eta'c_2^2\kappa),\,(1+2\kappa)/\kappa\bigr)$. For the Möbius gauge we use the notation of the proof of Lemma~\ref{key:gauge-lemma}: $\mu_i=L_i/L_{i-1}$, $g_i$, $h_i$, with $g_1=1$, $h_1=1-v$, $g_{i+1,j}=R_i(j)h_{i,j}$, and $U=(1+1/L_k)^kg_{k+1}(v_*)$ with $v_*=1/(1+L_k)$. Put $\varepsilon_i=\mu_i-1$ and $\tilde\varphi_i(v)=v/(1+\varepsilon_iv)$, so that $h_i(v)=(1-v)(1+\varepsilon_iv)^{i-1}g_i(\mu_i\tilde\varphi_i(v))$. The computation in that proof gives $|\varepsilon_i|\le2/A_i\le2/(\eta'k)$ whenever $|z|M_{i-1}\ge4$, which holds on $\mathcal N$. The relation $g_{i+1,j}=R_i(j)h_{i,j}$ holds for every $j\ge1$ (for $j>i$ both sides vanish) at every $z\in\mathcal N$, since $D_i(j)\ne0$ by Lemma~\ref{rat:geom}(iii) (and $D_k(j)=jL_k$ at $z=1$).
+
+\begin{lemma}[logarithm and a diagonal multiplier]\label{rat:diag}
+Let $Y$ be a power series with $Y(0)=1$, $\chi=\log Y$, and $\varrho_j=1/(1+j\tau)$ with $\tau\in\mathbb C$ and $1+j\tau\ne0$ for $j\ge1$. Let $Z=1+\sum_{j\ge1}\varrho_jY_jv^j$ and $\psi=\log Z$. Define $\Theta$ with $\Theta_0=0$ by $\Theta_j=(1-\varrho_j)(\chi_j+N_j)$, where $N=\sum_{r\ge2}(-1)^r\Theta^r/r$; $N_j$ depends only on $\Theta_1,\dots,\Theta_{j-1}$. Then $\psi_j=\varrho_j(\chi_j+N_j)$ for $j\ge1$.
+\end{lemma}
+
+\begin{proof}
+$Y=(1+\tau v\partial_v)Z=Z(1+\tau v\psi')$, so $\chi=\psi+\log(1+\tau v\psi')$. With $\Theta^\circ=\tau v\psi'$ this reads $(1+j\tau)\psi_j=\chi_j+N^\circ_j$, $N^\circ=\sum_{r\ge2}(-1)^r(\Theta^\circ)^r/r$, and then $\Theta^\circ_j=j\tau\psi_j=(1-\varrho_j)(\chi_j+N^\circ_j)$. By induction on $j$, $\Theta^\circ=\Theta$, and the claim follows.
+\end{proof}
+
+At $z=1$ and $i=k$ we have $R_k(j)=0$ for $j\ge1$; then $g_{k+1}=1$, and the formulas of Lemma~\ref{rat:diag} with $\varrho_j=0$ give $\psi=0$ as well. So for every $z\in\mathcal N$ and $1\le i\le k$, with $\psi_i=\log g_i$ and
+\[
+\chi_i=\log h_i=\sigma_i+\psi_i(\mu_i\tilde\varphi_i(v)),\qquad \sigma_i=\log(1-v)+(i-1)\log(1+\varepsilon_iv)
+\]
+(for $i=1$: $\chi_1=\log(1-v)$), Lemma~\ref{rat:diag} with $\varrho_j=R_i(j)$ gives $\psi_{i+1,j}=R_i(j)(\chi_{i,j}+N_{i,j})$ and $\Theta_{i,j}=(1-R_i(j))(\chi_{i,j}+N_{i,j})$.
+
+\begin{lemma}[envelope near $z=1$]\label{rat:envN}
+Let $\varepsilon_N=\min(\eta'/4,1/2)$ and $H=\lfloor\varepsilon_Nk\rfloor$. There are $A,K,B,B'>0$ such that, if $\delta\le\kappa/(2+6\kappa)$, $n\ge16k/\eta'$ and $z\in\mathcal N$, then with $Q_i=K\exp\bigl(Bi/k+B'(i-i^*)_+/S\bigr)$
+\[
+|\psi_{i,d}|\le A\,w_i\,Q_i^d\,d^{-3}\qquad(1\le d\le H,\ 1\le i\le k+1).
+\]
+\end{lemma}
+
+\begin{proof}
+It suffices to treat $z\ne1$: the coefficients are continuous in $z$, and at $z=1$ the bound is stated with the limit, as $z\to1$, of $S$ and of the weights; this changes none of the uses below. Let $B=2/\eta'$, $B'=C_4+1$, $c_m=\min\bigl(\kappa/(2+2\kappa),1/5\bigr)$, $C_7=1+2/\eta'$. Since $d\le H$, $|\mu_i|^d\le e^{2d/(\eta'k)}\le2$.
+
+\emph{Margin.} We claim, for $1\le i\le k$ and $1\le d\le H$,
+\begin{equation}\label{rat:margin}
+w_{i+1}Q_{i+1}^d-|R_i(d)|\,|\mu_i|^dw_iQ_i^d\ge c_m\min(d,w_i)\,Q_{i+1}^d .
+\end{equation}
+Put $\lambda=1+2\kappa$. If $i<i^*$: $w_i=\ell_i\ge S+1$, $w_{i+1}=\ell_i-1$, $|\mu_i|^d(Q_i/Q_{i+1})^d\le e^{(2/\eta'-B)d/k}=1$, and $|R_i(d)|\le(1+\lambda d/\ell_i)^{-1}$ by Lemma~\ref{rat:damp}. The left side divided by $Q_{i+1}^d$ is at least
+\[
+\ell_i-1-\frac{\ell_i}{1+\lambda d/\ell_i}=\frac{\ell_i(\lambda d-1)-\lambda d}{\ell_i+\lambda d}\ge\frac{\kappa\ell_id}{(1+\lambda)\max(\ell_i,d)}=\frac{\kappa}{2+2\kappa}\min(\ell_i,d),
+\]
+because $\lambda d-1\ge2\kappa d$ and $\ell_i\ge C_1\ge\lambda/\kappa$ give $\ell_i(\lambda d-1)-\lambda d\ge\ell_i(\lambda d-1)/2\ge\kappa\ell_id$. If $i=i^*$: $w_i=S=\ell_i$, $w_{i+1}=S+1$, Lemma~\ref{rat:damp} applies and $|\mu_i|^d(Q_i/Q_{i+1})^d\le1$, so the quotient is at least $S+1-S/(1+\lambda d/S)\ge\lambda dS/(S+\lambda d)\ge\frac12\min(d,S)$. If $i>i^*$: all $d\le H<3k/4\le i$ are physical, $|R_i(d)|\le e^{dC_4/S}$ by Lemma~\ref{rat:Rbounds}, so $|R_i(d)||\mu_i|^d(Q_i/Q_{i+1})^d\le e^{-d/S}$; with $w_{i+1}=w_i+1$ and $S\le w_i\le3S$ the quotient is at least $1+w_i(1-e^{-d/S})\ge(1-e^{-1})\min(d,S)\ge\frac15\min(d,w_i)$.
+
+\emph{Induction.} $\psi_1=0$. Fix $i$, assume the bound for $\psi_i$ and for $\psi_{i+1,j}$, $j<d$, and write $w=w_i$, $Q=Q_i\le Q_{i+1}$. By the composition rule $[v^d]\psi(\mu\tilde\varphi(v))=\sum_{e=1}^d\mu^e\psi_e(-\varepsilon)^{d-e}\binom{d-1}{e-1}$, we have $\chi_{i,d}=\mu_i^d\psi_{i,d}+\Gamma_{i,d}+\sigma_{i,d}$, where, using $\binom{d-1}{j}\le d^j/j!$, $(d/(d-j))^3\le(j+1)^3$ and $d|\varepsilon_i|/Q\le2/(\eta'K)\le1$,
+\[
+|\Gamma_{i,d}|\le2AwQ^dd^{-3}\sum_{j\ge1}\Bigl(\frac{2d}{\eta'kK}\Bigr)^j\frac{(j+1)^3}{j!}\le\frac{C_6}KA\min(d,w)\,Q^dd^{-3},
+\]
+with $C_6=200/\eta'$, since $\sum_{j\ge1}(j+1)^3/j!<50$ and $wd/k\le\min(d,w)$ (both $w,d\le k$). Also $|\sigma_{i,d}|\le1/d+k(2/(\eta'k))^d/d\le C_7^d/d$, and $C_7^d/d\le(C_7/K)Q^dd^{-2}$ if $K\ge2C_7$. So
+\[
+|\chi_{i,d}|\le4AwQ^dd^{-3}+C_7^dd^{-1}\qquad(K\ge C_6).
+\]
+\emph{The series $\Theta_i$.} Let $s_*=2C_R(4A+C_7/K)$. We show $|\Theta_{i,j}|\le s_*Q^jj^{-2}$ for $j<d$ by induction on $j$: by Lemma~\ref{rat:Rbounds}, $|\Theta_{i,j}|\le C_R\min(1,j/w)\bigl(4AwQ^jj^{-3}+C_7^jj^{-1}+|N_{i,j}|\bigr)\le C_R(4A+C_7/K)Q^jj^{-2}+C_R|N_{i,j}|$, and $|N_{i,j}|\le2C_\omega s_*^2Q^jj^{-2}\le s_*Q^jj^{-2}/(2C_R)$ if $s_*\le1/(4C_RC_\omega)$. The same bound gives $|N_{i,d}|\le2C_\omega s_*^2Q^dd^{-2}$.
+
+\emph{Closing.} $\psi_{i+1,d}=R_i(d)\mu_i^d\psi_{i,d}+R_i(d)(\Gamma_{i,d}+\sigma_{i,d}+N_{i,d})$, and by Lemma~\ref{rat:Rbounds}
+\[
+|R_i(d)(\Gamma_{i,d}+\sigma_{i,d}+N_{i,d})|\le C_R\Bigl(\frac{C_6}K+\frac{C_7}{AK}+\frac{2C_\omega s_*^2}A\Bigr)A\min(d,w)\,Q^dd^{-3},
+\]
+using $\min(1,w/d)C_7^dd^{-1}\le\min(d,w)(C_7/K)Q^dd^{-3}$ and $\min(1,w/d)d^{-2}=\min(d,w)d^{-3}$. Choose $A$ with $256C_R^3C_\omega A\le c_m/8$, then $K\ge\max(2C_7,C_6)$ so large that $C_RC_6/K$, $C_RC_7/(AK)$ and $16C_R^3C_\omega C_7^2/(AK^2)$ are each at most $c_m/8$; then $s_*\le1/(4C_RC_\omega)$ and the bracket times $C_R$ is at most $c_m/2$. With \eqref{rat:margin}, $|\psi_{i+1,d}|\le A Q_{i+1}^dd^{-3}\bigl(w_{i+1}-c_m\min(d,w)+\frac{c_m}2\min(d,w)\bigr)\le Aw_{i+1}Q_{i+1}^dd^{-3}$.
+\end{proof}
+
+\begin{proposition}[near $z=1$]\label{rat:near}
+There are $C_N$, $k_N$ and $\delta_N>0$ such that, if $k\ge k_N$, $n\ge k/\delta_N$ and $z\in\mathcal N$, then $U(z)\ne0$, and there is a continuous logarithm $\mathcal L_N$ of $U$ on $\mathcal N$, real on $\mathcal N\cap\mathbb R$, with
+\[
+\bigl|\mathcal L_N(z)-\Lambda_1\bigr|\le C_N\,\delta\,(k|1-z|+1),\qquad \Lambda_1=k\log\bigl(1+1/L_k(1)\bigr)=k\log\frac{n}{n-k}.
+\]
+\end{proposition}
+
+\begin{proof}
+\emph{Full norm.} Let $\xi_i$ be as in Lemma~\ref{rat:stay}, $\hat\rho_{k+1}=4/|L_k|$ and, for $i=k,\dots,1$, $\varrho_i=\hat\rho_{i+1}e^{\xi_i}$ and $\hat\rho_i=|\mu_i|\varrho_i/(1-|\varepsilon_i|\varrho_i)$. By Lemma~\ref{rat:stay}(a), Lemma~\ref{rat:geom}(i) and $|\varepsilon_i|,|\mu_i-1|\le2/(\eta'k)$, all $\hat\rho_i,\varrho_i\le C_8\delta$ once $C_8\delta\le1$. As in the proof of Lemma~\ref{key:gauge-lemma}, $\|g_{i+1}\|_{\hat\rho_{i+1}}\le\|h_i\|_{\varrho_i}$ and $\|g_{i+1}-1\|_{\hat\rho_{i+1}}\le\|h_i-1\|_{\varrho_i}$ (the multipliers have $R_i(0)=1$ and $|R_i(j)|\hat\rho_{i+1}^j\le\varrho_i^j$, and $\deg h_i\le i$), and $\|g_i(\mu_i\tilde\varphi_i)-1\|_{\varrho_i}\le\|g_i-1\|_{\hat\rho_i}$. Writing $h_i-1=\bigl[(1-v)(1+\varepsilon_iv)^{i-1}-1\bigr]g_i(\mu_i\tilde\varphi_i)+\bigl(g_i(\mu_i\tilde\varphi_i)-1\bigr)$ and using $\varrho_i(1+i|\varepsilon_i|)\le C_9\delta$,
+\[
+\|g_{i+1}\|_{\hat\rho_{i+1}}\le e^{C_9\delta}\|g_i\|_{\hat\rho_i},\qquad \|g_{i+1}-1\|_{\hat\rho_{i+1}}\le(e^{C_9\delta}-1)\|g_i\|_{\hat\rho_i}+\|g_i-1\|_{\hat\rho_i}.
+\]
+Since $g_1=1$, $\|g_{k+1}-1\|_{\hat\rho_{k+1}}\le C_9'k\delta e^{C_9k\delta}$.
+
+\emph{Formal part.} Let $J=\sum_{d\le H}\psi_{k+1,d}v^d$. By Lemma~\ref{rat:envN}, $w_{k+1}=2S+1$ and $Q_{k+1}\le Q_*:=Ke^{2B+2B'}$. Since $\hat\rho_{k+1}\le16\delta$, if $16\delta Q_*\le1/2$ then $\|J\|_{\hat\rho_{k+1}}\le32AQ_*(2S+1)\delta\le C_{10}\delta(kD+1)$; the same bounds $|J(v_*)|$, since $|v_*|\le1/(|L_k|-1)\le\hat\rho_{k+1}/2$.
+
+\emph{Conclusion.} By Lemma~\ref{rat:trunc} with $\rho=\hat\rho_{k+1}$ and $X_0=v_*$, and $|e^{-J(v_*)}|\le e^{C_{10}k\delta}$, $\epsilon:=g_{k+1}(v_*)e^{-J(v_*)}-1$ satisfies $|\epsilon|\le C_{11}k\delta2^{-H}e^{C_{11}k\delta}$, which is at most $\delta\le1/2$ for $k\ge k_N$ and $\delta\le\delta_N$, as in the proof of Proposition~\ref{rat:away-b} (with $H\ge\varepsilon_Nk/2$). Put $\mathcal L_N=k\operatorname{Log}(1+1/L_k)+J(v_*)+\operatorname{Log}(1+\epsilon)$. It is a logarithm of $U$, continuous on $\mathcal N$ (all coefficients are analytic in $z$ there, including $z=1$), and real at real points. Finally, on $[1,z]\subset\mathcal N$, $\bigl|\frac{d}{d\zeta}\operatorname{Log}(1+1/L_k)\bigr|=\frac{n/k}{|L_k||L_k+1|}\le\frac{16k}n$, so $|k\operatorname{Log}(1+1/L_k(z))-\Lambda_1|\le16\delta kD$. Adding $|J(v_*)|\le C_{10}\delta(kD+1)$ and $|\operatorname{Log}(1+\epsilon)|\le2\delta$ proves the bound.
+\end{proof}
+
+\begin{proposition}\label{rat:logU}
+There are $C_*$, $k_*$ and $\delta_*>0$ such that, for $k\ge k_*$, $(1+\eta)k\le m\le Mk$ and $n\ge k/\delta_*$: $U$ has no zero on $\overline{G'}$, and the branch of $\log U$ on $\overline{G'}$ that is real on $\overline{G'}\cap\mathbb R$ satisfies
+\[
+|\log U(z)-\Lambda_1|\le C_*\,\delta\,(k|1-z|+1)\qquad(z\in\overline{G'}).
+\]
+\end{proposition}
+
+\begin{proof}
+With $C_A,k_A$ from Proposition~\ref{rat:away-b} for $(\theta,D_0,\eta)$, take $k_*\ge\max\bigl(k_A,k_N,8(C_1+1),1/(8D_0)+1\bigr)$ and $\delta_*\le\min\bigl(\delta_N,1/C_A,\eta'/16,\kappa/(2+6\kappa)\bigr)$. Points of $\overline{G'}$ with $|1-z|\ge D_0$ lie in $\mathcal A_\theta(D_0)$: points with $|z|\le1+\nu/k$ outside the wedge have $|1-z|\le1/(8k)<D_0$ (proof of Lemma~\ref{rat:geom}(ii)). By Proposition~\ref{rat:away-b} with $\theta_0=\theta$ and Proposition~\ref{rat:near}, $U\ne0$ on $\overline{G'}$. $G'$ is star-shaped with respect to $0$, and so is $\{z:\operatorname{dist}(z,G')<\epsilon\}$, on which $U\ne0$ for small $\epsilon>0$; hence $\log U$ exists on a neighbourhood of $\overline{G'}$; it is real on $\overline{G'}\cap\mathbb R$, where $U$ is real and nonzero and $U(0)>0$. The sets $\overline{G'}\cap\mathcal A_\theta(D_0)$ and $\mathcal N$ are connected and contain real points; on each, $\log U$ and the logarithm of Proposition~\ref{rat:away-b}, resp.\ \ref{rat:near}, differ by a constant in $2\pi\mathrm i\mathbb Z$ that vanishes at a real point. Near $z=1$ the bound is Proposition~\ref{rat:near}. Away, $|\log U|\le C_Ak\delta$ and $|\Lambda_1|\le2k\delta$, while $k\delta\le\delta k|1-z|/D_0$.
+\end{proof}
+
+\subsection{Weighted coefficients at a tilt}\label{rat:coefsec}
+Fix $z_0\in[0,1)$, $w=1-z_0$, $z=z_0+wv$, and put $\Phi(v)=\log U(z_0+wv)-\Lambda_1$ and $e_p=[v^p]\Phi$ for $p\ge1$ (real numbers).
+
+\begin{lemma}\label{rat:coef}
+Under the hypotheses of Proposition~\ref{rat:logU}, for $j\in\{0,1,2\}$ and $p\ge1$,
+\[
+\bigl|[v^p](1-v)^j\Phi(v)\bigr|\le C_c\,\delta\Bigl(\frac{kw}{p^{j+2}}+\frac1{p^{j+1}}\Bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\eta_v=\nu/(kw)$ and $V=\{|v|\le1+\eta_v\}\cup\{|v|\le R_0,\ \operatorname{Re}v\le1+\theta|\operatorname{Im}v|\}$. If $v\in V$ then $z\in\overline{G'}$: in the first case $|z|\le z_0+w+\nu/k$; in the second $|z|\le z_0+wR_0\le R_0$ and $\operatorname{Re}z-1=w(\operatorname{Re}v-1)\le\theta|\operatorname{Im}z|$. Since $|1-z|=w|1-v|$, Proposition~\ref{rat:logU} gives $|\Phi(v)|\le C_*\delta(kw|1-v|+1)$ on $V$, and Cauchy's formula gives $|[v^p](1-v)^j\Phi|\le\frac{C_*\delta}{2\pi}\int_{\partial V}(kw|1-v|+1)|1-v|^j|v|^{-p-1}|dv|$.
+
+If $1+\eta_v\ge R_0$ we integrate over $|v|=R_0$ instead, a circle in $V$; there $|1-v|\le3$ and the integral is at most $C(kw+1)R_0^{-p}\le C'(kw\,p^{-j-2}+p^{-j-1})$, as $\sup_pp^4R_0^{-p}<\infty$. Otherwise $\partial V$ has three parts. \emph{Rays} $v=1+\theta h\pm\mathrm ih$, $h_*\le h\le h^*$, where $|1+\theta h_*+\mathrm ih_*|=1+\eta_v$ and $|1+\theta h^*+\mathrm ih^*|=R_0$, so $h^*<0.4$: here $|v|^2\ge1+X$ with $X=2\theta h+h^2\le0.2$, so $\log|v|\ge0.4(\theta h+h^2)$, and $|1-v|\le1.01h$, $|dv|\le1.01dh$; the contribution is at most
+\[
+C\int_0^\infty(kwh+1)h^je^{-0.4p\theta h}dh\le C_\theta\Bigl(\frac{kw}{p^{j+2}}+\frac1{p^{j+1}}\Bigr).
+\]
+\emph{Inner arc}, the part of $|v|=1+\eta_v$ with $\operatorname{Re}v-1\ge\theta|\operatorname{Im}v|$: from $2\eta_v+\eta_v^2=2\theta h_*+(1+\theta^2)h_*^2$ and $\eta_v<1/16$ we get $\eta_v\le\theta h_*+h_*^2\le h_*$ and $\eta_v\ge0.48(\theta h_*+h_*^2)$; the arc has length at most $\pi h_*$, and on it $|1-v|\le\eta_v+\frac\pi2h_*\le3h_*$ and $|v|^{-p-1}\le e^{-0.45p\theta h_*}$. Its contribution is at most $C(kwh_*^{j+2}+h_*^{j+1})e^{-0.45p\theta h_*}\le C_\theta(kw\,p^{-j-2}+p^{-j-1})$, since $\sup_{h>0}h^be^{-ch}=(b/(ec))^b$. \emph{Outer arc}, on $|v|=R_0$: bounded as in the first case.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{rat:thm}}\label{rat:proof}
+\emph{Small $k$.} Let $C_{\rm key}$ be the constant of Theorem~\ref{key:thm}. If $k<k_*$ and $C\ge C_{\rm key}k_*^2$, then $n\ge Ck\ge C_{\rm key}k^3$ and Theorem~\ref{key:thm}(i) gives the claim. Let now $k\ge k_*$ and $C\ge1/\delta_*$, so that Proposition~\ref{rat:logU} and Lemma~\ref{rat:coef} apply.
+
+\emph{The product part.} As in Subsection~\ref{key:product}, $p[v^p]\log F_{k,m,n}=s_p+E_p$ with $s_p=\sum_i\lambda_i^p$, $\lambda_i=\gamma_iw/(1-\gamma_iz_0)\in(0,1]$, and $E_p=pe_p$ (the constant $\Lambda_1$ does not enter for $p\ge1$). We claim
+\begin{equation}\label{rat:sp}
+s_q\ge\frac1{4e}\Bigl(1+\frac{kw}q\Bigr)\qquad(q\ge1).
+\end{equation}
+If $kw\le1$, this follows from $s_q\ge1$. If $kw>1$, Lemma~\ref{key:slow} (whose proof applies to every $q\ge1$) gives $s_q\ge(4e)^{-1}(1+\min(k,kw/(q\beta)))$, and $\min(k,kw/(q\beta))\ge kw/q$ because $\beta\le1$ and $w\le1$.
+
+\emph{Bounds on $E$.} Let $p\ge2$. By Lemma~\ref{rat:coef} with $j=0$, $|E_q|\le C_c\delta(kw/q+1)$, so by \eqref{rat:sp} and $kw/(p\pm1)\le2kw/p$, $|E_q|\le C_{12}\delta s_p$ for $q\in\{p-1,p,p+1\}$. Since $p\ge2$, $e_{p+1}-e_p=[v^{p+1}](1-v)\Phi$, $e_p-e_{p-1}=[v^p](1-v)\Phi$ and $e_{p+1}-2e_p+e_{p-1}=[v^{p+1}](1-v)^2\Phi$. With the identities after \eqref{key:Ebounds} and $E_{p-1}-E_p=-p(e_p-e_{p-1})-e_{p-1}$, Lemma~\ref{rat:coef} and \eqref{rat:sp} give
+\begin{equation}\label{rat:Ebounds}
+|E_q|\le C_{12}\delta s_p\ (q=p,p\pm1),\qquad |E_{p\pm1}-E_p|\le C_{12}\delta\frac{s_p}p,\qquad |E_{p+1}-2E_p+E_{p-1}|\le C_{12}\delta\frac{s_p}{p^2}.
+\end{equation}
+
+\emph{The determinant.} With $\mathcal B_q=s_q+E_q$ and $N(\mathcal B)$ as in Subsection~\ref{key:det}, we must show $N(\mathcal B)>0$. For $p\in\{2,3\}$: for every $q\ge1$, Lemma~\ref{rat:coef} with $j=0$ and \eqref{rat:sp} give $|E_q|\le C_c\delta(kw/q+1)\le4eC_c\delta\,s_q$, so $\mathcal B_q=s_q(1+\epsilon_q)$ with $|\epsilon_q|\le4eC_c\delta\le1/72$ for $q\le4$ if $\delta$ is small, and the proof of Lemma~\ref{key:small} applies verbatim. For $p\ge4$: the expansion of $N(\mathcal B)-N(s)$ in Subsection~\ref{key:det}, the bounds \eqref{key:sig} and \eqref{rat:Ebounds} give, term by term as there, with $Z$ replaced by $\delta$,
+\[
+|N(\mathcal B)-N(s)|\le C_{13}(\delta+\delta^2)\,s_p^2 ,
+\]
+and $N(s)\ge s_p^2$. So $N(\mathcal B)\ge s_p^2/2>0$ once $C_{13}(\delta+\delta^2)\le1/2$. All requirements on $\delta$ are of the form $\delta\le\delta_0(\eta,M)$, so $C=\max(C_{\rm key}k_*^2,1/\delta_0,1/\delta_*)$ works. \qed
+
+\emph{Order of the constants.} First $\eta$ and $M$ fix $\eta',\kappa,\theta,\nu$; then $C_1$ (Lemma~\ref{rat:damp}) and $D_0$; then $C_R$, $C_4$; then the constants of Proposition~\ref{rat:away-b} for $(\theta,D_0,\eta)$; then $B,B'$, then $A$, then $K$ (Lemma~\ref{rat:envN}); then $k_*$ and $\delta_*$; finally $C$. No constant depends on $k$, $m$, $n$, $z_0$ or $p$. None of them is given numerically.
+
+\emph{What is not covered.} The proof uses $m\ge(1+\eta)k$ in \eqref{rat:facts} for every row, and $m\le Mk$ only through $\kappa$, that is, in Lemma~\ref{rat:damp}, in the constants $c_m$ and $C_1$ of Lemma~\ref{rat:envN}, and in the smallness conditions on $\delta$. It does not cover $m-k=o(k)$, in particular $m=k$, or $m/k\to\infty$ with $n/k$ bounded. Proposition~\ref{rat:away-b} is not proved here for $m$ close to $k$.
+
+\section{\texorpdfstring{Width $Ck\log(k+1)$ when the shorter side is at least $2k$}{Width Ck log(k+1) when the shorter side is at least 2k}}\label{wid:sec}
+
+This section proves the following theorem.
+
+\begin{theorem}\label{wid:main}
+There is an absolute constant $C$ such that for all integers $k\ge2$ and $2k\le m\le n$ with $n\ge Ck\log(k+1)$, every $p\ge2$ and every real $t_0$ with $0\le t_0<mn/k$,
+\[
+a_p(t_0)^2<a_{p-1}(t_0)\,a_{p+1}(t_0).
+\]
+Since $F_{k,m,n}=F_{k,n,m}$, the same holds whenever $\min(m,n)\ge2k$ and $\max(m,n)\ge Ck\log(k+1)$.
+\end{theorem}
+
+The constant $C$ is absolute, but it is not given numerically. For $m\ge2k$ Theorem~\ref{key:thm}(iii) needs $n\ge4Ck^2$, with the constant of that theorem; Theorem~\ref{wid:main} lowers this to $Ck\log(k+1)$. The logarithm comes from the degree-one coefficients of the gauge in Subsection~\ref{wid:Hsec}, which grow like $(k-i)\log(k/(k-i))$ when $m/k$ is large; whether it is needed for the conclusion is not known.
+
+The proof has two parts. The first shows that one estimate for the correction factor $U=F_{k,m,n}/(p_0F_0)$ of Subsection~\ref{key:setting} near the first pole implies strict log-convexity at every order and every nonnegative tilt. The estimate allows $\log U$ to be large, of size $Bk$, provided that it grows at most linearly in $k|1-z|$ with slope $B$ and that $B$ is small. It is stated as a hypothesis, (H) below, and Theorem~\ref{wid:thm} derives log-convexity from it. The second part, Subsection~\ref{wid:Hsec}, proves (H) with $B=\delta\log(k+1)$, $\delta=k/n$, when $\min(m,n)\ge2k$, using Section~\ref{rat:sec}; together they give Theorem~\ref{wid:main}. Section~\ref{key:sec} uses the much stronger bound $|\log U|\le220\,x$, $x=k^2/n$, which forces $n\ge Ck^2$ or more.
+
+Theorem~\ref{wid:thm} asks nothing of the shape beyond (H); in contrast with Section~\ref{key:sec}, the domain below does not shrink when $m-k$ is small, and the reference sums need no lower bound on $(m-k)/m$.
+
+\subsection{The hypothesis}\label{wid:hyp}
+
+We keep the notation of Subsection~\ref{key:setting}: $1\le k\le m\le n$, $n>k$, $z=kt/(mn)$, $\gamma_i=mi/(k(m-k+i))$, $F_0(z)=\prod_{i=1}^k(1-\gamma_iz)^{-1}$, $p_0=\prod_{i=1}^k(1-i/n)$ and $F_{k,m,n}(t)=p_0F_0(z)U(z)$. For $\theta\in(0,1/100]$ and $\nu\in(0,1/4]$ let
+\[
+\Omega_k=\Omega_k(\theta,\nu)=\Bigl\{|z|\le1+\frac\nu k\Bigr\}\cup\Bigl\{|z|\le\frac{17}{16},\ \operatorname{Re}z\le1+\theta|\operatorname{Im}z|\Bigr\}.
+\]
+Both sets are star-shaped with respect to $0$: for the second, if $0\le\tau\le1$ then $\operatorname{Re}(\tau z)\le\tau+\tau\theta|\operatorname{Im}z|\le1+\theta|\operatorname{Im}(\tau z)|$. So $\Omega_k$ is star-shaped and simply connected. Its intersection with the positive real axis is $[0,1+\nu/k]$. If $n\ge2k$, the poles of $U$ lie in $[1+1/(2k),\infty)$ (Lemma~\ref{key:poles}), and since $\nu\le1/4$, $U$ is analytic on an open neighbourhood of $\Omega_k$.
+
+\begin{quote}
+\textbf{Hypothesis (H)} with parameters $\theta,\nu,C_H\ge1$ and $B>0$, for given $k,m,n$ with $n\ge2k$: $U$ has no zero on an open neighbourhood of $\Omega_k(\theta,\nu)$, and the branch $\Lambda$ of $\log U$ on it which is real on $[0,1)$ satisfies, for some complex number $P$,
+\[
+|\Lambda(z)-P|\le C_H\,B\,\bigl(1+k|1-z|\bigr)\qquad(z\in\Omega_k).
+\]
+\end{quote}
+
+The branch exists because the neighbourhood can be taken star-shaped and $U>0$ on $[0,1)$, where $F_{k,m,n}$ and $p_0F_0$ are positive. For the intended application $B=\delta\log(k+1)$ with $\delta=k/n$; then $|\Lambda|$ may be of order $k\delta$, which is unbounded when $n$ is of order $k\log(k+1)$.
+
+\begin{theorem}\label{wid:thm}
+Let $\theta\in(0,1/100]$, $\nu\in(0,1/4]$ and $C_H\ge1$. There is $B_0>0$, depending only on $\theta$, $\nu$ and $C_H$, with the following property. Let $k\ge2$, $k\le m\le n$ and $n\ge2k$, and suppose that (H) holds with these parameters and some $B\le B_0$. Then
+\[
+a_p(t_0)^2<a_{p-1}(t_0)\,a_{p+1}(t_0)
+\]
+for every integer $p\ge2$ and every real $t_0$ with $0\le t_0<mn/k$, where $a_p(t_0)=[(t-t_0)^p]\log F_{k,m,n}(t)$.
+\end{theorem}
+
+Under (H), $U(1)\ne0$, so $t=mn/k$ is a pole of $F_{k,m,n}$ (the factor $(1-\gamma_kz)^{-1}=(1-z)^{-1}$ is not cancelled) and the tilts in the theorem are all the nonnegative tilts at which the tilted law exists. The constant $B_0$ could be made explicit from the proof; this is not done.
+
+\subsection{Weighted coefficients}\label{wid:coef}
+
+Fix $z_0\in[0,1)$, put $w=1-z_0\in(0,1]$ and $z=z_0+wv$. Assume (H) and put
+\[
+\Phi(v)=\Lambda(z_0+wv)-P,\qquad e_q=[v^q]\Lambda(z_0+wv)=[v^q]\Phi(v)\quad(q\ge1).
+\]
+Let $R=17/16$ and $\eta=\nu/(2kw)$. Let
+\[
+V=\{|v|\le1+\eta\}\cup\{|v|\le R,\ \operatorname{Re}v\le1+\theta|\operatorname{Im}v|\}.
+\]
+
+\begin{lemma}\label{wid:map}
+$z_0+wV\subset\Omega_k$, and for $v\in V$, $|1-z|=w|1-v|$.
+\end{lemma}
+
+\begin{proof}
+If $|v|\le1+\eta$ then $|z|\le z_0+w+w\eta=1+\nu/(2k)$. If $|v|\le R$ and $\operatorname{Re}v\le1+\theta|\operatorname{Im}v|$, then $|z|\le z_0+wR=R-z_0(R-1)\le R$ and $\operatorname{Re}z-1=w(\operatorname{Re}v-1)\le w\theta|\operatorname{Im}v|=\theta|\operatorname{Im}z|$. The last claim is $1-z=w(1-v)$.
+\end{proof}
+
+By Lemma~\ref{wid:map} and (H), $\Phi$ is analytic on a neighbourhood of $V$ and
+\begin{equation}\label{wid:amp}
+|\Phi(v)|\le C_HB\,(1+kw|1-v|)\qquad(v\in V).
+\end{equation}
+
+\begin{lemma}\label{wid:coef-lemma}
+There is a constant $C_A$, depending only on $\theta$, $\nu$ and $C_H$, such that for $j\in\{0,1,2\}$ and every integer $q\ge1$,
+\[
+\bigl|[v^q](1-v)^j\Phi(v)\bigr|\le C_A\,B\,q^{-j-1}\Bigl(1+\frac{kw}q\Bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+Write $g=(1-v)^j\Phi$. We use Cauchy's formula $[v^q]g=(2\pi\mathrm i)^{-1}\oint_\Gamma g(v)v^{-q-1}dv$ over the boundary $\Gamma$ of $V$ (or a circle inside $V$), together with \eqref{wid:amp}. In this proof $c_1,c_2,\dots$ denote positive constants depending only on $\theta,\nu,C_H$. We use repeatedly that $\sup_{h>0}h^ae^{-bh}=(a/(eb))^a$ for $a,b>0$.
+
+\emph{Case $1+\eta\ge R$.} The circle $|v|=R$ lies in $V$. On it $|1-v|\le1+R\le3$, so $|g|\le 9C_HB(1+3kw)$, and $|v|^{-q-1}\le(16/17)^{q}$. Hence $|[v^q]g|\le 9C_HB(1+3kw)(16/17)^q$. Since $q^{j+2}(16/17)^q\le c_1$ for $j\le2$, and $(1+3kw)q^{-j-2}\le3q^{-j-1}(1+kw/q)$, this is at most $c_2Bq^{-j-1}(1+kw/q)$.
+
+\emph{Case $1+\eta<R$.} On the ray $v=1+\theta h+\mathrm ih$, $h\ge0$, the modulus $|v|$ increases with $h$; let $h^*$ and $h_*<h^*$ be the values with $|1+\theta h^*+\mathrm ih^*|=R$ and $|1+\theta h_*+\mathrm ih_*|=1+\eta$. Since $(h^*)^2\le R^2-1=33/256$, $h^*<0.36$. Then $\Gamma$ consists of the arc $\Gamma_1$ of $|v|=1+\eta$ on which $\operatorname{Re}v-1\ge\theta|\operatorname{Im}v|$, the two segments $\Gamma_2^\pm=\{1+\theta h\pm\mathrm ih:\ h_*\le h\le h^*\}$, and the arc $\Gamma_3$ of $|v|=R$ on which $\operatorname{Re}v\le1+\theta|\operatorname{Im}v|$. The domain bounded by $\Gamma$ is $V$, which is star-shaped with respect to $0$, and $g$ is analytic on a neighbourhood of $V$.
+
+On $\Gamma_2^\pm$: $|v|^2=1+X$ with $X=2\theta h+(1+\theta^2)h^2\le0.27$ (as $h\le0.36$), and $\log(1+X)\ge X/(1+X)\ge0.78X$, so $\log|v|\ge0.39X\ge0.78\,\theta h$. Also $|1-v|=h(1+\theta^2)^{1/2}\le2h$ and $|dv|\le2\,dh$. Hence the contribution of $\Gamma_2^+\cup\Gamma_2^-$ to $|[v^q]g|$ is at most
+\[
+\frac{2}{2\pi}\int_0^\infty(2h)^j\,C_HB(1+2kwh)\,e^{-0.78\theta qh}\,2\,dh\le c_3B\bigl(q^{-j-1}+kw\,q^{-j-2}\bigr).
+\]
+
+On $\Gamma_1$: from $2\eta+\eta^2=2\theta h_*+(1+\theta^2)h_*^2$ we get $\eta\le\theta h_*+h_*^2\le2h_*$ and, since $\eta<R-1=1/16$, $2.125\,\eta\ge2\theta h_*$, so $\eta\ge0.94\,\theta h_*$. Every point of $\Gamma_1$ has $|\operatorname{Im}v|\le h_*$ (moving along the circle away from the real axis decreases $\operatorname{Re}v$ and increases $|\operatorname{Im}v|$), so $\Gamma_1$ has length at most $\pi h_*$ and on it $|1-v|\le\eta+\pi h_*/2\le4h_*$. With $\log(1+\eta)\ge0.94\eta$ the contribution of $\Gamma_1$ is at most
+\[
+\frac{\pi h_*}{2\pi}(4h_*)^jC_HB(1+4kwh_*)e^{-0.88\,\theta qh_*}\le c_4B\sup_{h>0}h^{j+1}(1+kwh)e^{-0.88\theta qh}\le c_5B\bigl(q^{-j-1}+kw\,q^{-j-2}\bigr).
+\]
+
+On $\Gamma_3$ the bound of the first case applies.
+
+Adding the parts gives the lemma, with $C_A$ the largest of the constants obtained.
+\end{proof}
+
+Since $[v^q](1-v)P=0$ for $q\ge2$ and $[v^q](1-v)^2P=0$ for $q\ge3$, Lemma~\ref{wid:coef-lemma} gives, for $q\ge1$, $q\ge2$ and $q\ge3$ respectively,
+\begin{equation}\label{wid:e}
+|e_q|\le C_AB\frac{1+kw/q}{q},\qquad |e_q-e_{q-1}|\le C_AB\frac{1+kw/q}{q^2},\qquad |e_q-2e_{q-1}+e_{q-2}|\le C_AB\frac{1+kw/q}{q^3}.
+\end{equation}
+The constant $P$ therefore plays no role.
+
+\subsection{Reference sums}\label{wid:ref}
+
+As in Subsection~\ref{key:product}, near $v=0$,
+\[
+q\,[v^q]\log F_{k,m,n}(t)=s_q+E_q,\qquad s_q=\sum_{i=1}^k\lambda_i^q,\qquad E_q=q\,e_q,\qquad \lambda_i=\frac{\gamma_iw}{1-\gamma_iz_0}\in(0,1],
+\]
+with $\lambda_k=1$; here the branch of $\log F_{k,m,n}$ near $t_0$ is $\log p_0+\log F_0+\Lambda$, and the choice of branch does not affect coefficients of positive degree.
+
+\begin{lemma}\label{wid:s}
+For every integer $q\ge1$, $s_q\ge(1+kw/q)/(4e)$. This holds for all $k\le m\le n$.
+\end{lemma}
+
+\begin{proof}
+By \eqref{key:lambda}, $\lambda_{k-d}=1/(1+\psi_d)$ with $\psi_d=\varkappa d/(k-d)$, $\varkappa=\beta/w$, $\beta=(m-k)/m\in[0,1)$. For $0\le d\le k/2$ we have $\psi_d\le2d/(kw)$, which is at most $1/q$ when $d\le kw/(2q)$. Since $w\le1\le q$, the integers $d$ in $[0,kw/(2q)]$ satisfy $d\le k/2$, and each gives $\lambda_{k-d}^q\ge(1+1/q)^{-q}\ge e^{-1}$. Their number is at least $\max(1,kw/(2q))\ge(1+kw/(2q))/2$. Hence $s_q\ge(1+kw/(2q))/(2e)\ge(1+kw/q)/(4e)$.
+\end{proof}
+
+For $p\ge4$ we also use \eqref{key:sig}, which rests on Lemma~\ref{key:sums} and holds for all $k\le m\le n$: with $s=s_p$, $\sigma_-=s_{p-1}-s_p$, $\sigma_+=s_p-s_{p+1}$ and $\omega=\sigma_--\sigma_+$,
+\[
+0\le\sigma_+\le\sigma_-\le C_2\,s/p,\qquad 0\le\omega\le C_2\,s/p^2 .
+\]
+
+\subsection{Proof of Theorem~\ref{wid:thm}}\label{wid:proof}
+
+Put $\mathcal B_q=s_q+E_q$. As in Subsection~\ref{key:det},
+\[
+a_{p-1}(t_0)a_{p+1}(t_0)-a_p(t_0)^2=\Bigl(\frac k{mnw}\Bigr)^{2p}\frac{N(\mathcal B)}{p^2(p^2-1)},\qquad N(\mathcal B)=\mathcal B_p^2+p^2\bigl(\mathcal B_{p-1}\mathcal B_{p+1}-\mathcal B_p^2\bigr),
+\]
+and $N(s)\ge s_p^2$ by the Cauchy--Schwarz inequality. We show $N(\mathcal B)>0$.
+
+\emph{Orders $p=2,3$.} For $1\le q\le4$, \eqref{wid:e} and Lemma~\ref{wid:s} give $|E_q|\le C_AB(1+kw/q)\le4eC_AB\,s_q$. Let $B_0\le1/(288\,e\,C_A)$, so that $|E_q|\le\epsilon_0s_q$ with $\epsilon_0=1/72\le1/(8p^2)$. Then, as in the proof of Lemma~\ref{key:small},
+\[
+\frac{\mathcal B_{p-1}\mathcal B_{p+1}}{\mathcal B_p^2}\ge\frac{s_{p-1}s_{p+1}}{s_p^2}\Bigl(\frac{1-\epsilon_0}{1+\epsilon_0}\Bigr)^2\ge1-4\epsilon_0\ge1-\frac1{2p^2}>\frac{p^2-1}{p^2},
+\]
+which is $N(\mathcal B)>0$.
+
+\emph{Orders $p\ge4$.} Put $\Gamma_p=B(1+kw/p)$. For $q\in\{p-1,p,p+1\}$ we have $q\ge p/2$, hence $1+kw/q\le2(1+kw/p)$ and $1/q\le2/p$. Write $E=E_p$, $\alpha_-=E_{p-1}-E_p$, $\alpha_+=E_{p+1}-E_p$. From
+\[
+E_{p+1}-E_p=(p+1)(e_{p+1}-e_p)+e_p,\qquad E_p-E_{p-1}=p(e_p-e_{p-1})+e_{p-1},
+\]
+\[
+E_{p+1}-2E_p+E_{p-1}=p\,(e_{p+1}-2e_p+e_{p-1})+(e_{p+1}-e_p)+(e_p-e_{p-1})
+\]
+and \eqref{wid:e} (used with $q=p+1\ge3$ for the second difference and $q\ge2$ for the first differences) we get
+\[
+|E_q|\le2C_A\Gamma_p\ (q=p,p\pm1),\qquad |\alpha_\pm|\le\frac{5C_A\Gamma_p}p,\qquad |\alpha_-+\alpha_+|\le\frac{3C_A\Gamma_p}{p^2}.
+\]
+By Lemma~\ref{wid:s}, $\Gamma_p\le4eB\,s$. With $\epsilon=20e\,C_AB$ this gives
+\[
+|E|\le\epsilon s,\qquad |\alpha_\pm|\le\epsilon s/p,\qquad |\alpha_-+\alpha_+|\le\epsilon s/p^2 .
+\]
+Expanding the products, with $\mathcal B_p=s+E$, $\mathcal B_{p-1}=s+\sigma_-+E+\alpha_-$, $\mathcal B_{p+1}=s-\sigma_++E+\alpha_+$,
+\[
+N(\mathcal B)-N(s)=2sE+E^2+p^2\bigl[(s+E)(\alpha_-+\alpha_+)+E\,\omega+\sigma_-\alpha_+-\sigma_+\alpha_-+\alpha_-\alpha_+\bigr].
+\]
+By the bounds above and on $\sigma_\pm,\omega$,
+\[
+|N(\mathcal B)-N(s)|\le s^2\bigl[(2\epsilon+\epsilon^2)+\epsilon(1+\epsilon)+C_2\epsilon+2C_2\epsilon+\epsilon^2\bigr]\le s^2\,\epsilon\,(3+3C_2+3\epsilon).
+\]
+Let $B_0$ also satisfy $20eC_AB_0(6+3C_2)\le1/2$ and $20eC_AB_0\le1$. Then $|N(\mathcal B)-N(s)|\le s^2/2$, and $N(\mathcal B)\ge N(s)-s^2/2\ge s^2/2>0$.
+
+In both cases $a_{p-1}(t_0)a_{p+1}(t_0)-a_p(t_0)^2>0$. The constant $B_0$ depends only on $C_A$ and on the absolute constant $C_2$ of Lemma~\ref{key:sums}, hence only on $\theta$, $\nu$ and $C_H$. \qed
+
+\subsection{Remarks}\label{wid:rem}
+
+\emph{What follows from (H).} If (H) holds with $B=\delta$ on a class of shapes, Theorem~\ref{wid:thm} gives the conclusion there for $n\ge Ck$; Proposition~\ref{rat:logU} is such a statement for $(1+\eta)k\le m\le Mk$. Subsection~\ref{wid:Hsec} proves (H) with $B=\delta\log(k+1)$ for $m\ge2k$. For $k\le m<2k$ (H) is not proved here.
+
+\emph{The shape plays no role in the reduction.} Theorem~\ref{wid:thm} is uniform in $k\le m\le n$, including $m=k$: Lemma~\ref{wid:s} and Lemma~\ref{key:sums} hold for all $k\le m\le n$, and the domain $\Omega_k$ is fixed. The dependence on the shape is entirely in (H). In Section~\ref{key:sec} the wedge angle is proportional to $\beta=(m-k)/m$ because the bound on $\log U$ there is obtained from stay factors whose outward excess is controlled only through $\beta$ (Lemma~\ref{key:extra}).
+
+\emph{Size of the hypothesis.} At $z=1$ we have $B_k=0$, hence $R_k(j)=0$ for $j\ge1$, and \eqref{key:diag} with $i=k$ gives $g_{k+1}\equiv1$; so the last identity in the proof of Lemma~\ref{key:gauge-lemma} gives $U(1)=(1+1/L_k(1))^k=(n/(n-k))^k$ when $n\ge16k$. Thus $\log U(1)\ge k\delta$ is unbounded when $n$ is of order $k\log(k+1)$, and (H) is a statement about the variation of $\log U$ near the pole, not about its size.
+
+\subsection{The hypothesis holds when the smaller side is at least \texorpdfstring{$2k$}{2k}}\label{wid:Hsec}
+
+In this subsection we prove (H) with $B=\delta\log(k+1)$ for all $2k\le m\le n$, with constants that do not depend on $m$, and deduce Theorem~\ref{wid:main}.
+
+\begin{theorem}\label{wid:H}
+There are absolute constants $c_H>0$, $C_H\ge1$ and $k_H$ such that, with $\theta=1/32768$ and $\nu=\theta/16$, the following holds. If $k\ge k_H$, $2k\le m\le n$ and $\delta\log(k+1)\le c_H$, where $\delta=k/n$, then (H) holds with $B=\delta\log(k+1)$ and $P=k\log(n/(n-k))$.
+\end{theorem}
+
+\emph{Proof of Theorem~\ref{wid:H}: what is used.} We use Section~\ref{rat:sec} with $\eta=1$, so $\eta'=1/2$, $\theta=1/32768$, $\nu=\theta/16$, $R_0=17/16$, and then $\Omega_k(\theta,\nu)=\overline{G'}$. In Section~\ref{rat:sec} the upper bound $m\le Mk$ enters only through $\kappa$: in Lemma~\ref{rat:damp}, in the margin constant $c_m$ and the constant $C_1$ of Lemma~\ref{rat:envN}, and in the conditions $\delta\le\kappa/(2+6\kappa)$ of Propositions~\ref{rat:near} and~\ref{rat:logU}; all of these are replaced below. The constant $C_1$ of Subsection~\ref{rat:nearsec} enters Lemma~\ref{rat:Rbounds} only through $C_R$ and $C_4$, and that lemma holds for every fixed $C_1\ge1$. The constant $C_{\rm st}$ of Lemma~\ref{rat:stay} depends only on $\eta$: for $m\ge2k$ we have $\beta=(m-k)/m\ge1/2$, so $\theta=1/32768\le\beta/16384$, and the wedge used in its proof does not depend on the shape. So the following hold for all $m\ge2k$ (with $n\ge m$), with constants depending only on $C_1$, which we fix below as an absolute constant: \eqref{rat:facts}; Lemmas~\ref{rat:stay}, \ref{rat:trunc}, \ref{rat:geom}, \ref{rat:Rbounds} and~\ref{rat:diag}; Proposition~\ref{rat:away-b}; and the part ``Full norm'' of the proof of Proposition~\ref{rat:near}. We replace Lemma~\ref{rat:damp} and Lemma~\ref{rat:envN}, which use $m\le Mk$, by Lemmas~\ref{wid:damp} and~\ref{wid:envN}, and then repeat the rest of the proofs of Propositions~\ref{rat:near} and~\ref{rat:logU} with the larger envelope.
+
+Fix
+\[
+C_d=128,\qquad C_1=1024,\qquad D_0=\min\Bigl(\frac1{16},\frac{\eta'}4,\frac1{8C_1}\Bigr)=\frac1{8192},
+\]
+and let $\mathcal N$, $D=|1-z|$, $S=\lceil C_1(kD+1)\rceil$, $i^*=k-S$, $w_i$ and $\ell_i=k-i$ be as in Subsection~\ref{rat:nearsec}, with $k\ge8(C_1+1)$, so that $S\le k/4$. Note $C_d=1/(\eta'c_2^2)$ with $c_2=\eta'/4$ from Lemma~\ref{rat:geom}.
+
+\begin{lemma}\label{wid:damp}
+Let $m\ge2k$, $\delta\le1/8$, $n\ge32k$ and $z\in\mathcal N$. For $1\le i\le i^*$,
+\[
+\operatorname{Re}\tau_i\ge\frac{\lambda_i}{\ell_i},\qquad \lambda_i=1-\delta-\frac{C_dkD}{\ell_i}\ge\frac34,
+\]
+and hence $|R_i(j)|\le(1+\lambda_ij/\ell_i)^{-1}$ for every integer $j\ge0$.
+\end{lemma}
+
+\begin{proof}
+At $z=1$, as in the proof of Lemma~\ref{rat:damp}, $\tau_i(1)=(m-\delta A_i)/(a\ell_i)$. Since $A_i\le m$ and $a\le m$, $\tau_i(1)\ge(1-\delta)m/(a\ell_i)\ge(1-\delta)/\ell_i$. On the segment $[1,z]\subset\mathcal N$, $|\tau_i'(\zeta)|\le k/(\eta'c_2^2\ell_i^2)=C_dk/\ell_i^2$, by the computation in the proof of Lemma~\ref{rat:damp}, which uses only \eqref{rat:facts} and Lemma~\ref{rat:geom}(ii). Hence $|\tau_i(z)-\tau_i(1)|\le C_dkD/\ell_i^2$ and $\operatorname{Re}\tau_i\ge\lambda_i/\ell_i$. Since $\ell_i\ge S\ge C_1kD$, $C_dkD/\ell_i\le C_d/C_1=1/8$, so $\lambda_i\ge1-1/8-1/8=3/4$. Finally $|1+j\tau_i|\ge1+j\operatorname{Re}\tau_i$.
+\end{proof}
+
+For the gauge we use the notation $\mu_i$, $\varepsilon_i=\mu_i-1$, $g_i$, $h_i$, $\psi_i=\log g_i$, $\chi_i=\log h_i$, $\sigma_i$, $\Gamma_{i,d}$, $\Theta_i$, $N_i$ of Subsection~\ref{rat:nearsec}, with $\psi_{i+1,j}=R_i(j)(\chi_{i,j}+N_{i,j})$ for $j\ge1$ and $|\varepsilon_i|\le2/(\eta'k)=4/k$. Define, for $1\le i\le k+1$, with $i'=\min(i,i^*)$,
+\[
+\Upsilon_i=1+\sum_{j=1}^{i'-1}\frac1{\ell_j},\qquad b_j=\frac\delta{\ell_j}+\frac{4+C_dkD}{\ell_j^2},\qquad
+Q_i=K\,\Upsilon_i\exp\Bigl(\frac{\varpi i}k+\sum_{j=1}^{i'-1}b_j+\frac{\varpi'(i-i^*)_+}S\Bigr),
+\]
+with $\varpi =2/\eta'=4$ and $\varpi'=C_4+1$, where $C_4$ is the constant of Lemma~\ref{rat:Rbounds}, and $K$ to be chosen. Thus for $i<i^*$, $Q_{i+1}/Q_i=e^{\varpi /k+b_i}\Upsilon_{i+1}/\Upsilon_i$ with $\Upsilon_{i+1}=\Upsilon_i+1/\ell_i$; for $i=i^*$, $Q_{i+1}/Q_i=e^{\varpi /k+\varpi'/S}$; for $i>i^*$, $Q_{i+1}/Q_i=e^{\varpi /k+\varpi'/S}$. Always $Q_i\ge K$ and $Q_{i+1}\ge Q_i$. The factor $\Upsilon_i$ and the terms $b_j$ are what is new compared with Lemma~\ref{rat:envN}.
+
+\begin{lemma}\label{wid:margin}
+Let $m\ge2k$, $\delta\le1/8$, $n\ge32k$, $z\in\mathcal N\setminus\{1\}$, $1\le i\le k$ and $1\le d\le H=\lfloor k/8\rfloor$. Put $\Delta_{i,d}=w_{i+1}Q_{i+1}^d-|R_i(d)|\,|\mu_i|^dw_iQ_i^d$. Then
+\begin{itemize}
+\item[(a)] $\Delta_{i,d}\ge\frac1{16}\min(d,w_i)\,Q_{i+1}^d$ if $d\ge2$ or $i\ge i^*$;
+\item[(b)] $\Delta_{i,1}\ge Q_{i+1}/\Upsilon_i\ge K$ if $i<i^*$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+In all cases $|\mu_i|^d\le e^{4d/k}=e^{\varpi d/k}$.
+
+(a), $i<i^*$, $d\ge2$. Here $w_i=\ell_i\ge S+1\ge C_1$, $w_{i+1}=\ell_i-1$ and $|\mu_i|^d(Q_i/Q_{i+1})^d\le1$. By Lemma~\ref{wid:damp}, with $\ell=\ell_i$ and $\lambda=\lambda_i\in[3/4,1]$,
+\[
+\frac{\Delta_{i,d}}{Q_{i+1}^d}\ge\ell-1-\frac{\ell^2}{\ell+\lambda d}=\frac{\ell(\lambda d-1)-\lambda d}{\ell+\lambda d}\ge\frac{\ell d/8}{2\max(\ell,d)}=\frac1{16}\min(\ell,d),
+\]
+because $\lambda d-1\ge\frac34d-1\ge\frac d4$ for $d\ge2$ and $\ell\ge8$ give $\ell(\lambda d-1)-\lambda d\ge\frac{\ell d}4-d\ge\frac{\ell d}8$, while $\lambda\le1$ gives $\ell+\lambda d\le2\max(\ell,d)$.
+
+(a), $i=i^*$. Here $w_i=S=\ell_i$, $w_{i+1}=S+1$, Lemma~\ref{wid:damp} applies and $|\mu_i|^d(Q_i/Q_{i+1})^d\le1$, so $\Delta_{i,d}/Q_{i+1}^d\ge S+1-S^2/(S+\lambda d)=1+S\lambda d/(S+\lambda d)\ge\frac1{16}\min(d,S)$.
+
+(a), $i>i^*$. Exactly as in the proof of Lemma~\ref{rat:envN}: $d\le H<3k/4\le i$, $|R_i(d)|\le e^{dC_4/S}$ by Lemma~\ref{rat:Rbounds}, so $|R_i(d)||\mu_i|^d(Q_i/Q_{i+1})^d\le e^{-d/S}$, and with $w_{i+1}=w_i+1$, $S\le w_i\le3S$ the quotient is at least $\frac15\min(d,w_i)$.
+
+(b) Let $i<i^*$, $\ell=\ell_i\ge C_1\ge20$, $x=1/\ell$, $\Upsilon=\Upsilon_i$, $\lambda=\lambda_i$, $b=b_i$. By Lemma~\ref{wid:damp} and $|\mu_i|e^{-\varpi /k}\le1$,
+\[
+\frac{|R_i(1)||\mu_i|w_iQ_i}{Q_{i+1}}\le\frac{\ell\,e^{-b}}{(1+\lambda x)(1+x/\Upsilon)}=:\ell e^{-y'} .
+\]
+Using $\log(1+u)\ge u-u^2/2$ for $u\ge0$, and $\lambda x\le x$, $x/\Upsilon\le x$, we get $y'\ge\lambda x+b+x/\Upsilon-x^2$. Since $\lambda x+b\ge(1-\delta-C_dkDx)x+\delta x+(4+C_dkD)x^2=x+4x^2$, we have $y'\ge y:=x(1+1/\Upsilon)+3x^2$, and $y\le2x+3x^2$. With $e^{-y}\le1-y+y^2/2$ and $(2x+3x^2)^2/2\le\frac52x^2$ for $x\le1/20$,
+\[
+\ell e^{-y'}\le\ell\Bigl(1-x-\frac x\Upsilon-3x^2+\frac52x^2\Bigr)\le\ell-1-\frac1\Upsilon .
+\]
+Hence $\Delta_{i,1}\ge Q_{i+1}(\ell-1-(\ell-1-1/\Upsilon))=Q_{i+1}/\Upsilon_i$. Finally $Q_{i+1}\ge K\Upsilon_{i+1}\ge K\Upsilon_i$.
+\end{proof}
+
+\begin{lemma}\label{wid:envN}
+There are absolute constants $A,K>0$ such that, if $m\ge2k$, $\delta\le1/8$, $n\ge32k$ and $z\in\mathcal N$, then
+\[
+|\psi_{i,d}|\le A\,w_i\,Q_i^d\,d^{-3}\qquad(1\le d\le H,\ 1\le i\le k+1).
+\]
+\end{lemma}
+
+\begin{proof}
+It suffices to treat $z\ne1$; at $z=1$ the bound is stated with limit weights, as in Lemma~\ref{rat:envN}. We follow the proof of Lemma~\ref{rat:envN} with $c_m=1/16$ and with Lemma~\ref{wid:margin} in place of \eqref{rat:margin}. Its paragraphs ``Induction'' and ``The series $\Theta_i$'' use only $Q=Q_i\ge K$, $|\varepsilon_i|\le2/(\eta'k)$ and Lemma~\ref{rat:Rbounds}, so they hold verbatim: with $C_6=200/\eta'$, $C_7=1+2/\eta'$, $s_*=2C_R(4A+C_7/K)$, and if $K\ge\max(2C_7,C_6)$ and $s_*\le1/(4C_RC_\omega)$, then for $d\ge2$
+\[
+|R_i(d)(\Gamma_{i,d}+\sigma_{i,d}+N_{i,d})|\le C_R\Bigl(\frac{C_6}K+\frac{C_7}{AK}+\frac{2C_\omega s_*^2}A\Bigr)A\min(d,w_i)\,Q_i^dd^{-3}.
+\]
+Choose $A$ with $256C_R^3C_\omega A\le c_m/8$, then $K\ge\max(2C_7,C_6,5C_R/A)$ so large that $C_RC_6/K$, $C_RC_7/(AK)$ and $16C_R^3C_\omega C_7^2/(AK^2)$ are each at most $c_m/8$. Then the right side is at most $\frac{c_m}2A\min(d,w_i)Q_i^dd^{-3}$.
+
+$\psi_1=0$. Assume the bound for $\psi_i$. For $d\ge2$, and for $d=1$ when $i\ge i^*$, the closing step of the proof of Lemma~\ref{rat:envN} with Lemma~\ref{wid:margin}(a) gives $|\psi_{i+1,d}|\le AQ_{i+1}^dd^{-3}(w_{i+1}-c_m\min(d,w_i)+\frac{c_m}2\min(d,w_i))\le Aw_{i+1}Q_{i+1}^dd^{-3}$. For $d=1$ (any $i$), $\Gamma_{i,1}=0$ and $N_{i,1}=0$, so $\psi_{i+1,1}=R_i(1)(\mu_i\psi_{i,1}+\sigma_{i,1})$ with $\sigma_{i,1}=-1+(i-1)\varepsilon_i$, $|\sigma_{i,1}|\le1+4=5$. If $i<i^*$, Lemma~\ref{wid:margin}(b) and $|R_i(1)|\le1$ (Lemma~\ref{wid:damp}) give
+\[
+|\psi_{i+1,1}|\le|R_i(1)||\mu_i|Aw_iQ_i+5\le Aw_{i+1}Q_{i+1}-AK+5\le Aw_{i+1}Q_{i+1},
+\]
+since $AK\ge5C_R\ge5$. Induction on $i$ and $d$ proves the lemma.
+\end{proof}
+
+\begin{proposition}\label{wid:near}
+There are absolute constants $C_N$, $k_N$ and $c_N>0$ such that, if $k\ge k_N$, $2k\le m\le n$, $\delta\log(k+1)\le c_N$ and $z\in\mathcal N$, then $U(z)\ne0$, and there is a continuous logarithm $\mathcal L_N$ of $U$ on $\mathcal N$, real on $\mathcal N\cap\mathbb R$, with
+\[
+\bigl|\mathcal L_N(z)-\Lambda_1\bigr|\le C_N\,\delta\log(k+1)\,(k|1-z|+1),\qquad\Lambda_1=k\log\frac n{n-k}.
+\]
+\end{proposition}
+
+\begin{proof}
+Take $c_N\le(\log2)/32$, so that $\delta\le1/32$; then $\delta\le1/8$ and $n\ge32k$.
+
+\emph{Size of $Q_{k+1}$.} $\Upsilon_{k+1}=\Upsilon_{i^*}\le1+\sum_{\ell=S+1}^{k-1}1/\ell\le1+\log k\le3\log(k+1)$. In the exponent, $\varpi (k+1)/k\le2\varpi$; $\sum_{j<i^*}b_j\le\delta(1+\log k)+(4+C_dkD)\sum_{\ell>S}\ell^{-2}\le3\delta\log(k+1)+(4+C_dkD)/S\le1+(4+C_d)/C_1\le2$; and $\varpi'(k+1-i^*)/S=\varpi'(S+1)/S\le2\varpi'$. So $Q_{k+1}\le Q_*:=3Ke^{2\varpi +2\varpi'+2}\log(k+1)$.
+
+\emph{Full norm.} As in the proof of Proposition~\ref{rat:near}, $\hat\rho_{k+1}=4/|L_k|\le16\delta$ and $\|g_{k+1}-1\|_{\hat\rho_{k+1}}\le C_9'k\delta e^{C_9k\delta}$, with absolute constants.
+
+\emph{Formal part.} Let $J=\sum_{d\le H}\psi_{k+1,d}v^d$. By Lemma~\ref{wid:envN} and $w_{k+1}=2S+1$, if $16\delta Q_*\le1/2$ (which holds when $c_N$ is small, since $\delta Q_*\le3Ke^{2\varpi +2\varpi'+2}\,\delta\log(k+1)$) then
+\[
+\|J\|_{\hat\rho_{k+1}}\le A(2S+1)\sum_{d\ge1}(16\delta Q_*)^d\le32A(2S+1)\delta Q_*\le C_{10}\,\delta\log(k+1)\,(kD+1),
+\]
+using $2S+1\le2C_1(kD+1)+3$. Also $|v_*|\le\hat\rho_{k+1}/2$ (proof of Proposition~\ref{rat:near}), so $|J(v_*)|$ obeys the same bound. Since $kD\le k$, $\|J\|_{\hat\rho_{k+1}}\le2C_{10}\,k\,\delta\log(k+1)$.
+
+\emph{Conclusion.} By Lemma~\ref{rat:trunc} with $\rho=\hat\rho_{k+1}$ and $X_0=v_*$, $\epsilon:=g_{k+1}(v_*)e^{-J(v_*)}-1$ satisfies
+\[
+|\epsilon|\le2^{-H}\bigl(C_9'k\delta e^{C_9k\delta}+\|J\|e^{\|J\|}\bigr)e^{\|J\|}\le C_{11}\,k\,\delta\log(k+1)\,2^{-H}e^{C_{11}k\,\delta\log(k+1)} .
+\]
+With $H\ge k/16$ (for $k\ge16$) and $C_{11}c_N\le(\log2)/32$, the right side is at most $C_{11}k\log(k+1)2^{-k/32}\delta$, which is at most $\delta\le1/2$ for $k\ge k_N$. Put $\mathcal L_N=k\operatorname{Log}(1+1/L_k)+J(v_*)+\operatorname{Log}(1+\epsilon)$. As in the proof of Proposition~\ref{rat:near}, it is a continuous logarithm of $U$ on $\mathcal N$, real at real points, and $|k\operatorname{Log}(1+1/L_k(z))-\Lambda_1|\le16\delta kD$. Adding $|J(v_*)|\le C_{10}\delta\log(k+1)(kD+1)$ and $|\operatorname{Log}(1+\epsilon)|\le2\delta$ proves the bound.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{wid:H}]
+Let $k_H\ge\max(k_N,k_A,8(C_1+1),1/D_0)$, where $k_A$ and $C_A$ are the constants of Proposition~\ref{rat:away-b} for $\theta_0=\theta$, $D_0$ and $\eta=1$, and let $c_H\le c_N$ be so small that $\delta\log(k+1)\le c_H$ implies $n\ge C_Ak$. We repeat the proof of Proposition~\ref{rat:logU}. Points of $\overline{G'}$ with $|1-z|\ge D_0$ lie in $\mathcal A_\theta(D_0)$, where by Proposition~\ref{rat:away-b} $U\ne0$ and a continuous logarithm real at $0$ satisfies $|\mathcal L|\le C_Ak\delta$. On $\mathcal N$ Proposition~\ref{wid:near} applies. So $U$ has no zero on the compact set $\overline{G'}=\Omega_k(\theta,\nu)$, hence none on an open star-shaped neighbourhood of it, and the branch $\Lambda$ of $\log U$ real on $[0,1)$ agrees with $\mathcal L$ and with $\mathcal L_N$ on the respective connected sets, each of which contains real points. On $\mathcal N$, $|\Lambda-\Lambda_1|\le C_N\delta\log(k+1)(1+k|1-z|)$. Away, $|\Lambda-\Lambda_1|\le(C_A+2)k\delta\le\frac{C_A+2}{D_0\log2}\,\delta\log(k+1)\,k|1-z|$. This is (H) with $P=\Lambda_1$ and $C_H=\max(C_N,(C_A+2)/(D_0\log2),1)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{wid:main}]
+Let $B_0$ be the constant of Theorem~\ref{wid:thm} for $\theta=1/32768$, $\nu=\theta/16$ and the constant $C_H$ of Theorem~\ref{wid:H}, and let $C_{\rm key}$ be the constant of Theorem~\ref{key:thm}. Put $C=\max\bigl(1/c_H,\,1/B_0,\,C_{\rm key}k_H^2/\log2,\,2\bigr)$. If $k<k_H$, then $n\ge Ck\log(k+1)\ge C_{\rm key}k_H^2k\ge C_{\rm key}k^3$ and Theorem~\ref{key:thm}(i) applies. If $k\ge k_H$, then $B=\delta\log(k+1)\le1/C\le\min(c_H,B_0)$ and $n\ge2k$; by Theorem~\ref{wid:H}, (H) holds with this $B$, and Theorem~\ref{wid:thm} applies.
+\end{proof}
+
+\section{Every shape at width \texorpdfstring{$k^{5/2}$}{k to the 5/2}}\label{nar:sec}
+
+This section improves case (i) of Theorem~\ref{key:thm} from $n\ge Ck^3$ to $n\ge Ck^{5/2}$ for every shape. It also improves case (ii) from $m=k$, $n\ge Ck^{5/2}$, to $n\ge C(1+m-k)^{1/2}k^{9/4}$. What is new is the following. The first Taylor coefficient of the gauged function $g_{k+1}$ of Lemma~\ref{key:gauge-lemma} satisfies an exact first-order recursion (Lemma~\ref{nar:first}). A summation by parts splits it into a part that is analytic on a fixed disk about $z=1$ and a part that is small near $z=1$ (Lemmas~\ref{nar:sbp} and~\ref{nar:Ups}). The remaining coefficients of $g_{k+1}$ are bounded by Lemma~\ref{key:gauge-lemma} at a larger radius (Lemma~\ref{nar:T}). For the small part we need a sharper bound on the stay factors $R_j(1)$ near $z=1$, on a region bounded by a parabola (Lemma~\ref{nar:stay1}). Everything else is taken from Section~\ref{key:sec}.
+
+\begin{theorem}\label{nar:thm}
+There is an absolute constant $C$ with the following property. Let $1\le k\le m\le n$ and $a=m-k$, and suppose that
+\[
+\text{(i) } n\ge Ck^{5/2},\qquad\text{or}\qquad\text{(ii) } n\ge C(1+a)^{1/2}k^{9/4}.
+\]
+Then for every real $t_0$ with $0\le t_0<mn/k$ and every $p\ge2$, $a_p(t_0)^2<a_{p-1}(t_0)\,a_{p+1}(t_0)$. By $F_{k,m,n}=F_{k,n,m}$ the same holds with $n=\max(m,n)$ and $m=\min(m,n)$ for every rectangle.
+\end{theorem}
+
+At $m=k$, case (ii) is $n\ge Ck^{9/4}$. Which term decides the exponent is stated after Lemma~\ref{nar:Zb}: in case (ii) it is the second-order remainder of Lemma~\ref{nar:T}, of size $x^2$ with $x=k^2/n$; in case (i) it is the same remainder together with the term $x\beta$ of Lemma~\ref{nar:Ups}. The constant is absolute but not numerical, as in Section~\ref{key:sec}.
+
+\subsection{Setting}\label{nar:setting}
+We use the notation of Subsection~\ref{key:setting}: $1\le k\le m\le n$, $n>k$, $a=m-k$, $A_i=a+i$, $M_i$, $\gamma_i$, $z=kt/(mn)$, $x=k^2/n$, $L_i=M_iz-1$, $B_i=n(1-\gamma_iz)$, $D_i(c)=B_i+cL_i$, $R_i(c)=B_i/D_i(c)$. Further $\beta=a/m$, $\theta=\beta/16384$, $r_G=1+1/(32k)$, and $G$ is the region of Subsection~\ref{key:stay} with this $\theta$. As in Section~\ref{sec:allk} put $T=mn/k$ and
+\[
+c_i=\frac{A_i}{Tz-A_i}=\frac1{L_i}\quad(1\le i\le k),\qquad c_0=0,
+\]
+where $c_i=1/L_i$ because $M_iz=Tz/A_i$. Throughout, $x\le10^{-4}$; then $n\ge10^4k^2$, so $n\ge3200k^2$ and $n\ge64k$, and Proposition~\ref{key:logU} applies. Where $L_i\ne0$ we put
+\begin{equation}\label{nar:chi}
+\chi_i=\frac{B_i}{L_i}=\frac{\beta(k-i)+i(1-z)}{z-kA_i/(mn)},\qquad R_i(1)=\frac{\chi_i}{1+\chi_i}.
+\end{equation}
+The second expression for $\chi_i$ follows by multiplying numerator and denominator by $kA_i/(mn)$ and using $kA_i-mi=a(k-i)$. Let $D_0=1/200$,
+\[
+G'=\{|z|<r_G\}\cup\Bigl\{|z|<\tfrac98,\ \operatorname{Re}z<1-\tfrac25(\operatorname{Im}z)^2+\theta|\operatorname{Im}z|\Bigr\}\subset G,
+\]
+$N=\overline G\cap\{|z-1|\le D_0\}$ and $N'=\overline{G'}\cap\{|z-1|\le D_0\}\subset N$. Points of $N$ have $|z|\ge0.99$.
+
+\begin{lemma}\label{nar:N}
+$N$ is path-connected and contains the real segment $[1-D_0,1]$. At every $z\in N$ one has $D_i(c)\ne0$ for $1\le c\le i\le k$, the numbers $\xi_i$ of Lemma~\ref{key:stay-lemma} (case (b) if $\operatorname{Re}z\le1$, case (a) with $r=r_G$ if $|z|\le r_G$ and $\operatorname{Re}z>1$, case (c) otherwise) satisfy $|R_i(c)|\le e^{c\xi_i}$, and the numbers $S_i$ of Lemma~\ref{key:gauge-lemma} satisfy $S_i/|L_i|\le50(k/n)(k/i)^{3/16}\le1/64$.
+\end{lemma}
+
+\begin{proof}
+Let $z=x_0+\mathrm iy\in N$. If $x_0\le1$, the vertical segment from $z$ to $x_0$ lies in $\{\operatorname{Re}\le1,\ |\cdot|\le|z|\}\subset\overline G$ and in $\{|\cdot-1|\le|z-1|\}$. If $x_0>1$, the horizontal segment from $z$ to $1+\mathrm iy$ lies in $\overline G$: if $z$ is in the closed wedge part, so is the segment, and if $|z|\le r_G$, the segment has smaller modulus. Then the vertical segment from $1+\mathrm iy$ to $1$ follows. All these points are within distance $|z-1|$ of $1$. This proves path-connectedness.
+
+A point of $\overline G$ with $\operatorname{Re}z>1$ and $|z|>r_G$ is of the form $1+\delta+\mathrm iy$ with $0<\delta\le\theta|y|$ and $|z|\le9/8$, so it is a point of case (c). As in the proof of Lemma~\ref{key:radii}, $r_G\le|z|\le1+(1+\theta)|y|$ gives $k|y|\ge1/64$. Lemma~\ref{key:stay-lemma} gives $D_i(c)\ne0$ and the stay bounds, and Lemma~\ref{key:extra} applies. The proof of Lemma~\ref{key:radii} uses of $z$ only which case applies and, in case (c), $k|y|\ge1/64$. So its bound holds at $z$, and $(k/n)(k/i)^{3/16}\le x\le1/3200$.
+\end{proof}
+
+\subsection{The first coefficient of the gauge}\label{nar:first-sec}
+We use the objects of the proof of Lemma~\ref{key:gauge-lemma} at a point $z$ with $|z|\ge5/8$ and $D_i(c)\ne0$ for all $1\le c\le i\le k$, when $n\ge16k$. These are the polynomials $p_i$ and $g_i$ (with $g_1=1$), the polynomials $h_i$, $\mu_i=L_i/L_{i-1}$, and the identities \eqref{key:diag} and
+\begin{equation}\label{nar:Urep}
+U=\Bigl(1+\frac1{L_k}\Bigr)^k g_{k+1}(v_*),\qquad v_*=\frac1{1+L_k}.
+\end{equation}
+There $|L_i|\ge8$. These identities are exact algebra and need no bound. Write $g_{i,1}$ for the coefficient of $v$ in $g_i$.
+
+\begin{lemma}\label{nar:first}
+Under these assumptions put $y_i=c_i\,g_{i+1,1}$ for $1\le i\le k$, $y_0=0$, and
+\[
+\kappa_i=(i-1)c_{i-1}-ic_i\qquad(1\le i\le k).
+\]
+Then $y_i=R_i(1)\,(y_{i-1}+\kappa_i)$ for $1\le i\le k$. Hence, with $\varpi_l=\prod_{j=l}^kR_j(1)$,
+\[
+y_k=\sum_{l=1}^k\kappa_l\,\varpi_l,\qquad\text{and}\qquad g_{k+1,1}\,v_*=\frac{y_k}{1+c_k}=:\Upsilon .
+\]
+\end{lemma}
+
+\begin{proof}
+By \eqref{key:diag}, $g_{i+1,1}=R_i(1)h_{i,1}$. For $i=1$, $h_1=1-v$ gives $h_{1,1}=-1$, so $y_1=R_1(1)(-c_1)=R_1(1)\kappa_1$. For $i\ge2$, the coefficient of $v$ in $h_i(v)=(1-v)(1+(\mu_i-1)v)^{i-1}g_i(\mu_iv/(1+(\mu_i-1)v))$ is $-1+(i-1)(\mu_i-1)+\mu_ig_{i,1}$, because $g_i(0)=1$. Multiply by $c_i$ and use $c_i\mu_i=c_{i-1}$. This gives $c_ih_{i,1}=-c_i+(i-1)(c_{i-1}-c_i)+c_{i-1}g_{i,1}=\kappa_i+y_{i-1}$, so $y_i=R_i(1)(y_{i-1}+\kappa_i)$. Unrolling the recursion from $y_0=0$ gives the sum. Finally $v_*=c_k/(1+c_k)$, so $g_{k+1,1}v_*=y_k/(1+c_k)$.
+\end{proof}
+
+\begin{lemma}[summation by parts]\label{nar:sbp}
+Put $\phi_l=\chi_l\kappa_l$. At every $z$ as in Lemma~\ref{nar:first},
+\[
+y_k=\phi_k-\phi_1\varpi_1-\sum_{l=2}^k(\phi_l-\phi_{l-1})\,\varpi_l .
+\]
+\end{lemma}
+
+\begin{proof}
+All terms are rational functions of $z$, and both sides are finite wherever $D_j(1)\ne0$ and $L_j\ne0$ for all $j$. It is therefore enough to prove the identity on the dense set where moreover $\chi_l\notin\{0,-1\}$ for all $l$. There $\kappa_l=\phi_l/\chi_l$, and $\varpi_l(1+1/\chi_l)=\varpi_{l+1}$, with $\varpi_{k+1}=1$. Hence $\kappa_l\varpi_l=\phi_l(\varpi_{l+1}-\varpi_l)$, and
+\[
+\sum_{l=1}^k\phi_l(\varpi_{l+1}-\varpi_l)=\phi_k\varpi_{k+1}+\sum_{l=2}^k\phi_{l-1}\varpi_l-\sum_{l=1}^k\phi_l\varpi_l ,
+\]
+which is the claim.
+\end{proof}
+
+\subsection{The other coefficients}\label{nar:T-sec}
+
+\begin{lemma}\label{nar:T}
+Let $x\le10^{-4}$ and $z\in N$. Then, with the branch of Proposition~\ref{key:logU} and the principal logarithm $\operatorname{Log}$,
+\[
+\log U(z)=k\operatorname{Log}(1+c_k)+\Upsilon+\mathrm{Rem},\qquad|\Upsilon|\le200x,\qquad|\mathrm{Rem}|\le10^6x^2 .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\sigma=1/(3200x)\ge3$. The proof of Lemma~\ref{key:gauge-lemma} uses the numbers $S_i$ only through $\rho_i=S_i/|L_{i-1}|$ and $\varrho_i=S_ie^{-1/(16i)}/|L_i|$, and the hypothesis $S_i\le|L_i|/64$ only through $\varrho_i\le1/64$, which gives $|\mu_i-1|\varrho_i\le1/(32i)$. Its induction is unchanged if every $S_i$ is replaced by $\sigma S_i$, provided $\sigma S_i\le|L_i|/64$. The induction then gives
+\[
+\|g_{k+1}\|_{r}\le\exp\Bigl(3\sigma\sum_{i=1}^k\varrho_i\Bigr),\qquad r=\frac{2\sigma}{|L_k|}.
+\]
+By Lemma~\ref{nar:N}, $\sigma S_i/|L_i|\le50\sigma x=1/64$, and $\sum_i\varrho_i\le\sum_iS_i/|L_i|\le50(k/n)\sum_{i\le k}(k/i)^{3/16}\le50\cdot\frac{16}{13}x$. So $3\sigma\sum_i\varrho_i<0.058$ and $\|g_{k+1}\|_r\le1.06$.
+
+Write $g=g_{k+1}=1+g_1v+\sum_{d\ge2}g_dv^d$. Since $|L_k|\ge8$, $|1+L_k|\ge|L_k|/2$ and $|v_*|\le2/|L_k|=r/\sigma$. Hence $|g_1|r\le\|g\|_r-1\le0.06$ and
+\[
+|\Upsilon|=|g_1v_*|\le\frac{0.06}{\sigma}\le192x,\qquad |T_*|:=\Bigl|\sum_{d\ge2}g_dv_*^d\Bigr|\le\sigma^{-2}\sum_{d\ge2}|g_d|r^d\le\frac{0.06}{\sigma^2}\le6.2\cdot10^5x^2 ,
+\]
+where we used Lemma~\ref{nar:first} for $\Upsilon=g_1v_*$. Put $u=\Upsilon+T_*$. Since $x\le10^{-4}$, $|u|\le192x+62x\le0.03$. By \eqref{nar:Urep} and $1+1/L_k=1+c_k$, $U=(1+c_k)^k(1+u)$. On $N$, $c_k=k/(nz-k)$ has modulus at most $2k/n\le1/64$. The function $k\operatorname{Log}(1+c_k)+\operatorname{Log}(1+u)$ is continuous on $N$, its exponential is $U$, and it is real at the real point $1-D_0$, as is the branch of Proposition~\ref{key:logU}. Since $N$ is connected (Lemma~\ref{nar:N}), the two agree. So $\mathrm{Rem}=T_*+(\operatorname{Log}(1+u)-u)$, and $|\operatorname{Log}(1+u)-u|\le|u|^2\le(254x)^2$. Hence $|\mathrm{Rem}|\le6.2\cdot10^5x^2+6.5\cdot10^4x^2\le10^6x^2$.
+\end{proof}
+
+\subsection{Stay factors of the first column near \texorpdfstring{$z=1$}{z=1}}\label{nar:stay-sec}
+
+\begin{lemma}\label{nar:stay1}
+Let $x\le10^{-4}$ and $z\in N'$. Put $\tau=(\operatorname{Im}z)^2+\frac98\max(0,\operatorname{Re}z-1)$. Then $D_j(1)\ne0$, and for $1\le j\le k$
+\[
+\log|R_j(1)|\le\frac1{n-k}+\frac{0.71}j+\varepsilon'_j,\qquad\varepsilon'_j\ge0,\qquad\sum_{j=1}^k\varepsilon'_j\le0.2 .
+\]
+Moreover $|R_j(1)|\le1$ for every $j$ with $8j\tau\le1$. Consequently
+\[
+|\varpi_l|\le2.6\,(k/l)^{0.71}\quad(1\le l\le k),\qquad |\varpi_1|\le2.6\,(1+8k\tau).
+\]
+\end{lemma}
+
+\begin{proof}
+$D_j(1)\ne0$ by Lemma~\ref{nar:N}. As in the proof of Lemma~\ref{key:stay-lemma}, $\log|R_j(1)|=\log\frac n{n-1}+f(\gamma_j)-f(\gamma_{j,1})$ with $f(u)=\log|1-uz|$, $\log\frac n{n-1}\le\frac1{n-k}$, and $\gamma_j-\gamma_{j,1}\le\gamma_j/j\le1/j$. Three cases cover $N'$.
+
+(a') $|z|\le r_G$. The proof of Lemma~\ref{key:stay-lemma}(a) with $c=1$ shows that the maximum of $|R_j(1)|$ on $|z|\le r_G$ is attained at $z=\pm r_G$, that $|R_j(1)|\le1$ at $z=r_G$, and that at $z=-r_G$ the logarithm is at most $\frac1{n-k}+\frac1j\log(1+\gamma_jr_G)\le\frac1{n-k}+\frac1j\log(2.032)$, because $r_G\le1+\frac1{32}$. Here $\log2.032<0.71$. Put $\varepsilon'_j=0$.
+
+(b') $\operatorname{Re}z\le1-\frac25y^2$, where $y=\operatorname{Im}z$. We show $f'(u)\le0.65$ for $0\le u\le1$ at every such $z$ with $|z-1|\le2D_0$ and $1-uz\ne0$. Write $z=1-h+\mathrm iy$, so $h\ge\frac25y^2\ge0$ and $|h|,|y|\le1/100$. Then $f'(u)=(u|z|^2-\operatorname{Re}z)/|1-uz|^2$. If $y=0$, the numerator is $(1-h)(u(1-h)-1)\le0$. If $y\ne0$ and $f'(u)>0$, then $u>\operatorname{Re}z/|z|^2\ge0.99/1.0201>0.97$. Also the numerator is at most $|z|^2-\operatorname{Re}z=y^2-h(1-h)\le y^2-\frac25y^2(1-h)\le0.604\,y^2$, and the denominator is at least $(uy)^2\ge0.94\,y^2$. So $f'(u)\le0.65$. If $1-uz=0$ for some $u\in[\gamma_{j,1},\gamma_j]$, then $y=0$, $z=1/u\ge1$, so $z=1=u=\gamma_j$, and then $B_j=0$ and $R_j(1)=0$. Otherwise $f(\gamma_j)-f(\gamma_{j,1})\le0.65/j$. Put $\varepsilon'_j=0$.
+
+(c') The remaining points: $|z|>r_G$ and $1-\frac25y^2<\operatorname{Re}z\le1-\frac25y^2+\theta|y|$. Then $y\ne0$. Put $\delta''=\operatorname{Re}z-1+\frac25y^2\in(0,\theta|y|]$ and $z'=z-\delta''$, a point of case (b') with $|z'-1|\le2D_0$. From $|z|^2\le(1+\theta|y|)^2+y^2\le1+3|y|$ and $|z|^2\ge r_G^2\ge1+1/(16k)$ we get $k|y|\ge1/64$. We claim that $|1-uw|\ge(1-u+|y|)/5$ for $w\in\{z,z'\}$ and $0\le u\le1$. If $u\le1/2$, then $|1-uw|\ge1-\frac9{16}=\frac7{16}\ge\frac{1+9/8}5$. If $u\ge1/2$, then $|\operatorname{Im}(1-uw)|=u|y|\ge|y|/2$ and $\operatorname{Re}(1-uw)\ge1-u(1+\theta|y|)\ge(1-u)-\theta|y|$. If $3|y|\ge2(1-u)$, the first bound gives the claim. Otherwise $4(1-u)>6|y|\ge(1+5\theta)|y|$ gives $(1-u)-\theta|y|\ge(1-u+|y|)/5$. Since $f_w'(u)=\operatorname{Re}\frac{-w}{1-uw}$,
+\[
+f_z'(u)-f_{z'}'(u)\le\frac{\delta''}{|1-uz|\,|1-uz'|}\le\frac{25\,\theta|y|}{(1-u+|y|)^2}\le\frac{25\,\theta|y|}{(1-\gamma_j+|y|)^2}\qquad(u\le\gamma_j).
+\]
+Integrating over $[\gamma_{j,1},\gamma_j]$ and using (b') at $z'$ gives the claim with $\varepsilon'_j=25\theta(\gamma_j/j)|y|/(1-\gamma_j+|y|)^2$. This is the $\varepsilon_j$ of Lemma~\ref{key:stay-lemma}(c), and Lemma~\ref{key:extra} ($k|y|\ge1/64$) gives $\sum_j\varepsilon'_j\le0.2$.
+
+For the second claim, $|R_j(1)|\le1$ is equivalent to $\operatorname{Re}\chi_j\ge-\frac12$ (and holds trivially if $L_j=0$, because then $R_j(1)=1$). In \eqref{nar:chi} write $\chi_j=\mathcal N/\mathcal Q$, with $\mathcal Q=z-kA_j/(mn)$. Then $|\mathcal Q|\ge0.99-1/64\ge\frac12$ and $0<\operatorname{Re}\mathcal Q\le1.02$. Also
+\[
+\operatorname{Re}(\mathcal N\overline{\mathcal Q})=\bigl(\beta(k-j)+j(1-\operatorname{Re}z)\bigr)\operatorname{Re}\mathcal Q-jy^2\ge-j\bigl(y^2+1.02\max(0,\operatorname{Re}z-1)\bigr)\ge-j\tau ,
+\]
+so $\operatorname{Re}\chi_j\ge-4j\tau\ge-\frac12$ when $8j\tau\le1$.
+
+Finally, $|\varpi_l|\le\exp\bigl(\frac k{n-k}+0.2+0.71\sum_{j=l}^k\frac1j\bigr)\le e^{0.92}(k/l)^{0.71}$, using $\sum_{j=l}^k1/j\le1+\log(k/l)$ and $k/(n-k)\le0.01$. Let $j_0=k$ if $8k\tau\le1$, and $j_0=\lfloor1/(8\tau)\rfloor$ otherwise. Then $|\varpi_1|\le|\varpi_{j_0+1}|$, with $\varpi_{k+1}=1$. If $j_0<k$, then $k/(j_0+1)<8k\tau$, so $|\varpi_1|\le2.6\,(8k\tau)^{0.71}$.
+\end{proof}
+
+\subsection{The first coefficient near \texorpdfstring{$z=1$}{z=1}}\label{nar:Ups-sec}
+
+\begin{lemma}\label{nar:Ups}
+Let $x\le10^{-4}$, $z\in N'$, $D=|1-z|$ and $\tau$ as in Lemma~\ref{nar:stay1}. Then $\Upsilon=\Upsilon^{a}+\Upsilon^{s}$ with $\Upsilon^{a}=\chi_k\kappa_k/(1+c_k)$ and
+\[
+|\Upsilon^{s}|\le800\,x(\beta+D)+\frac{40\,(\beta k+1)(\beta k+D)(1+8k\tau)}n .
+\]
+The function $Q=k\operatorname{Log}(1+c_k)+\Upsilon^{a}$ is analytic on $|z-1|<1/2$, and $|Q|\le30x$ there.
+\end{lemma}
+
+\begin{proof}
+For fixed $z$ with $|z|\ge1/2$ and real $s\in[0,k]$, put $\nu(s)=s(a+s)/(Tz-a-s)$. Then $\kappa_l=\nu(l-1)-\nu(l)$. Since $T\ge3200m$, $|Tz-a-s|\ge T|z|-m\ge T/4$. So
+\begin{gather*}
+|\nu'(s)|\le\frac{4(a+2s)}T+\frac{16s(a+s)}{T^2}\le\frac{8k}n+\frac{16k^2}{n^2}\le\frac{9k}n,\\
+|\nu''(s)|\le\frac8T+\frac{32(a+2s)}{T^2}+\frac{128s(a+s)}{T^3}\le\frac9n ,
+\end{gather*}
+because $a+2s\le2m$, $s(a+s)\le km$ and $T=mn/k$. If $|z|\ge0.99$, then $|Tz-a-s|\ge T/2$ and the same computation gives $|\nu'|\le5k/n$ and $|\nu''|\le5/n$. Hence, on $N'$, $|\kappa_l|\le5k/n$ and $|\kappa_l-\kappa_{l-1}|\le5/n$. Moreover $|\kappa_1|=|c_1|\le2(a+1)/T\le2(\beta k+1)/n$, since $(a+1)k/m\le\beta k+1$.
+
+In \eqref{nar:chi}, $|\mathcal Q_l|\ge\frac12$, $|\mathcal N_l|\le\beta(k-l)+lD\le k(\beta+D)$, $\mathcal N_l-\mathcal N_{l-1}=-\beta+(1-z)$ and $\mathcal Q_l-\mathcal Q_{l-1}=-k/(mn)$. Hence $|\chi_l|\le2k(\beta+D)$, $|\chi_1|\le2(\beta k+D)$, and
+\[
+|\chi_l-\chi_{l-1}|\le\frac{|\mathcal N_l-\mathcal N_{l-1}|}{|\mathcal Q_l|}+\frac{|\mathcal N_{l-1}|\,|\mathcal Q_l-\mathcal Q_{l-1}|}{|\mathcal Q_l|\,|\mathcal Q_{l-1}|}\le2(\beta+D)+\frac{4k^2(\beta+D)}{mn}\le6(\beta+D).
+\]
+So, for $l\ge2$, $|\phi_l-\phi_{l-1}|\le|\chi_l-\chi_{l-1}||\kappa_l|+|\chi_{l-1}||\kappa_l-\kappa_{l-1}|\le40k(\beta+D)/n$, and $|\phi_1|\le4(\beta k+D)(\beta k+1)/n$.
+
+By Lemmas~\ref{nar:first} and~\ref{nar:sbp}, $\Upsilon-\Upsilon^{a}=-(1+c_k)^{-1}\bigl(\phi_1\varpi_1+\sum_{l\ge2}(\phi_l-\phi_{l-1})\varpi_l\bigr)$. Also $|1+c_k|\ge\frac12$, and $\sum_{l=1}^kl^{-0.71}\le k^{0.29}/0.29\le3.5\,k^{0.29}$. With Lemma~\ref{nar:stay1} this gives
+\[
+|\Upsilon^{s}|\le2\Bigl(\frac{40k(\beta+D)}n\cdot2.6\cdot3.5\,k+\frac{4(\beta k+D)(\beta k+1)}n\cdot2.6(1+8k\tau)\Bigr),
+\]
+which is the bound.
+
+On $|z-1|<\frac12$ we have $|z|>\frac12$ and $|nz-k|\ge n/4$. So $c_k=k/(nz-k)$ satisfies $|c_k|\le4k/n\le\frac12$, and $|k\operatorname{Log}(1+c_k)|\le2k|c_k|\le8x$. Next, $\chi_k=k(1-z)/(z-k/n)$ has modulus at most $1.1k$, and $|\kappa_k|\le9k/n$ by the first estimate. All these functions are analytic there, because their denominators do not vanish. Hence $|\Upsilon^{a}|\le2\cdot1.1k\cdot9k/n\le20x$ and $|Q|\le28x$.
+\end{proof}
+
+\subsection{Coefficients at a tilt}\label{nar:coef-sec}
+Fix $z_0\in[0,1)$, $w=1-z_0$, $z=z_0+wv$, $\Phi(v)=\log U(z_0+wv)$, $K=\max(1,kw)$, $\eta=1/(32kw)$, and $\Lambda_p=\min(\theta^{-1},\sqrt p)$ ($\Lambda_p=\sqrt p$ if $\beta=0$), as in Subsection~\ref{key:coef}. Put $v_w(h)=1+\theta h-\frac25wh^2+\mathrm ih$, $R_w=|v_w(1/2)|$, and
+\[
+V'=\{|v|\le1+\eta\}\cup\{|v|\le R_w,\ \operatorname{Re}v\le1+\theta|\operatorname{Im}v|-\tfrac25w(\operatorname{Im}v)^2\}.
+\]
+
+\begin{lemma}\label{nar:V}
+(a) $z_0+w\overline{V'}\subset\overline{G'}$. (b) $1.029\le R_w<9/8$, and $|v_w(h)|$ increases on $[0,\frac12]$. For $|\operatorname{Im}v|\ge\frac12$, the points of $|v|=R_w$ satisfy the inequality defining $V'$. (c) There are absolute $C,c>0$ such that for integers $p\ge1$ and $0\le e\le5$,
+\[
+I_e(p):=\int_{\partial V'}|1-v|^e|v|^{-p-1}|dv|\le C\,p^{-e-1}\Lambda_p^{\,e+1}e^{-p/(cK)} .
+\]
+\end{lemma}
+
+\begin{proof}
+(a) $|z|\le z_0+w|v|$, and $1+\eta=1+1/(32kw)$ gives $|z|\le r_G$ on the first part. On the second part $|z|\le R_w<9/8$, and $\operatorname{Re}z-1=w(\operatorname{Re}v-1)\le\theta|\operatorname{Im}z|-\frac25(\operatorname{Im}z)^2$.
+
+(b) $R_w^2=(1+\theta/2-w/10)^2+\frac14\in[0.81+0.25,\ (1+\theta/2)^2+0.25]$. The derivative of $|v_w(h)|^2$ is $2h(1-0.8w(1+\theta h-0.4wh^2))+2\theta(1+\theta h-0.4wh^2)>0$. For $\frac12\le y\le R_w$, the right point $\sqrt{R_w^2-y^2}$ of the circle has derivative $-y/\sqrt{R_w^2-y^2}\le-y/R_w<-0.8y$. The curve $1+\theta y-\frac25wy^2$ has derivative at least $-0.8y$, and the two agree at $y=\frac12$.
+
+(c) On the curve, for $0\le h\le\frac12$: $|v_w(h)|^2\ge1+2\theta h(1-0.4h^2)+(1-0.8w)h^2\ge1+1.8\theta h+0.2h^2$, and $|v_w(h)|^2\le1.3$. So $\log|v_w(h)|\ge0.07(\theta h+h^2)$. Also $|1-v_w(h)|\le1.3h$ and $|v_w'(h)|\le1.5$. If $1+\eta\ge R_w$, then $V'\supset\{|v|\le R_w\}$ and we integrate over $|v|=R_w$ instead. There the integrand is at most $2.2^eR_w^{-p-1}$, and $kw\le1/(32\cdot0.029)$, so $K\le2$; the claim follows because $\Lambda_p\ge1$. Otherwise $\partial V'$ consists of three parts. The first is the curve $v_w(\pm h)$, $h_*\le h\le\frac12$, where $|v_w(h_*)|=1+\eta$. The second is the inner arc of $|v|=1+\eta$ through $1+\eta$, between $v_w(\pm h_*)$. The third is the outer arc of $|v|=R_w$. From $2\eta+\eta^2=|v_w(h_*)|^2-1\in[1.8\theta h_*+0.2h_*^2,\ 2.1\theta h_*+1.1h_*^2]$ and $\eta<0.13$, we get $0.09(\theta h_*+h_*^2)\le\eta\le1.1(\theta h_*+h_*^2)\le h_*$. On the inner arc $|\operatorname{Im}v|\le h_*$, its length is at most $\pi h_*$, and $|1-v|\le\eta+\pi h_*\le5h_*$. The rest is the proof of Lemma~\ref{key:coef-lemma} with these constants. The curve contributes at most $Ce^{-0.03p\eta}\int_0^\infty h^ee^{-0.03p(\theta h+h^2)}dh\le Ce^{-0.03p\eta}\min((\theta p)^{-e-1},p^{-(e+1)/2})$. The inner arc contributes at most $(5h_*)^e\pi h_*(1+\eta)^{-p}\le Ce^{-0.4p\eta}\sup_{h>0}h^{e+1}e^{-0.04p(\theta h+h^2)}$, which has the same bound. The outer arc contributes at most $C\,1.029^{-p}$. Finally $e^{-0.03p\eta}\le e^{-p/(1100K)}$ when $kw\ge1$; when $kw<1$, $\eta>1/32$.
+\end{proof}
+
+For $p\ge1$ put $P=(\beta k+1)/n$ and
+\begin{gather*}
+\mathcal A_0=x^2+x\beta+P\beta k,\qquad\mathcal A_1=xw+Pw+P\beta k\cdot kw\theta,\\
+\mathcal A_2=P\beta k\cdot kw^2+Pw\cdot kw\theta,\qquad\mathcal A_3=Pw\cdot kw^2 .
+\end{gather*}
+
+\begin{lemma}\label{nar:coef}
+There are absolute constants $C,c>0$ and $k_1$ such that, if $x\le10^{-4}$, and $k\ge k_1$ or $w\le1/500$, then for $j\in\{0,1,2\}$ and $p\ge1$
+\[
+\bigl|[v^p](1-v)^j\Phi\bigr|\le C\Bigl(\sum_{b=0}^3\mathcal A_b\,p^{-j-b-1}\Lambda_p^{\,j+b+1}e^{-p/(cK)}+x\,e^{-cp}\Bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+On $z_0+w\partial V'\cap N'$ we have $D=w|1-v|$ and $\tau\le w^2|1-v|^2+\frac98w(\operatorname{Re}v-1)^+$. On the inner arc $(\operatorname{Re}v-1)^+\le\eta$. Elsewhere on $\partial V'$, $\operatorname{Re}v-1\le\theta|\operatorname{Im}v|\le\theta|1-v|$. So $1+8k\tau\le\frac43(1+8kw^2|1-v|^2+9kw\theta|1-v|)$. Lemmas~\ref{nar:T} and~\ref{nar:Ups} give, at such points,
+\begin{equation}\label{nar:amp}
+|\Upsilon^{s}+\mathrm{Rem}|\le C\sum_{b=0}^3\mathcal A_b|1-v|^b .
+\end{equation}
+
+\emph{Case $w\le1/500$.} Then $|z-1|=w|1-v|\le2.2w<D_0$ on $z_0+w\overline{V'}$, so this set lies in $N'$ by Lemma~\ref{nar:V}(a), and $\Phi=Q+\Upsilon^{s}+\mathrm{Rem}$ there. The function $Q(z_0+wv)$ is analytic for $|v-1|<1/(2w)$, a disk that contains $|v|\le1/(4w)$, and it is bounded by $30x$ there (Lemma~\ref{nar:Ups}). By Cauchy's estimate on $|v|=125\le1/(4w)$, $|[v^s]Q(z_0+wv)|\le30x\cdot125^{-s}$ for $s\ge0$, so its contribution to $[v^p](1-v)^j\Phi$ is at most $30x\sum_{i\le\min(j,p)}\binom ji125^{i-p}\le4\cdot30x\cdot125^{2-p}$. The contribution of $\Upsilon^{s}+\mathrm{Rem}$ is at most $(2\pi)^{-1}\int_{\partial V'}|\Upsilon^{s}+\mathrm{Rem}||1-v|^j|v|^{-p-1}|dv|$. By \eqref{nar:amp} and Lemma~\ref{nar:V}(c) this is the sum.
+
+\emph{Case $w>1/500$ and $k\ge k_1$.} Let $h_0=1/600$. Then $\eta\le500/(32k)$, so $h_*\le(12\eta)^{1/2}\le h_0/4$ for $k\ge k_1$, with $k_1$ absolute. Let $\Gamma_n$ be the inner arc together with the curve pieces $h_*\le h\le h_0$, and let $\Gamma_f=\partial V'\setminus\Gamma_n$. On $\Gamma_n$, $|1-v|\le\max(1.3h_0,5h_*)\le1.3h_0$, so $|z-1|\le w|1-v|<D_0$ and $z\in N'$. On $\Gamma_f$, $|v|\ge\min(e^{0.07h_0^2},1.029)=:1+c_f$, and $|\Phi|\le220x$ by Proposition~\ref{key:logU}. So $\Gamma_f$ contributes at most $Cx(1+c_f)^{-p}$. On $\Gamma_n$ write $\Phi=Q+\Upsilon^{s}+\mathrm{Rem}$. The part $\Upsilon^{s}+\mathrm{Rem}$ is bounded as in the first case. For $Q$, let $\Gamma'_n$ be the arc of $|v|=|v_w(h_0)|$ from $v_w(-h_0)$ to $v_w(h_0)$ through the positive real axis. Both arcs lie in the disk $|v-1|\le2h_0$, and so does the region they bound. There $|z-1|\le2h_0<\frac12$ and $v\ne0$, so $Q(z_0+wv)(1-v)^jv^{-p-1}$ is analytic on it, and its integral over $\Gamma_n$ equals that over $\Gamma'_n$. On $\Gamma'_n$, $|v|\ge1+c_f$ and $|Q|\le30x$. So this part is at most $Cx(1+c_f)^{-p}$.
+\end{proof}
+
+Write $E_q=q[v^q]\Phi$ as in Subsection~\ref{key:coef}, and put
+\[
+\Theta'_p=\sum_{b=0}^3\mathcal A_b\Bigl(\frac{\Lambda_p}p\Bigr)^be^{-p/(cK)}+x\,p^3e^{-cp}.
+\]
+Lemma~\ref{nar:coef} with $j=0,1,2$, the identities for $E_{p+1}-E_p$ and $E_{p+1}-2E_p+E_{p-1}$ of Subsection~\ref{key:coef}, $\Lambda_{p\pm1}\le\sqrt2\Lambda_p$, $\Lambda_p\ge1$ and $e^{-(p\pm1)/(cK)}\le e^{1/c}e^{-p/(cK)}$ give, with an absolute $C_1'$ and for $p\ge2$,
+\begin{equation}\label{nar:Ebounds}
+|E_q|\le C_1'\Lambda_p\Theta'_p\ (q=p,p\pm1),\qquad|E_{p\pm1}-E_p|\le C_1'\frac{\Lambda_p^2}p\Theta'_p,\qquad|E_{p+1}-2E_p+E_{p-1}|\le C_1'\frac{\Lambda_p^3}{p^2}\Theta'_p .
+\end{equation}
+This is \eqref{key:Ebounds} with $\Theta'_p$ in place of $\Theta_p$. The derivation of \eqref{key:rel} uses only \eqref{key:Ebounds}, \eqref{key:sig}, $s_p\ge1$ and $\Lambda_p\ge1$. So for $p\ge4$
+\begin{equation}\label{nar:rel}
+|N(\mathcal B)-N(s)|\le C_3'(Z'+Z'^2)s_p^2,\qquad Z'=\frac{\Lambda_p^3\Theta'_p}{s_p}=\sum_{b=0}^3\mathcal A_bY_b+\frac{x\,p^3e^{-cp}\Lambda_p^3}{s_p},\qquad Y_b=\frac{\Lambda_p^{3+b}e^{-p/(cK)}}{p^b\,s_p}.
+\end{equation}
+
+\begin{lemma}\label{nar:Zb}
+There is an absolute $C_6$ such that for all $p\ge4$ and $z_0\in[0,1)$
+\[
+Z'\le C_6\Bigl(x+x^2\bigl(\sqrt k+\min(k,\beta k^{3/2})\bigr)+x\min(\sqrt k,\beta k)+\frac{(\beta k+1)k^{3/2}}n+\frac{k^2}n\Bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+The last term of $Z'$ is at most $xp^{9/2}e^{-cp}\le Cx$. If $a\ge1$, then $\beta k=ak/(k+a)\ge\frac12$, so $\beta k+1\le3\beta k$ whenever $\beta>0$. We use $\Lambda_p^2\le p$, Lemma~\ref{key:slow}, and $\sup_{H>0}H^se^{-H/c}<\infty$ for each fixed $s$; $C$ denotes absolute constants.
+
+\emph{$kw\le1$.} Then $K=1$, $Y_b\le p^{3/2}e^{-p/c}\le C$, and $w\le1/k$. So $\mathcal A_0+\mathcal A_1+\mathcal A_2+\mathcal A_3\le C(x^2+x\beta+x+P\beta k+P)\le C(x+(\beta k+1)^2/n)$.
+
+\emph{$kw>1$, and $\beta=0$ or $H\beta k\le1$, where $H=p/(kw)$.} Then $s_p\ge k/(4e)$ and $Y_b\le Cp^{(3-b)/2}e^{-H/c}/k$. Since $p=Hkw$, $Y_0\le C\sqrt k$, $Y_1\le CHwe^{-H/c}\le Cw$, $Y_2\le C\sqrt p\,e^{-H/c}/k$ and $Y_3\le C/k$. Hence:
+$\mathcal A_0Y_0\le C(x^2\sqrt k+x\beta\sqrt k+P\beta k^{3/2})$;
+$xwY_1+PwY_1\le C(x+P)$;
+$P\beta k\cdot kw\theta\,Y_1\le CP\beta k\cdot kw\beta\cdot Hw\le CP\beta k$, using $\beta\le1/(Hk)$;
+$P\beta k\cdot kw^2Y_2\le CP\beta k\cdot kw^2(kw)^{1/2}/k\le CP\beta k^{3/2}$;
+$Pw\cdot kw\theta\,Y_2\le CPw^2\beta\sqrt k\le CP\beta k$;
+$\mathcal A_3Y_3\le CP$.
+
+\emph{$kw>1$, $\beta>0$ and $H\beta k>1$.} Then $1/s_p\le4eH\beta$, $\Lambda_p\le\min(16384\beta^{-1},\sqrt p)$, and $\Lambda_p^{3+b}p^{-b}\le\Lambda_p^3p^{-b/2}$. So $Y_b\le CH\beta e^{-H/c}\min(\beta^{-3},p^{3/2})p^{-b/2}$, and also $kw=p/H$. Hence:
+$x^2Y_0\le Cx^2\min(\beta^{-2},\beta k^{3/2})\le Cx^2\min(k,\beta k^{3/2})$;
+$x\beta Y_0\le Cx\min(\beta^{-1},\beta^2k^{3/2})\le Cx\min(\sqrt k,\beta k)$ (for the first bound, $\min(\beta^{-1},\beta^2k^{3/2})\le k^{1/2}$; for the second, $\beta^2k^{3/2}\le\beta k$ if $\beta\le k^{-1/2}$, and $\beta^{-1}\le\beta k$ otherwise);
+$P\beta kY_0\le 3\beta^2k^2\min(\beta^{-2},\beta k^{3/2})/n\le3k^2/n$;
+$(xw+Pw)Y_1\le C(x+P)He^{-H/c}\min(\beta^{-2}p^{-1/2},\beta p)\le C(x+P)\min(\sqrt k,\beta k)$;
+$P\beta k\cdot kw\theta\,Y_1\le CP\beta^3k\,p^{1/2}\min(\beta^{-3},p^{3/2})He^{-H/c}/H\le CPk\sqrt p\,e^{-H/c}\le CPk^{3/2}$;
+$P\beta k\cdot kw^2Y_2\le CP\beta k\min(\beta^{-2},\beta p^{3/2})He^{-H/c}\le3Ck^2/n$;
+$Pw\cdot kw\theta\,Y_2\le CP\beta\min(\beta^{-2},\beta p^{3/2})\le CP\sqrt k$;
+$\mathcal A_3Y_3\le CPw\cdot(p/H)w\cdot H\beta e^{-H/c}\le CP\beta k$.
+
+In all cases, $P(1+\sqrt k+\beta k)+(\beta k+1)^2/n+P\beta k^{3/2}\le C(\beta k+1)k^{3/2}/n$. Collecting the terms gives the bound.
+\end{proof}
+
+The bound shows which terms decide. For $n\ge Ck^{5/2}$ all terms are small; the terms $x^2k$, $x\sqrt k$ and $\beta k^{5/2}/n$ need this width, the first two at $\beta\approx k^{-1/2}$. At $m=k$ only $x^2\sqrt k$ needs more than $n\ge Ck^2$, and it needs $n\ge Ck^{9/4}$. The term $x^2$ comes from $\mathrm{Rem}$ in Lemma~\ref{nar:T}.
+
+\begin{proof}[Proof of Theorem~\ref{nar:thm}]
+Let $C_{\mathrm{key}}$ be the constant of Theorem~\ref{key:thm}, $x_1$ that of Lemma~\ref{key:small}, $z_*'=\min(1,1/(4C_3'))$, and $k_1$ that of Lemma~\ref{nar:coef}. In case (ii) with $a\ge\sqrt k$ we have $n\ge Ck^{5/2}$, so case (i) applies; hence in case (ii) we may assume $a<\sqrt k$. If $k<k_1$, then $n\ge Ck^{9/4}\ge C_{\mathrm{key}}k^3$ once $C\ge C_{\mathrm{key}}k_1^{3/4}$, and Theorem~\ref{key:thm}(i) applies. Let $k\ge k_1$. Both hypotheses give $x\le k^{-1/4}/C$, so $x\le\min(10^{-4},x_1)$ for $C$ large. For $p\in\{2,3\}$, Lemma~\ref{key:small} gives $N(\mathcal B)>0$. Let $p\ge4$. We show that $Z'\le z_*'$ for $C$ large; then \eqref{nar:rel} gives $N(\mathcal B)\ge s_p^2/2>0$, which, as in Subsection~\ref{key:det}, is the claim.
+
+In case (i), $x\le k^{-1/2}/C$. So $x^2k\le C^{-2}$, $x\sqrt k\le C^{-1}$, $(\beta k+1)k^{3/2}/n\le2k^{5/2}/n\le2C^{-1}$ and $k^2/n\le C^{-1}$, and Lemma~\ref{nar:Zb} gives $Z'\le7C_6/C$ for $C\ge1$.
+
+In case (ii) with $a<\sqrt k$, $\beta k\le a$ and $x\le k^{-1/4}(1+a)^{-1/2}/C$. So $x^2\sqrt k\le C^{-2}$ and $x^2\beta k^{3/2}\le x^2a\sqrt k\le C^{-2}$. Also $x\min(\sqrt k,\beta k)\le xa\le a^{1/2}k^{-1/4}/C\le C^{-1}$, then $(\beta k+1)k^{3/2}/n\le(1+a)^{1/2}k^{-3/4}/C\le2C^{-1}$, and $k^2/n\le C^{-1}$. Again $Z'\le7C_6/C$.
+\end{proof}
+
+\paragraph{Smaller widths.} The method above uses the bounds $|U-1|\le Cx$ and $|\log U|\le Cx$ of Section~\ref{key:sec} away from $z=1$ and the exact first coefficient near $z=1$. Both need $x$ small, that is, $n\ge Ck^2$ at least. Sections~\ref{rat:sec} and~\ref{wid:sec} reach smaller widths when $\min(m,n)/k$ is bounded away from $1$; for $\min(m,n)$ close to $k$ no smaller width is proved here.
 
 \section{The third cumulant of the square assignment cost}\label{sec:cum3}
 In this section $k=m=n$, and the cost $C_{n,n,n}$ of a minimum perfect matching in an $n\times n$ matrix of independent unit-rate exponential costs is written $C_n$. The letters $A,B,D,E,F,H,I,K,L,M,P,Q,R,S,T,U,V$ and the constant $c_0$ (an absolute constant, possibly different at each occurrence) have their local meaning in this section only. We write $\zeta(s,t)=\sum_{m>j\ge1}m^{-s}j^{-t}$ for $s\ge2$, $t\ge1$.
@@ -4074,15 +4936,15 @@ A general reason to expect late-order log-convexity is visible from the rational
 \[
  D_p\sim-\frac{d^2R^{-2p}}{p^2(p^2-1)}.
 \]
-Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three, seven, eight and nine address those gaps separately. Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough, and Theorem~\ref{key:thm} lowers the order of the length needed, with a constant that is not numerical. Theorem~\ref{thm:cum3} is of a different kind: it concerns the single order three on the square, where Theorem~\ref{thm:allk} does not apply. Theorem~\ref{thm:cum4} gives the limit at order four in the same way. Sections~\ref{sec:connected} and~\ref{sec:edgeall} treat all orders on the square at once, but only their sizes, their limits, the rate of these limits and the resulting Edgeworth expansions. Theorem~\ref{thm:squaresigns} uses these limits for the signs of the determinants $D_p$ on the square, but only for $p=2,\dots,5$ and only for all sufficiently large sizes, with no explicit size; the inequality on the square at every order, or at every size, is not proved here. Proposition~\ref{prop:mixture} represents the square cost in a different way; it does not imply log-convexity.
+Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three, seven, eight and nine address those gaps separately. Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough, and Theorem~\ref{key:thm} lowers the order of the length needed, with a constant that is not numerical; Theorem~\ref{nar:thm} lowers it further to $k^{5/2}$ for every shape and to $k^{9/4}$ when $\min(m,n)=k$; Theorem~\ref{rat:thm} makes it linear in $k$ when $\min(m,n)/k$ stays in a fixed compact subinterval of $(1,\infty)$, and Theorem~\ref{wid:main} lowers $k^2$ to $k\log(k+1)$ when $\min(m,n)\ge2k$; whether the logarithm is needed is not known, and for $k\le\min(m,n)<2k$ the widths of Theorems~\ref{key:thm}, \ref{rat:thm} and~\ref{nar:thm} remain. Theorem~\ref{thm:cum3} is of a different kind: it concerns the single order three on the square, where Theorem~\ref{thm:allk} does not apply. Theorem~\ref{thm:cum4} gives the limit at order four in the same way. Sections~\ref{sec:connected} and~\ref{sec:edgeall} treat all orders on the square at once, but only their sizes, their limits, the rate of these limits and the resulting Edgeworth expansions. Theorem~\ref{thm:squaresigns} uses these limits for the signs of the determinants $D_p$ on the square, but only for $p=2,\dots,5$ and only for all sufficiently large sizes, with no explicit size; the inequality on the square at every order, or at every size, is not proved here. Proposition~\ref{prop:mixture} represents the square cost in a different way; it does not imply log-convexity.
 
 \section{How this work was carried out}
 
 {\sloppy The modeling work in this paper was carried out by the author with the use of two AI systems, Astra~6.2 (OpenAI) and Claude Fable~5.2 (Anthropic), under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
 
-\textbf{Status of the claims:} \emph{Proved in the text:} Propositions~\ref{clk:transfer} and~\ref{clk:clock}, Lemma~\ref{clk:table}, Theorem~\ref{thm:allk}, Corollary~\ref{cor:positive} for $\max(m,n)\ge1000k^3$ and $\max(m,n)\ge1000k^2$, and Theorem~\ref{key:thm}, in full, with no computer assistance (programs check the recurrence against W\"astlund's recurrences, the operator bounds and the numerical constants of Section~\ref{sec:allk}, and evaluate the quantities bounded in Section~\ref{key:sec}; no step of the proofs rests on them); Theorem~\ref{thm:cum3}, in full, with no computer assistance (the programs for the third cumulant check its finite formula and its integrals and tabulate the remainder; no step of the proof rests on them); Theorem~\ref{thm:cumbound}, Propositions~\ref{prop:limits} and~\ref{prop:fact}, Theorem~\ref{thm:edge1} and Proposition~\ref{cor:dist}, in full, with no computer assistance (the programs of Section~\ref{sec:connected} check the connected identity, tabulate cumulants, solve the limit equation numerically, evaluate the constants and simulate the distances; no step of the proofs rests on them); Proposition~\ref{prop:rate}, Theorem~\ref{thm:edgeworth} and Proposition~\ref{cor:second}, in full, with no computer assistance (the program of Subsection~\ref{sec:rate} tabulates the remainders; no step of the proofs rests on it; the constant $K_4$ in Proposition~\ref{cor:second} is the value of Theorem~\ref{thm:cum4}); Lemma~\ref{lem:squarelimit}; Proposition~\ref{prop:mixture} and Corollary~\ref{cor:wedge} (the wedge was stated earlier in \cite{TM26}), in full, with no computer assistance (a program checks the case $k=2$ and the cumulant example of Section~\ref{sec:mixture}, and a simulation illustrates the case $k=3$; no step of the proofs rests on them); for Theorem~\ref{thm:cum4}, the setting up of the iterated integrals, the justification of each finite part, the duality merge, the reductions to ordinary zeta values and the checking of Table~\ref{tab:cum4-cert}; Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$); for $k=9$ the arguments that turn the certified facts into the theorem (Lemmas~\ref{lem:counts9}, \ref{lem:bulkzero9} and~\ref{lem:edgezeros9} given the certified circles, cuts and identities, the bounds of Lemmas~\ref{lem:absorb9} and~\ref{lem:perturb9}, the passage from the orders $54$ and $116$ to all larger orders in Proposition~\ref{prop:tails9}, the Schur--Cohn criterion and the formal expansion of $b_p$); Corollary~\ref{cor:positive} for $k\le3$ and $k=7,8,9$, given Theorems~\ref{thm:main} and~\ref{thm:seven}, which are computer-assisted for $k=3,7,8,9$. \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=9$: the numerator $P_9$ (computed in two ways that agree, with the case $m=9$ computed separately), the identities of Lemma~\ref{lem:axis9}, the absence of zeros on the six circles and the signs on the three cuts (exact Bernstein-coefficient certificates), the exact comparisons at the orders $54$ and $116$, the nested identity \eqref{eq:nested9}, the orders below $54$ and $116$ for $n\ge64$ (one interval certificate for $m=9$ and one affine-interval certificate for $m\ge10$, both with directed rounding) and the $1{,}596$ rectangles with $n\le64$ (exact integer arithmetic, with the Schur--Cohn test in directed interval arithmetic). For $k=7$, $8$ and $9$ the rectangles with $n\ge64$ are covered by a single interval certificate (for $k=9$ one for $m=9$ and one for $m\ge10$), not by two separately written ones. For Theorem~\ref{thm:cum4}: the exact solution of the limit equation in iterated integrals and the coefficients of $K_4$ in them (exact rational arithmetic), the coefficient bookkeeping of the duality merge, the elimination among the multiple zeta values of weight six (exact rational arithmetic) and the enclosures of $K_4$ (rounding to a grid in both directions); a further program confirms the value by a method without iterated integrals. For Theorem~\ref{thm:squaresigns}: the exact reduction of $\beta_1,\dots,\beta_6$ to multiple zeta values (exact rational arithmetic), their enclosures and the signs of $\Delta_2,\dots,\Delta_5$ (directed rounding), all by one program; a further program checks the values by a floating-point solution of the limit equation and the signs at the sizes $N\le200$. For Section~\ref{sec:mixture}: the exact moment test (exact rational arithmetic), which shows that for $2\le k\le7$ the cost is not a mixture of Gamma distributions of shape $2k-2$ with rates at least $k$. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function; for Sections~\ref{sec:allk} and~\ref{key:sec}, the ghost recurrence \cite[Theorem~8]{W26}, from which the ordered-opening recurrence is derived, as in \cite{TM26}, where the coefficient criterion of the remark at the end of Section~\ref{key:sec} is also found; for the third cumulant, the urn identity \cite[Theorem~5.2]{W05} and the predicted value of the constant \cite[\S1.4]{W26}; for Section~\ref{sec:connected}, the ghost recurrence \cite[Eq.~(9) and Theorem~8]{W26}, the exact mean \cite{LW04,NPS05}, the variance asymptotic with its rate \cite[Theorem~7.1]{W05}, the formula of \cite{Vallender73} for the Wasserstein distance, the Fourier inversion theorem and, for Section~\ref{sec:edgeall}, the classical form of Edgeworth expansions \cite[Ch.~XVI]{Feller71}; for Section~\ref{sec:cum4}, the duality and the shuffle and stuffle product relations of multiple zeta values, which are standard (see \cite{Hoffman92}) and are proved again in Subsections~\ref{ss:cum4-hpl} and~\ref{ss:cum4-zeta}; for Section~\ref{sec:mixture}, the change of variables to rooted shortest-path potentials of \cite[Section~2]{M26}.
+\textbf{Status of the claims:} \emph{Proved in the text:} Propositions~\ref{clk:transfer} and~\ref{clk:clock}, Lemma~\ref{clk:table}, Theorem~\ref{thm:allk}, Corollary~\ref{cor:positive} for $\max(m,n)\ge1000k^3$ and $\max(m,n)\ge1000k^2$, and Theorems~\ref{key:thm}, \ref{rat:thm}, \ref{wid:main} and~\ref{nar:thm}, in full, with the positivity of all cumulants in their ranges, with no computer assistance (programs check the recurrence against W\"astlund's recurrences, the operator bounds and the numerical constants of Section~\ref{sec:allk}, and evaluate the quantities bounded in Section~\ref{key:sec}; no step of the proofs rests on them); Theorem~\ref{thm:cum3}, in full, with no computer assistance (the programs for the third cumulant check its finite formula and its integrals and tabulate the remainder; no step of the proof rests on them); Theorem~\ref{thm:cumbound}, Propositions~\ref{prop:limits} and~\ref{prop:fact}, Theorem~\ref{thm:edge1} and Proposition~\ref{cor:dist}, in full, with no computer assistance (the programs of Section~\ref{sec:connected} check the connected identity, tabulate cumulants, solve the limit equation numerically, evaluate the constants and simulate the distances; no step of the proofs rests on them); Proposition~\ref{prop:rate}, Theorem~\ref{thm:edgeworth} and Proposition~\ref{cor:second}, in full, with no computer assistance (the program of Subsection~\ref{sec:rate} tabulates the remainders; no step of the proofs rests on it; the constant $K_4$ in Proposition~\ref{cor:second} is the value of Theorem~\ref{thm:cum4}); Lemma~\ref{lem:squarelimit}; Proposition~\ref{prop:mixture} and Corollary~\ref{cor:wedge} (the wedge was stated earlier in \cite{TM26}), in full, with no computer assistance (a program checks the case $k=2$ and the cumulant example of Section~\ref{sec:mixture}, and a simulation illustrates the case $k=3$; no step of the proofs rests on them); for Theorem~\ref{thm:cum4}, the setting up of the iterated integrals, the justification of each finite part, the duality merge, the reductions to ordinary zeta values and the checking of Table~\ref{tab:cum4-cert}; Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$); for $k=9$ the arguments that turn the certified facts into the theorem (Lemmas~\ref{lem:counts9}, \ref{lem:bulkzero9} and~\ref{lem:edgezeros9} given the certified circles, cuts and identities, the bounds of Lemmas~\ref{lem:absorb9} and~\ref{lem:perturb9}, the passage from the orders $54$ and $116$ to all larger orders in Proposition~\ref{prop:tails9}, the Schur--Cohn criterion and the formal expansion of $b_p$); Corollary~\ref{cor:positive} for $k\le3$ and $k=7,8,9$, given Theorems~\ref{thm:main} and~\ref{thm:seven}, which are computer-assisted for $k=3,7,8,9$. \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=9$: the numerator $P_9$ (computed in two ways that agree, with the case $m=9$ computed separately), the identities of Lemma~\ref{lem:axis9}, the absence of zeros on the six circles and the signs on the three cuts (exact Bernstein-coefficient certificates), the exact comparisons at the orders $54$ and $116$, the nested identity \eqref{eq:nested9}, the orders below $54$ and $116$ for $n\ge64$ (one interval certificate for $m=9$ and one affine-interval certificate for $m\ge10$, both with directed rounding) and the $1{,}596$ rectangles with $n\le64$ (exact integer arithmetic, with the Schur--Cohn test in directed interval arithmetic). For $k=7$, $8$ and $9$ the rectangles with $n\ge64$ are covered by a single interval certificate (for $k=9$ one for $m=9$ and one for $m\ge10$), not by two separately written ones. For Theorem~\ref{thm:cum4}: the exact solution of the limit equation in iterated integrals and the coefficients of $K_4$ in them (exact rational arithmetic), the coefficient bookkeeping of the duality merge, the elimination among the multiple zeta values of weight six (exact rational arithmetic) and the enclosures of $K_4$ (rounding to a grid in both directions); a further program confirms the value by a method without iterated integrals. For Theorem~\ref{thm:squaresigns}: the exact reduction of $\beta_1,\dots,\beta_6$ to multiple zeta values (exact rational arithmetic), their enclosures and the signs of $\Delta_2,\dots,\Delta_5$ (directed rounding), all by one program; a further program checks the values by a floating-point solution of the limit equation and the signs at the sizes $N\le200$. For Section~\ref{sec:mixture}: the exact moment test (exact rational arithmetic), which shows that for $2\le k\le7$ the cost is not a mixture of Gamma distributions of shape $2k-2$ with rates at least $k$. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function; for Sections~\ref{sec:allk} to~\ref{nar:sec}, the ghost recurrence \cite[Theorem~8]{W26}, from which the ordered-opening recurrence is derived, as in \cite{TM26}, where the coefficient criterion of the remark at the end of Section~\ref{key:sec} is also found; for the third cumulant, the urn identity \cite[Theorem~5.2]{W05} and the predicted value of the constant \cite[\S1.4]{W26}; for Section~\ref{sec:connected}, the ghost recurrence \cite[Eq.~(9) and Theorem~8]{W26}, the exact mean \cite{LW04,NPS05}, the variance asymptotic with its rate \cite[Theorem~7.1]{W05}, the formula of \cite{Vallender73} for the Wasserstein distance, the Fourier inversion theorem and, for Section~\ref{sec:edgeall}, the classical form of Edgeworth expansions \cite[Ch.~XVI]{Feller71}; for Section~\ref{sec:cum4}, the duality and the shuffle and stuffle product relations of multiple zeta values, which are standard (see \cite{Hoffman92}) and are proved again in Subsections~\ref{ss:cum4-hpl} and~\ref{ss:cum4-zeta}; for Section~\ref{sec:mixture}, the change of variables to rooted shortest-path potentials of \cite[Section~2]{M26}.
 
-\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$ and $k=7,8,9$. For every other size the inequality is proved only when $\max(m,n)\ge10^{6}k^{5}$ (Theorem~\ref{thm:allk}), a bound that is explicit and polynomial in $k$ but very large, and in the ranges of Theorem~\ref{key:thm}, whose constant $C$ is absolute but not numerical, so that it settles no explicit rectangle; for $k=4,5,6$ and $k\ge10$ nothing is asserted for the rectangles below these bounds. The coefficient criterion recalled at the end of Section~\ref{key:sec} is not proved for general $k$. The main statement concerns an unnumbered observation. The conjectures of \cite{W26} on positivity of the cumulants and on a zero-free disk are settled only in the cases of Corollary~\ref{cor:positive}, which overlap with earlier public notes \cite{TM26} (positivity is stated there for $\max(m,n)\ge1024k^4$, for $\min(m,n)=k$ and $\max(m,n)\ge1024k^3$, and for $k=3$; the zero-free disk for $\max(m,n)\ge10k^2$ and on every rectangle for $4\le k\le14$), and in the by-products for $k=7$, $8$ and $9$ at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, which rest on the same certificates as Theorem~\ref{thm:seven} and were reported earlier by others, as said there. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. The exponent $13/6$ of the remainder in Theorem~\ref{thm:cum3} is not sharp, and that theorem alone gives no rate of convergence in distribution. In Section~\ref{sec:connected} the constants $M_p$ of Theorem~\ref{thm:cumbound} are not explicit and the constant $C_1=218$ of Proposition~\ref{prop:fact} is not optimized; the threshold beyond which the proof of Theorem~\ref{thm:edge1} works is not explicit and very large, so the Edgeworth expansion and the two distance formulas are asymptotic statements; the limits of $\sqrt n$ times the distances are given without a rate; closed forms of the limits of $n^{p-1}\kappa_p(C_n)$ are proved only for $p\le4$, and for $p=4$ the evaluation is computer-assisted. In Section~\ref{sec:edgeall} the exponents $A_p$ and the constants of Proposition~\ref{prop:rate} and Theorem~\ref{thm:edgeworth} are not explicit and not uniform in the order, so the expansions of every order are asymptotic statements; whether the power of $\log n$ in Proposition~\ref{prop:rate} is needed is not proved. Theorem~\ref{thm:squaresigns} holds only at the orders $p=2,\dots,5$ and only for all sufficiently large sizes, without an explicit size and not uniformly in $p$; nothing is asserted on the square for $p\ge6$ or for small sizes. Proposition~\ref{prop:mixture} does not imply log-convexity or a case of \cite[Conjecture~11]{W26}, the wedge of Corollary~\ref{cor:wedge} was stated earlier in \cite{TM26}, and the exact moment test excludes the shape $2k-2$ only for $2\le k\le7$. Nothing in Sections~\ref{sec:connected} to~\ref{sec:mixture} concerns rectangular boards. The normal limit itself was known \cite{M26,TM26}, and cumulant bounds of order $n^{1-p}$ and a Kolmogorov bound of order $n^{-1/2}$ were stated earlier in \cite{TM26}. No priority is claimed.
+\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$ and $k=7,8,9$. For every other size the inequality is proved only when $\max(m,n)\ge10^{6}k^{5}$ (Theorem~\ref{thm:allk}), a bound that is explicit and polynomial in $k$ but very large, and in the ranges of Theorems~\ref{key:thm}, \ref{rat:thm}, \ref{wid:main} and~\ref{nar:thm}, whose constants are not numerical, so that they settle no explicit rectangle; the constant of Theorem~\ref{rat:thm} depends on $\eta$ and $M$ and is not uniform as $\min(m,n)/k$ tends to $1$ or to infinity; Theorem~\ref{wid:main} needs $\min(m,n)\ge2k$; for $k=4,5,6$ and $k\ge10$ nothing is asserted for the rectangles below these bounds. The coefficient criterion recalled at the end of Section~\ref{key:sec} is not proved for general $k$. The main statement concerns an unnumbered observation. The conjectures of \cite{W26} on positivity of the cumulants and on a zero-free disk are settled only in the cases of Corollary~\ref{cor:positive}, which overlap with earlier public notes \cite{TM26} (positivity is stated there for $\max(m,n)\ge1024k^4$, for $\min(m,n)=k$ and $\max(m,n)\ge1024k^3$, and for $k=3$; the zero-free disk for $\max(m,n)\ge10k^2$, for $\max(m,n)\ge Ck$ and on every rectangle for $4\le k\le14$), and in the by-products for $k=7$, $8$ and $9$ at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, which rest on the same certificates as Theorem~\ref{thm:seven} and were reported earlier by others, as said there. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. The exponent $13/6$ of the remainder in Theorem~\ref{thm:cum3} is not sharp, and that theorem alone gives no rate of convergence in distribution. In Section~\ref{sec:connected} the constants $M_p$ of Theorem~\ref{thm:cumbound} are not explicit and the constant $C_1=218$ of Proposition~\ref{prop:fact} is not optimized; the threshold beyond which the proof of Theorem~\ref{thm:edge1} works is not explicit and very large, so the Edgeworth expansion and the two distance formulas are asymptotic statements; the limits of $\sqrt n$ times the distances are given without a rate; closed forms of the limits of $n^{p-1}\kappa_p(C_n)$ are proved only for $p\le4$, and for $p=4$ the evaluation is computer-assisted. In Section~\ref{sec:edgeall} the exponents $A_p$ and the constants of Proposition~\ref{prop:rate} and Theorem~\ref{thm:edgeworth} are not explicit and not uniform in the order, so the expansions of every order are asymptotic statements; whether the power of $\log n$ in Proposition~\ref{prop:rate} is needed is not proved. Theorem~\ref{thm:squaresigns} holds only at the orders $p=2,\dots,5$ and only for all sufficiently large sizes, without an explicit size and not uniformly in $p$; nothing is asserted on the square for $p\ge6$ or for small sizes. Proposition~\ref{prop:mixture} does not imply log-convexity or a case of \cite[Conjecture~11]{W26}, the wedge of Corollary~\ref{cor:wedge} was stated earlier in \cite{TM26}, and the exact moment test excludes the shape $2k-2$ only for $2\le k\le7$. Nothing in Sections~\ref{sec:connected} to~\ref{sec:mixture} concerns rectangular boards. The normal limit itself was known \cite{M26,TM26}, and cumulant bounds of order $n^{1-p}$ and a Kolmogorov bound of order $n^{-1/2}$ were stated earlier in \cite{TM26}. No priority is claimed.
 
 {\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity of size three and the optional symbolic part of one program of Section~\ref{sec:allk}, mpmath for one program of Section~\ref{sec:allk}, two of Section~\ref{sec:cum3}, four of Section~\ref{sec:connected}, one of Section~\ref{sec:cum4}, one of Section~\ref{sec:edgeall} and one of Section~\ref{sec:squaresigns}, NumPy and SciPy for two programs of Section~\ref{sec:connected} and one of Section~\ref{sec:squaresigns}, and NumPy for two programs of Section~\ref{sec:allk}, two of Section~\ref{key:sec} and one of Section~\ref{sec:mixture}) and Node.js for the two interval certificates of size three, the programs of sizes seven, eight and nine, three programs of Section~\ref{sec:cum4} and the certificate of Section~\ref{sec:squaresigns}.\par}
 
