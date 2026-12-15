@@ -1,6 +1,6 @@
 # Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles, and Cumulants and Normal Approximation of the Square Assignment Cost
 
-Tohid Atashbar. Version v1.8, 15 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.9, 15 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 1.8: https://doi.org/10.5281/zenodo.25252808 . Version 1.7: https://doi.org/10.5281/zenodo.25252424 . Version 1.6: https://doi.org/10.5281/zenodo.25252205 . Version 1.5: https://doi.org/10.5281/zenodo.25250928 . Version 1.3: https://doi.org/10.5281/zenodo.25250244 . Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
 
@@ -72,6 +72,18 @@ with an unspecified constant. The proofs are
 in the text; the programs check the identity used, tabulate cumulants, solve the limit equation numerically,
 evaluate the constants and simulate the two distances.
 
+Version 1.9 adds two sections on the same square cost. Section 11 evaluates the fourth limit:
+K_4/24 = 8 zeta(2) - 24 zeta(3) + 17 zeta(4) + 92 zeta(5) - 48 zeta(2) zeta(3) + 18 zeta(3)^2 - (169/6) zeta(6)
+- 120 zeta(7) + 48 zeta(2) zeta(5) + 30 zeta(3) zeta(4), so that K_4 = 10.8278876771944 to thirteen
+decimals. The evaluation is computer-assisted: programs solve the limit equation exactly in iterated integrals,
+carry out one elimination among multiple zeta values of weight six in exact rational arithmetic, and
+enclose the value with rounding in both directions; the other steps are by hand, and a further program, which
+uses no iterated integrals, confirms the value to sixty digits.
+Section 12 proves n^(p-1) kappa_p(C_n) = K_p + O(n^(-1) (1 + log n)^(A_p)) for every fixed p and, with it,
+Edgeworth expansions of every fixed order r for the distribution function and the density of the
+standardized cost, with error O(n^(-(r+1)/2)) and constants that are not explicit; at order two the expansion is
+written with K_3 and K_4. These proofs are in the text; one program tabulates the remainders of the limits.
+
 Limits. All rectangles are covered only for k <= 3 and k = 7, 8, 9. For every other size the inequality is proved
 only above the threshold 10^9 k^8, which is explicit and polynomial in k but very large; below
 it nothing is asserted for k = 4, 5, 6 or k >= 10. The zero-free disks for
@@ -80,16 +92,22 @@ unnumbered observation; the conjecture of that paper on positivity of the cumula
 counterexample itself is already implicit in the coefficients printed there, and the transforms used are known;
 no priority is claimed. The certificates are programs, not formal proofs, and for k = 7, 8 and 9 the
 rectangles with n >= 64 are covered by a single interval certificate (two separate regions for k = 9), not by two
-separately written ones. The exponent of the remainder for the third cumulant is not sharp, and the
-result gives no rate of convergence in distribution. In Section 10 the constants M_p are not explicit, the constant
+separately written ones. The exponent of the remainder for the third cumulant is not sharp, and that
+theorem alone gives no rate of convergence in distribution. In Section 10 the constants M_p are not explicit, the constant
 218 of the bound for all orders is not optimized, and the size beyond which the Edgeworth expansion is proved is not
 explicit and very large, so the expansion and the two distance limits are asymptotic statements, given without a
-rate; closed forms of the limits of n^(p-1) kappa_p(C_n) are proved only for p <= 3; nothing in that section concerns
-rectangular boards; the normal limit, cumulant bounds of order n^(1-p) and a Kolmogorov bound of order n^(-1/2)
+rate; closed forms of the limits of n^(p-1) kappa_p(C_n) are proved only for p <= 4, and for p = 4 the evaluation is
+computer-assisted. In Section 12 the exponents A_p and the constants are not explicit and not uniform in the order,
+so the expansions of every order are asymptotic statements, and whether the power of log n in the rate is needed
+is not proved. Nothing in Sections 10 to 12 concerns rectangular boards;
+the normal limit, cumulant bounds of order n^(1-p) and a Kolmogorov bound of order n^(-1/2)
 were stated earlier by others (references in the paper).
 
 ## Versions
 
+- v1.9 (15 December 2026): adds the fourth cumulant limit in zeta values, the rate of every fixed cumulant limit and
+  Edgeworth expansions of every order for the square assignment cost (Theorems 7 and 8, Propositions 7 and 8, new
+  Sections 11 and 12, six programs).
 - v1.8 (15 December 2026): adds cumulants of every order and normal approximation of the square assignment cost
   (Theorems 5 and 6, new Section 10, six programs).
 - v1.7 (15 December 2026): adds the third cumulant of the square assignment cost (Theorem 4, new Section 9, three

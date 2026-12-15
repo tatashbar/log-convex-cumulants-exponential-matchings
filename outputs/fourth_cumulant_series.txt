@@ -1,0 +1,15 @@
+L_{1,0}: L(1/2) = 0.6931471805599453094172321, lowest power of b at u=1: 0, highest power of log b: 1, mismatch at u=0.3: -5.73e-75
+L_{2,0}: L(1/2) = -0.8862943611198906188344642, lowest power of b at u=1: -1, highest power of log b: 1, mismatch at u=0.3: -1.42e-74
+L_{1,1}: L(1/2) = -0.1293198528641679088189755, lowest power of b at u=1: 0, highest power of log b: 2, mismatch at u=0.3: 7.01e-53
+L_{3,0}: L(1/2) = 2.233494750076184087003134, lowest power of b at u=1: -2, highest power of log b: 2, mismatch at u=0.3: 3.11e-73
+L_{2,1}: L(1/2) = 0.3496290617015685638541725, lowest power of b at u=1: -1, highest power of log b: 3, mismatch at u=0.3: -6.3e-53
+L_{1,2}: L(1/2) = -0.04224676871679797282046576, lowest power of b at u=1: 0, highest power of log b: 3, mismatch at u=0.3: 9.05e-51
+L_{4,0}: L(1/2) = -7.764569350234815978259512, lowest power of b at u=1: -3, highest power of log b: 3, mismatch at u=0.3: -6.73e-73
+L_{3,1}: L(1/2) = -1.336746908383078139151704, lowest power of b at u=1: -2, highest power of log b: 4, mismatch at u=0.3: 7.29e-53
+L_{2,2}: L(1/2) = 0.05157251499190103709541464, lowest power of b at u=1: -1, highest power of log b: 4, mismatch at u=0.3: -1.59e-50
+L_{1,3}: L(1/2) = -0.01200146107819674169945983, lowest power of b at u=1: 0, highest power of log b: 4, mismatch at u=0.3: 6.6e-49
+K_1 = 1.6449340668482264364724151666460251892189499012067984377355582   closed form 1.6449340668482264364724151666460251892189499012067984377355582   difference -1.85e-74
+K_2 = 1.7715086547545286042907080205383007938158544354651982237731467   closed form 1.7715086547545286042907080205383007938158544354651982237731467   difference -2.47e-73
+K_3 = 3.5787322992440458506140915389906535712492216674048944839794486   closed form 3.5787322992440458506140915389906535712492216674048944839794486   difference -2.97e-71
+K_4 = 10.827887677194448864849008286913593712429007981786039615107292   closed form 10.827887677194448864849008286913593712429007981786039615107292   difference -6.51e-70
+all checks passed
