@@ -1,6 +1,6 @@
 # Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven and Eight, and Every Size in Elongated Rectangles
 
-Tohid Atashbar. Version v1.4, 15 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.5, 15 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 1.3: https://doi.org/10.5281/zenodo.25250244 . Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
 
@@ -17,7 +17,7 @@ divided by p!). In Section 4.2 of arXiv:2602.07563, Wästlund suggests that the 
 paper shows that the opposite strict inequality, a_p^2 < a_{p-1} a_{p+1}, holds at every order p >= 2
 
 - for matching sizes k = 1, 2, 3 and k = 7, 8, for every admissible m and n;
-- for every matching size k >= 2, whenever max(m, n) >= 5000 k^4 144^k.
+- for every matching size k >= 2, whenever max(m, n) >= 10^9 k^8.
 
 Already the 2 x 2 perfect matching gives a_2^2 - a_1 a_3 = -97/3072.
 
@@ -39,10 +39,12 @@ boxes), and as a by-product no zero in the closed disk of radius mn/8.
 
 The statement for every size is proved in the text without computer assistance: when one side of the
 rectangle is very long, the transform is a small analytic perturbation of an explicit product of k pole factors, and a
-Cauchy estimate carries the log-convexity of the unperturbed coefficients over to the true ones.
+Cauchy estimate carries the log-convexity of the unperturbed coefficients over to the true ones. The size of the
+perturbation is bounded by expanding it in powers of 1/max(m, n), with coefficients written in a Newton basis
+on the rows of the recurrence; this gives a threshold that is polynomial in k.
 
 Limits. All rectangles are covered only for k <= 3, k = 7 and k = 8. For every other size the inequality is proved
-only above the threshold 5000 k^4 144^k, which is explicit but very large (about 1.2 x 10^12 for k = 3); below
+only above the threshold 10^9 k^8, which is explicit and polynomial in k but very large; below
 it nothing is asserted for k = 4, 5, 6 or k >= 9. The result concerns an
 unnumbered observation; the conjecture of that paper on positivity of the cumulants is not addressed. The
 counterexample itself is already implicit in the coefficients printed there, and the transforms used are known;
@@ -51,6 +53,8 @@ interval certificate each.
 
 ## Versions
 
+- v1.5 (15 December 2026): the threshold for every size is now polynomial, 10^9 k^8 in place of
+  5000 k^4 144^k (Theorem 3, new proof in Section 7).
 - v1.4 (15 December 2026): adds matching size eight (Theorem 2 now for k = 7 and k = 8, new Section 6, four
   programs).
 - v1.3 (15 December 2026): adds matching size seven (Theorem 2, Section 5, three programs) and every size in

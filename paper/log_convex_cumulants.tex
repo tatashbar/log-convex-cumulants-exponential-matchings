@@ -12,11 +12,11 @@
 \title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings\\[6pt] \large Sizes up to Three, Sizes Seven and Eight, and Every Size in Elongated Rectangles}
 \author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
 represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version 1.4, 15 December 2026}
+\date{Version 1.5, 15 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$ or $k=8$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. For $k=7$ the same scheme is carried out with a numerator of degree $21$: a nested expansion against Janson's comparison numerator gives the zero separation, exact Schur--Cohn and Newton-sum computations cover the $1{,}711$ rectangles with $7\le m\le n\le64$, and a directed-rounding interval cover handles $n\ge64$. For $k=8$ the numerator has degree $28$ and the same steps go through. For every $k\ge2$ we prove the same strict inequality, without computer assistance, for all rectangles with $\max(m,n)\ge5000\,k^4\,144^k$: there the transform is a small analytic perturbation of an explicit product of $k$ pole factors. For $k=4,5,6$ and $k\ge9$ the rectangles below this threshold are not treated. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness; for $k=7$ and $k=8$ the zero separation used in the proof gives a zero-free closed disk of radius $mn/k$.
+Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$ or $k=8$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. For $k=7$ the same scheme is carried out with a numerator of degree $21$: a nested expansion against Janson's comparison numerator gives the zero separation, exact Schur--Cohn and Newton-sum computations cover the $1{,}711$ rectangles with $7\le m\le n\le64$, and a directed-rounding interval cover handles $n\ge64$. For $k=8$ the numerator has degree $28$ and the same steps go through. For every $k\ge2$ we prove the same strict inequality, without computer assistance, for all rectangles with $\max(m,n)\ge10^{9}k^{8}$: there the transform is a small analytic perturbation of an explicit product of $k$ pole factors. For $k=4,5,6$ and $k\ge9$ the rectangles below this threshold are not treated. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness; for $k=7$ and $k=8$ the zero separation used in the proof gives a zero-free closed disk of radius $mn/k$.
 \end{abstract}
 
 \section{Statement and related work}
@@ -46,12 +46,12 @@ The proof is computer-assisted.
 \begin{theorem}\label{thm:allk}
 Let $k\ge2$ and $m,n\ge k$ be integers. If
 \[
- \max(m,n)\ge5000\,k^4\,144^k,
+ \max(m,n)\ge10^{9}\,k^{8},
 \]
 then $a_p^2<a_{p-1}a_{p+1}$ for all integers $p\ge2$. The proof is analytic and uses no computer certificate.
 \end{theorem}
 
-Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in Sections~\ref{sec:seven} and~\ref{sec:eight}, and Theorem~\ref{thm:allk} in Section~\ref{sec:allk}. Theorem~\ref{thm:allk} covers every matching size, but only rectangles in which one side is very long compared with $k$; the threshold is explicit and deliberately conservative. For $k=4,5,6$ and $k\ge9$ the rectangles below the threshold are not treated.
+Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in Sections~\ref{sec:seven} and~\ref{sec:eight}, and Theorem~\ref{thm:allk} in Section~\ref{sec:allk}. Theorem~\ref{thm:allk} covers every matching size, but only rectangles in which one side is very long compared with $k$; the threshold is explicit and polynomial in $k$, and its constants are not optimized. For $k=4,5,6$ and $k\ge9$ the rectangles below the threshold are not treated.
 
 \paragraph{Earlier work.}
 Coppersmith and Sorkin \cite{CS99} studied exact finite expectations for rectangular partial assignments. Aldous \cite{A01} established the $\zeta(2)$ asymptotic assignment limit. Linusson and W\"astlund \cite{LW04} and Nair, Prabhakar and Sharma \cite{NPS05} independently proved finite expectation formulas in the exponential model. Alm and Sorkin \cite{AS02} computed Laplace transforms for small matching sizes, including $k\le4$ with general admissible rectangular dimensions. The distributional transforms used here are not claimed as new. W\"astlund \cite{W26} provides a general triangular recurrence and rational representation for the moment generating function; his \S4.3 recalls the comparison functions $J_{k,m,n}$ suggested by Svante Janson, as reported by Alm and Sorkin; these agree with $F_{k,m,n}$ for $k\le2$ but not for $k=3$, where W\"astlund compares the zeros of $F_{3,m,n}$ with those of $J_{3,m,n}$.
@@ -268,71 +268,114 @@ verified as before by clearing denominators and expanding.
 \paragraph{A zero-free disk.} As at the end of Section~\ref{sec:seven}, both parts certify for every $m,n\ge8$ a radius $r>1$ with no zero of $P_8$ in $|z|\le r$. Hence $F_{8,m,n}$ has no zero in the closed disk $|t|\le mn/8$, the case $k=8$ of \cite[Conjecture~11]{W26}, with the same computer assistance and the same reservation about priority.
 
 \section{Every size in elongated rectangles}\label{sec:allk}
-This section proves Theorem~\ref{thm:allk}. Its notation is local. Let $k\ge2$ and, by transposition, assume $m\ge n$ (the opposite of the convention of Sections 3 to 6). Put $x=1/m$, $y=1/n$, $R=mn/k$ and $t=Rz$.
+This section proves Theorem~\ref{thm:allk}. Its notation is local. Let $k\ge2$ and, by transposition, assume $m\ge n$ (the opposite of the convention of Sections 3 to 6). Put $x=1/m$, $y=1/n$, $R=mn/k$ and $t=Rz$. Under the hypothesis of Theorem~\ref{thm:allk} we have $m>k$, so $jx<1$ for $0\le j\le k$.
 
-\subsection{A row-relative form of the recurrence}
-We use the recurrence in the form \cite[Eq.~(9)]{W26}; it is the recurrence of Section~3.1 for general $k$, indexed by the row $i$ and the multiplicity $d=i-j$. For $0\le d\le i\le k$ let $\Phi_{i,d}(z)$ be $m^d$ times the function of row $i$ and multiplicity $d$, which has second dimension $n-k+i$, evaluated at $t=Rz$. With
+\subsection{A normalized form of the recurrence}
+We use the recurrence \cite[Eq.~(9)]{W26}, whose triangular form is \cite[Eq.~(41)]{W26}; it is the recurrence of Section~3.1 for general $k$, indexed here by the row $i$ and the column $j$, with multiplicity $d=i-j$. For $0\le j\le i\le k$ let $\Phi_{i,j}(z)$ be $m^{d}$ times the function of row $i$ and multiplicity $d$, which has second dimension $n-k+i$, evaluated at $t=Rz$. With
 \[
- \alpha=1-(i-d)x,\qquad \beta_i=1-(k-i)y,\qquad \delta=1-\frac{dz}{k\alpha\beta_i},
+ \beta_i=1-(k-i)y,\qquad \theta_i=\frac{z}{k\beta_i},
 \]
 the recurrence reads
 \begin{equation}\label{eq:rowrec}
- \delta\,\Phi_{i,d}=\alpha^{-1}\Phi_{i-1,d-1}+\Phi_{i-1,d}+\frac{(d+1)z}{k\beta_i}\,\Phi_{i,d+1}.
+ (1-jx-d\theta_i)\,\Phi_{i,j}=\Phi_{i-1,j}+(1-jx)\,\Phi_{i-1,j-1}+(d+1)(1-jx)\,\theta_i\,\Phi_{i,j-1}.
 \end{equation}
-The starting cell is $\Phi_{0,0}=1$, and terms outside $0\le d\le i$ are absent. At $d=0$ the first term is absent and $\delta=1$. The target is $\Phi_{k,0}(z)=F_{k,m,n}(Rz)$.
+The starting cell is $\Phi_{0,0}=1$, and terms with an index outside $0\le j\le i$ are absent. The target is $\Phi_{k,k}(z)=F_{k,m,n}(Rz)$.
 
-Set $\lambda_i=i/(k\beta_i)$ and $G_i=\prod_{j=1}^{i}(1-\lambda_jz)^{-1}$, with $G_0=1$, and write
+Set $\lambda_i=i/(k\beta_i)$, $\pi_i=1-i\theta_i=1-\lambda_iz$ and $G_i=\prod_{a=1}^{i}\pi_a^{-1}$, with $G_0=1$, and write
 \[
- \Phi_{i,d}=G_i\binom{i}{d}U_{i,d}.
+ \Phi_{i,j}=G_i\binom{i}{j}U_{i,j}.
 \]
-For $d=i$ only the first term of \eqref{eq:rowrec} is present, $\alpha=1$ and $\delta=1-\lambda_iz$; hence $\Phi_{i,i}=G_i$ and $U_{i,i}=1$. For $d<i$, dividing \eqref{eq:rowrec} by $G_i\binom{i}{d}$ gives
-\begin{equation}\label{eq:weights}
- U_{i,d}=\frac1\delta\left(\frac{d(1-\lambda_iz)}{i\alpha}\,U_{i-1,d-1}
- +\frac{(i-d)(1-\lambda_iz)}{i}\,U_{i-1,d}+\frac{(i-d)\lambda_iz}{i}\,U_{i,d+1}\right),
+For $j=0$ the recurrence is $\pi_i\Phi_{i,0}=\Phi_{i-1,0}$; hence $\Phi_{i,0}=G_i$ and $U_{i,0}=1$. For $1\le j\le i$, dividing \eqref{eq:rowrec} by $G_i\binom{i}{j}$ and using $\binom{i-1}{j}/\binom{i}{j}=d/i$, $\binom{i-1}{j-1}/\binom{i}{j}=j/i$ and $(d+1)\binom{i}{j-1}/\binom{i}{j}=j$ gives
+\begin{equation}\label{eq:Urec}
+ (1-jx-d\theta_i)\,U_{i,j}=\pi_i\left[\frac{d}{i}\,U_{i-1,j}+\frac{j}{i}(1-jx)\,U_{i-1,j-1}\right]+j\,\theta_i(1-jx)\,U_{i,j-1},
 \end{equation}
-with the first term absent at $d=0$. The three weights in \eqref{eq:weights} add up to
-\begin{equation}\label{eq:wsum}
- 1+\frac{d}{i\delta}\left(\frac1\alpha-1\right).
-\end{equation}
-At $x=0$ we have $\alpha=1$, the weights add up to one, and $U_{i,d}=1$ for all cells by induction; thus $G_k$ is the limit of $F_{k,m,n}(Rz)$ as $m\to\infty$ with $n$ fixed. Since $n\ge k$ we have $\beta_i\ge i/k$, so $0<\lambda_i\le1$, and $\lambda_k=1$.
+where the first term in the bracket has weight zero at $j=i$. At $x=0$ the right-hand side with all $U$ equal to one is $\pi_i+j\theta_i=1-d\theta_i$, so $U_{i,j}=1$ for all cells by induction; thus $G_k$ is the limit of $F_{k,m,n}(Rz)$ as $m\to\infty$ with $n$ fixed. Since $n\ge k$ we have $\beta_i\ge i/k$, so $0<\lambda_i\le1$, and $\lambda_k=1$.
 
-\subsection{A uniform bound on a disk}
-Take $r=1+1/(2k)$ and $0\le x\le1/(4k)$. For a cell with $d<i$ put $j=i-d\ge1$ and $\Lambda=\alpha\beta_i\delta=\alpha\beta_i-dz/k$. Since $\beta_i\ge i/k$, on $|z|\le r$
-\begin{equation}\label{eq:Lambda}
- \frac{|\Lambda|}{\beta_i}\ge1-jx-\Bigl(1-\frac ji\Bigr)r
- \ge\frac ji-\frac j{4k}-\frac1{2k}\ge\frac j{4i}.
+From here on the $U_{i,j}$ are regarded as the functions of $x$ and $z$ defined by \eqref{eq:Urec} and $U_{i,0}=1$, for complex $x$. Take
+\[
+ r=1+\frac1{8k},\qquad |z|\le r,\qquad |x|\le\frac1{16k}.
+\]
+Then $|i\theta_i|=\lambda_i|z|\le r$, and for $1\le j\le i$
+\begin{equation}\label{eq:denom}
+ |1-d\theta_i|\ge1-\Bigl(1-\frac ji\Bigr)r\ge\frac ji-\frac1{8k}\ge\frac{7j}{8i},\qquad |jx|\le\frac{j}{16i} .
 \end{equation}
-The last step uses $i\le k$ and $j\ge1$. From here on we regard the $U_{i,d}$ as defined by the recurrence \eqref{eq:weights} itself, with $U_{i,i}=1$. They agree with $\Phi_{i,d}/(G_i\binom{i}{d})$ as rational functions, and the poles of $G_i$ inside the disk play no role: by \eqref{eq:Lambda} the only denominators in \eqref{eq:weights} that depend on $z$, the $\Lambda=\alpha\beta_i\delta$, do not vanish on the closed disk, so the functions $U_{i,d}$ are analytic in a neighborhood of it. Written with the denominator $\Lambda$, the three weights of \eqref{eq:weights} are
+The coefficient of $U_{i,j}$ in \eqref{eq:Urec} therefore has modulus at least $7j/(8i)-j/(16i)=13j/(16i)>0$, and by induction along the rows and, inside a row, along the columns, every $U_{i,j}$ is analytic in $(x,z)$ on this closed bidisc. For fixed $z$ write
 \[
- \frac di\cdot\frac{\beta_i(1-\lambda_iz)}{\Lambda},\qquad
- \frac ji\,\alpha\cdot\frac{\beta_i(1-\lambda_iz)}{\Lambda},\qquad \frac{j\alpha z}{k\Lambda}.
+ U_{i,j}=\sum_{s\ge0}f_{i,s}(j)\,x^s,\qquad |x|<\frac1{16k},
 \]
-Because $\beta_i(1-\lambda_iz)=\Lambda-j(z/k-x\beta_i)$, \eqref{eq:Lambda} gives
+so that $f_{i,0}=1$, and $f_{i,s}(0)=0$ for $s\ge1$. We bound $f_{k,s}(k)$ uniformly on $|z|\le r$.
+
+\subsection{Coefficients in a Newton basis}
+Fix $z$ with $|z|\le r$. Functions on the grid $\{0,1,\dots,i\}$ of row $i$ are expanded in the basis
 \[
- \left|\frac{\beta_i(1-\lambda_iz)}{\Lambda}\right|
- \le1+\frac{j\,|z/k-x\beta_i|}{|\Lambda|}\le1+4r+4ix\le7 ,
+ \phi_{i,\ell}(j)=\binom{j}{\ell}\Big/\binom{i}{\ell},\qquad0\le\ell\le i,
 \]
-and the prefactors $d/i$ and $(j/i)\alpha$ are nonnegative with sum at most one. The first two weights therefore have total modulus at most $7$. The third has modulus at most $4r\alpha i/(k\beta_i)\le4r\le5$. These bounds include $d=0$. The sum of the moduli of the weights is thus at most $12$ at every cell with $d<i$. By \eqref{eq:wsum}, the sum of the weights differs from one by
+and $\|g\|_i$ denotes the sum of the absolute values of the coefficients of $g$ in this basis. Since $\phi_{i,\ell}(i)=1$, we have $|g(i)|\le\|g\|_i$; since $\phi_{i,\ell}(0)=0$ for $\ell\ge1$, a function that vanishes at $j=0$ has no component along $\phi_{i,0}$. For $g$ on the grid of row $i$ and $h$ on the grid of row $i-1$ define
+\begin{align*}
+ (\mathcal D_ig)(j)&=\bigl(1-(i-j)\theta_i\bigr)g(j)-j\theta_i\,g(j-1), & (\mathcal E_ih)(j)&=\frac{i-j}{i}\,h(j)+\frac ji\,h(j-1),\\
+ (\mathcal A_ig)(j)&=j\,g(j)-j^2\theta_i\,g(j-1), & (\mathcal A'_ih)(j)&=-\pi_i\,\frac{j^2}{i}\,h(j-1).
+\end{align*}
+Comparing the coefficients of $x^s$ in \eqref{eq:Urec} gives, for $s\ge1$ and $1\le i\le k$,
+\begin{equation}\label{eq:frec}
+ \mathcal D_if_{i,s}=\pi_i\,\mathcal E_if_{i-1,s}+\mathcal A_if_{i,s-1}+\mathcal A'_if_{i-1,s-1},
+\end{equation}
+with $f_{0,s}=0$ for $s\ge1$ (at $j=0$ both sides vanish). The identities $j\binom{j-1}{\ell}=(j-\ell)\binom{j}{\ell}$ and $j\binom{j}{\ell}=\ell\binom{j}{\ell}+(\ell+1)\binom{j}{\ell+1}$ give
+\begin{gather*}
+ \mathcal D_i\phi_{i,\ell}=\bigl(1-(i-\ell)\theta_i\bigr)\phi_{i,\ell},\qquad \mathcal E_i\phi_{i-1,\ell}=\phi_{i,\ell},\\
+ j\,\phi_{i,\ell}(j)=\ell\,\phi_{i,\ell}(j)+(i-\ell)\,\phi_{i,\ell+1}(j),\\
+ j\,\phi_{i,\ell}(j-1)=(i-\ell)\,\phi_{i,\ell+1}(j),\qquad \frac ji\,\phi_{i-1,\ell}(j-1)=\phi_{i,\ell+1}(j),
+\end{gather*}
+where a term whose second index exceeds $i$ has coefficient zero or vanishes on the grid. Consequently
+\begin{align*}
+ \mathcal A_i\phi_{i,\ell}&=\ell\,\phi_{i,\ell}+(i-\ell)\,\phi_{i,\ell+1}-\theta_i(i-\ell)\bigl[(\ell+1)\phi_{i,\ell+1}+(i-\ell-1)\phi_{i,\ell+2}\bigr],\\
+ \mathcal A'_i\phi_{i-1,\ell}&=-\pi_i\bigl[(\ell+1)\phi_{i,\ell+1}+(i-\ell-1)\phi_{i,\ell+2}\bigr].
+\end{align*}
+Three facts follow. First, since $|\theta_i|\le r/i\le2/i$ and $|\pi_i|\le1+r\le3$,
 \[
- \frac{d}{i\delta}\left(\frac1\alpha-1\right)=\frac di\cdot\frac{jx\beta_i}{\Lambda},
- \qquad\text{of modulus at most }4ix\le4kx .
+ \|\mathcal A_ig\|_i\le\bigl(i+|\theta_i|\,i^2\bigr)\|g\|_i\le3i\,\|g\|_i,\qquad \|\mathcal A'_ih\|_i\le3i\,\|h\|_{i-1},
 \]
-Hence, at every cell with $d<i$,
+and both operators map into the span of the $\phi_{i,\ell}$ with $\ell\ge1$, raising the largest index by at most two. Second, on that span $\mathcal D_i$ is diagonal with entries $1-(i-\ell)\theta_i$, $\ell\ge1$, of modulus at least $7\ell/(8i)\ge7/(8i)$ by the computation in \eqref{eq:denom}; hence $\mathcal D_i^{-1}$ has norm at most $8i/7$ there, and
+\begin{equation}\label{eq:lower}
+ \|\mathcal D_i^{-1}\mathcal A_ig\|_i\le6k^2\|g\|_i,\qquad \|\mathcal D_i^{-1}\mathcal A'_ih\|_i\le6k^2\|h\|_{i-1}.
+\end{equation}
+Third, the operator $\mathcal T_i=\mathcal D_i^{-1}\pi_i\mathcal E_i$ sends $\phi_{i-1,\ell}$ to $\phi_{i,\ell}$ times $(1-w)/(1-qw)$, with $w=i\theta_i$ and $q=1-\ell/i$. For $\ell\ge1$ we have $qr<1$, so this quotient is analytic on $|w|\le r$ and its modulus is largest on the circle $|w|=r$; there its square is $(1+r^2-2rc)/(1+q^2r^2-2qrc)$ with $c=\cos\arg w$, a monotone function of $c$, so the maximum is at $w=r$ or $w=-r$. At $w=r$ the quotient is $(r-1)/(1-qr)\le(1/(8k))\cdot8i/(7\ell)\le1/7$, and at $w=-r$ it is $(1+r)/(1+qr)\le1+r\ell/i\le e^{r\ell/i}$. Hence, on functions in the span of the $\phi_{i-1,\ell}$ with $1\le\ell\le2s$,
+\begin{equation}\label{eq:transfer}
+ \|\mathcal T_ih\|_i\le e^{2rs/i}\,\|h\|_{i-1}.
+\end{equation}
+By induction on $s$ and $i$ in \eqref{eq:frec}, for $s\ge1$ the function $f_{i,s}$ lies in the span of the $\phi_{i,\ell}$ with $1\le\ell\le\min(i,2s)$: it vanishes at $j=0$, the first term on the right keeps the indices, and the other two raise the largest index of an order-$(s-1)$ function by at most two. In particular $\mathcal D_i$ can be inverted in \eqref{eq:frec}:
+\begin{equation}\label{eq:unroll}
+ f_{i,s}=\mathcal T_if_{i-1,s}+\mathcal D_i^{-1}\bigl(\mathcal A_if_{i,s-1}+\mathcal A'_if_{i-1,s-1}\bigr).
+\end{equation}
+
+\subsection{A polynomial bound}
+Let $h_i=\sum_{a=1}^{i}1/a$, with $h_0=0$. We claim that for all $s\ge0$ and $0\le i\le k$,
+\begin{equation}\label{eq:claim}
+ \|f_{i,s}\|_i\le(12k^3)^s\,e^{2rs\,h_i}.
+\end{equation}
+For $s=0$ this is $\|\phi_{i,0}\|_i=1$. Let $s\ge1$ and assume the claim for order $s-1$. Iterating \eqref{eq:unroll} down the rows, with $f_{0,s}=0$,
 \[
- |U_{i,d}-1|\le12\max|U'-1|+4kx ,
+ f_{i,s}=\sum_{a=1}^{i}\mathcal T_i\mathcal T_{i-1}\cdots\mathcal T_{a+1}\,\mathcal D_a^{-1}\bigl(\mathcal A_af_{a,s-1}+\mathcal A'_af_{a-1,s-1}\bigr).
 \]
-where the maximum is over the at most three cells on the right of \eqref{eq:weights}. Each of these has a smaller value of $2i-d$, which is at most $2k$ and nonnegative, so the recursion for $U-1$ has depth at most $2k$, and it ends at cells with $U=1$. Summing the geometric series,
+By \eqref{eq:transfer} the product of the $\mathcal T$ has norm at most $e^{2rs(h_i-h_a)}$, and by \eqref{eq:lower}, the claim for order $s-1$ and $h_{a-1}\le h_a$, the term it is applied to has norm at most $2\cdot6k^2(12k^3)^{s-1}e^{2r(s-1)h_a}$. Since there are $i\le k$ terms,
+\[
+ \|f_{i,s}\|_i\le k\cdot12k^2\,(12k^3)^{s-1}e^{2rs\,h_i}=(12k^3)^se^{2rs\,h_i},
+\]
+which is \eqref{eq:claim}. Now $h_k\le1+\log k\le k$, so $2rh_k\le2+2\log k+(1+\log k)/(4k)\le9/4+2\log k$ and $e^{2rh_k}\le e^{9/4}k^2$. With $|f_{k,s}(k)|\le\|f_{k,s}\|_k$ and $12e^{9/4}<500$ this gives, for every $|z|\le r$ and $s\ge1$,
+\begin{equation}\label{eq:coef}
+ \bigl|[x^s]\,U_{k,k}\bigr|\le(500\,k^5)^s .
+\end{equation}
+Let now $x=1/m$ with $0<x\le10^{-9}k^{-8}$. Then $500k^5x\le1/2$ and $x<1/(16k)$, so the series in $x$ represents $U_{k,k}$ and
 \begin{equation}\label{eq:eta}
- \sup_{|z|\le r}|U_{k,0}(z)-1|\le4kx\,\frac{12^{2k}-1}{11}\le\eta:=kx\,144^k .
+ \sup_{|z|\le r}|U_{k,k}(z)-1|\le\sum_{s\ge1}(500k^5x)^s\le\eta:=1000\,k^5x\le10^{-6}k^{-3}.
 \end{equation}
 
 \subsection{Comparison of the coefficients}
-Under the hypothesis of Theorem~\ref{thm:allk}, $x\le1/(4k)$ and $\eta\le1/(5000k^3)<1/2$. By \eqref{eq:eta}, $|U_{k,0}-1|\le\eta\le1/2$ on $|z|\le r$, so $U_{k,0}$ has no zero there and its principal logarithm, which vanishes at $z=0$ because $U_{k,0}(0)=1$, satisfies $|\log U_{k,0}|\le\eta/(1-\eta)\le2\eta$. Write
+Under the hypothesis of Theorem~\ref{thm:allk}, $x\le10^{-9}k^{-8}$. By \eqref{eq:eta}, $|U_{k,k}-1|\le\eta<1/2$ on $|z|\le r$, so $U_{k,k}$ has no zero there and its principal logarithm, which vanishes at $z=0$ because $U_{k,k}(0)=1$, satisfies $|\log U_{k,k}|\le\eta/(1-\eta)\le2\eta$. Write
 \[
  \gamma_j=[z^j]\log F_{k,m,n}(Rz),\qquad \gamma_j^0=[z^j]\log G_k(z),\qquad
  \sigma_j=j\gamma_j,\qquad \sigma_j^0=j\gamma_j^0=\sum_{i=1}^k\lambda_i^{\,j},
 \]
-with logarithms vanishing at $z=0$. Since $F_{k,m,n}(Rz)=G_kU_{k,0}$, Cauchy's coefficient bound gives $|\gamma_j-\gamma_j^0|\le2\eta r^{-j}$. The sequence $\sigma_j^0$ is log-convex by Cauchy--Schwarz, and $\sigma_j^0\ge\lambda_k^{\,j}=1$. For $j=p-1,p,p+1$ the relative difference between $\sigma_j$ and $\sigma_j^0$ is therefore, since $jr^{-j}\le(p+1)r^{-(p-1)}$ and $\sigma_j^0\ge1$, at most
+with logarithms vanishing at $z=0$. Since $F_{k,m,n}(Rz)=G_kU_{k,k}$ near $z=0$, Cauchy's coefficient bound gives $|\gamma_j-\gamma_j^0|\le2\eta r^{-j}$. The sequence $\sigma_j^0$ is log-convex by Cauchy--Schwarz, and $\sigma_j^0\ge\lambda_k^{\,j}=1$. For $j=p-1,p,p+1$ the relative difference between $\sigma_j$ and $\sigma_j^0$ is therefore, since $jr^{-j}\le(p+1)r^{-(p-1)}$ and $\sigma_j^0\ge1$, at most
 \[
  e=2\eta\,(p+1)\,r^{-(p-1)} .
 \]
@@ -345,15 +388,15 @@ and the bracket $1-(4p^2-2)e+e^2$ is positive once $4p^2e<1$.
 
 It remains to bound $4p^2e\le12\,\eta\,p^3r^{-(p-1)}$, where we used $p+1\le3p/2$. For $p\ge6$ the binomial theorem gives
 \[
- r^{p-1}\ge\binom{p-1}{3}(2k)^{-3}\ge\frac{p^3}{384k^3},
+ r^{p-1}\ge\binom{p-1}{3}(8k)^{-3}\ge\frac{p^3}{24576\,k^3},
 \]
-because $(p-1)(p-2)(p-3)\ge p^3/8$ for $p\ge6$. For $2\le p\le5$ we have $p^3r^{-(p-1)}\le125\le384k^3$. Therefore, for every $p\ge2$,
+because $(p-1)(p-2)(p-3)\ge p^3/8$ for $p\ge6$. For $2\le p\le5$ we have $p^3r^{-(p-1)}\le125\le24576\,k^3$. Therefore, for every $p\ge2$,
 \[
- 4p^2e\le12\cdot384\,k^3\eta=4608\,k^3\eta\le\frac{4608}{5000}<1 .
+ 4p^2e\le12\cdot24576\,k^3\eta=294912\,k^3\eta\le\frac{294912}{10^{6}}<1 .
 \]
 The resulting inequality $p^2\sigma_{p-1}\sigma_{p+1}>(p^2-1)\sigma_p^2$ is $\gamma_p^2<\gamma_{p-1}\gamma_{p+1}$, and $a_j=R^{-j}\gamma_j$. This proves Theorem~\ref{thm:allk}.
 
-\paragraph{Size of the threshold.} The threshold $5000\,k^4\,144^k$ is about $1.7\times10^{9}$ for $k=2$ and $1.2\times10^{12}$ for $k=3$. No attempt was made to optimize it; the factor $144^k$ comes from the crude bound $12$ on the weights over a depth of $2k$.
+\paragraph{Size of the threshold.} The threshold $10^{9}k^{8}$ is polynomial in $k$; no attempt was made to optimize its constants. Versions 1.3 and 1.4 of this paper proved the same statement under the hypothesis $\max(m,n)\ge5000\,k^4\,144^k$, by bounding the weights of the recurrence cell by cell. That threshold is smaller than the present one only for $k=2$ and $k=3$, where Theorem~\ref{thm:main} covers every rectangle.
 
 \section{Discussion}
 A general reason to expect late-order log-convexity is visible from the rational factorization. If the positive pole of smallest modulus $R$ has multiplicity $d$, and all other poles and all zeros lie strictly farther away, then $a_p=dR^{-p}(1+O(\rho^p))/p$ for some $\rho<1$. Consequently
@@ -368,7 +411,7 @@ Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, wh
 
 \textbf{Status of the claims:} \emph{Proved in the text:} Theorem~\ref{thm:allk}, in full, with no computer assistance; Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=7$ and $k=8$ there is a single interval certificate each, not two. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function.
 
-\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$, $k=7$ and $k=8$. For every other size the inequality is proved only when $\max(m,n)\ge5000\,k^4\,144^k$, a threshold that is explicit but very large; for $k=4,5,6$ and $k\ge9$ nothing is asserted for the rectangles below it. The main statement concerns an unnumbered observation. The conjecture of \cite{W26} on positivity of the cumulants is not addressed. On zero-free disks the paper contains only the by-products for $k=7$ and $k=8$ stated at the ends of Sections~\ref{sec:seven} and~\ref{sec:eight}, which rest on the same certificates as Theorem~\ref{thm:seven} and have not been compared with \cite{AHT26,Blue26}. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. No priority is claimed.
+\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$, $k=7$ and $k=8$. For every other size the inequality is proved only when $\max(m,n)\ge10^{9}k^{8}$, a threshold that is explicit and polynomial in $k$ but very large; for $k=4,5,6$ and $k\ge9$ nothing is asserted for the rectangles below it. The main statement concerns an unnumbered observation. The conjecture of \cite{W26} on positivity of the cumulants is not addressed. On zero-free disks the paper contains only the by-products for $k=7$ and $k=8$ stated at the ends of Sections~\ref{sec:seven} and~\ref{sec:eight}, which rest on the same certificates as Theorem~\ref{thm:seven} and have not been compared with \cite{AHT26,Blue26}. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. No priority is claimed.
 
 {\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity only) and Node.js for the two interval certificates of size three and the programs of sizes seven and eight.\par}
 
