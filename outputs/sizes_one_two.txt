@@ -1,0 +1,1 @@
+Exact checks passed: 201 independent 2x2 coefficients; 121275 rectangular defects.

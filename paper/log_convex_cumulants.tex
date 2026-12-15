@@ -1,0 +1,199 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.03in]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks,hyperfootnotes=false,pdftitle={Strict Log-Convexity of Normalized Cumulants for Exponential Matchings of Size at Most Three},pdfauthor={Tohid Atashbar}]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings of Size at Most Three}
+\author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
+represent the views of the IMF, its Executive Board, or IMF management.}}
+\date{Version 0.1, 15 December 2026\\[3pt] Work in progress}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness.
+\end{abstract}
+
+\noindent\textbf{Work in progress.} This is a preliminary version. It has had only a first check and has not yet been peer reviewed. A revised version is expected within a day or two at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}; readers should look there for the latest version before relying on any statement made here.
+
+\section{Statement and related work}
+Let $1\le k\le\min(m,n)$ be integers, and put
+\[
+ F_{k,m,n}(t)=\E\exp(tC_{k,m,n}),\qquad
+ a_p=[t^p]\log F_{k,m,n}(t),\qquad D_p=a_p^2-a_{p-1}a_{p+1}.
+\]
+Each matching uses $k$ entries with no common row or column. The logarithm is the analytic branch at the origin with value zero. In \cite[\S4.2]{W26}, immediately after Conjecture 10, W\"astlund suggests that, for fixed $k,m,n$, the coefficient sequence $a_p$ is log-concave. No restriction to large dimensions or orders is stated. Its literal inequality is $D_p\ge0$ for integers $p\ge2$.
+
+\begin{theorem}\label{thm:main}
+For all integers $1\le k\le3$, $m,n\ge k$, and $p\ge2$,
+\[
+ a_p^2<a_{p-1}a_{p+1}.
+\]
+The proof is analytic for $k=1,2$ and computer-assisted for $k=3$.
+\end{theorem}
+
+\paragraph{Earlier work.}
+Coppersmith and Sorkin \cite{CS99} studied exact finite expectations for rectangular partial assignments. Aldous \cite{A01} established the $\zeta(2)$ asymptotic assignment limit. Linusson and W\"astlund \cite{LW04} and Nair, Prabhakar and Sharma \cite{NPS05} independently proved finite expectation formulas in the exponential model. Alm and Sorkin \cite{AS02} computed Laplace transforms for small matching sizes, including $k\le4$ with general admissible rectangular dimensions. The distributional transforms used here are not claimed as new. W\"astlund \cite{W26} provides a general triangular recurrence and rational representation for the moment generating function; his \S4.3 identifies the size-one and size-two transforms with the corresponding comparison functions, originally proposed by Svante Janson as reported by Alm and Sorkin, and uses a zero comparison at size three.
+
+\paragraph{Recent related work and scope.}
+The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks for $k=4,5$ and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. We are not aware of an earlier explicit statement of Theorem~\ref{thm:main}; no priority is claimed. In fact, even the exact $3\times3$ coefficients printed immediately after \cite[Eq.~(11)]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
+
+\section{Analytic proof for matching sizes one and two}
+Write $M=mn$. For $k=1$, the minimum of $M$ independent unit exponentials has rate $M$. Thus $a_p=M^{-p}/p$, and
+\[
+ D_p=-\frac{M^{-2p}}{p^2(p^2-1)}<0.
+\]
+For $k=2$, let $E$ be the cheapest edge cost and condition on its location. After subtracting $E$ from every entry, the other residuals are independent unit exponentials and independent of $E\sim\mathrm{Exp}(M)$. Let $A,B,D$ be the minimum residuals respectively outside the winning row and column, in the winning row excluding the winning edge, and in the winning column excluding the winning edge. These independent exponential variables have rates
+\[
+ \alpha=(m-1)(n-1),\qquad \beta=n-1,\qquad \gamma=m-1.
+\]
+The residual minimum cost is $\min(A,B+D)$. The value $A$ is achieved using the winning edge, and the two row and column residual minima giving $B+D$ are disjoint. Conversely, any two-edge matching either uses an interior edge, costing at least $A$, or uses one edge from each of the winning row and column, costing at least $B+D$. Therefore $C_{2,m,n}=2E+\min(A,B+D)$ in this decomposition. The conditional law does not depend on which edge was cheapest.
+
+The Laplace transform of the survival function of $B+D$ at $s>0$ is
+\[
+ \int_0^\infty e^{-su}\PP(B+D>u)\,du
+ =\frac{1-\beta\gamma/((s+\beta)(s+\gamma))}{s}
+ =\frac{s+\beta+\gamma}{(s+\beta)(s+\gamma)}.
+\]
+Multiplying the survival function by $e^{-\alpha u}$ for the minimum with $A$, and then using the independent factor for $2E$, gives
+\begin{equation}\label{eq:F2}
+ F_{2,m,n}(t)=
+ \frac{1-t/M}{(1-2t/M)(1-t/[m(n-1)])(1-t/[n(m-1)])}.
+\end{equation}
+The formula includes the case $\beta=\gamma$ without a limiting argument. Put $b=m/(m-1)$ and $c=n/(n-1)$. Taking logarithms of \eqref{eq:F2},
+\[
+ M^p a_p=\frac{2^p+b^p+c^p-1}{p}
+ =\int_1^2 u^{p-1}\,du+\int_0^b u^{p-1}\,du+\int_0^c u^{p-1}\,du.
+\]
+This is the moment of order $p-1$ of a fixed nonnegative measure, positive on an interval. Cauchy--Schwarz applied to $u^{(p-2)/2}$ and $u^{p/2}$ is strict because the coordinate $u$ is not almost everywhere constant under the measure. The factor $M^p$ cancels from the desired inequality.
+
+In the $2\times2$ case the two perfect matching costs are independent $\Gamma(2,1)$ sums. The minimum consequently has survival $e^{-2u}(1+u)^2$, a second check on \eqref{eq:F2}. Its first three coefficients are $5/4$, $11/32$, and $23/192$, giving $D_2=-97/3072$.
+
+\section{Size three: rational transform and high orders}
+\subsection{Correct normalization}
+Set $M=mn$, $R=M/3$ and $q_{ij,d}=(m-i)(n-j)-dt$. With the raw factors from \cite[Eq.~(36)]{W26}, put
+\[
+ Q=\prod_{\substack{i,j\ge0\\i+j<3}}q_{ij,3-i-j},\qquad
+ S=q_{20,0}q_{11,0}q_{02,0},\qquad P_J=q_{00,2}q_{10,1}q_{01,1}.
+\]
+The normalized formulas are
+\begin{equation}\label{eq:F3}
+ F_{3,m,n}(t)=\frac{S(P_J-t^2)}{Q},\qquad J_{3,m,n}(t)=\frac{SP_J}{Q}.
+\end{equation}
+The expanded cubic terms in \cite[Eqs.~(37)--(38)]{W26} have coefficient $-2$, not $+2$, as seen from the factored expression for $P_J$. With the displayed factors for $Q$ the factor $S$ is necessary: $Q(0)=S P_J(0)$. The factor does not affect zeros or positive-order log coefficients. The corrected expression agrees with the source's exact $3\times3$ transform.
+
+For a second check of the algebra, use \cite[Eq.~(41)]{W26}, with $L_{0,0}=1$ and out-of-domain cells zero. For $1\le i\le3$ and $0\le j<i$ set
+\[
+ L_{i,j}=\frac{(m-j)(n-3+i)}{(m-j)(n-3+i)-(i-j)t}
+ \left(\frac{L_{i-1,j}}{m-j}
+       +\frac{(i-j+1)t}{n-3+i}L_{i,j-1}+L_{i-1,j-1}\right).
+\]
+On the diagonal use the last two terms, with prefactor $1$; omitting the absent term avoids a spurious $0/0$ when $m=i$. Substitution gives $QL_{3,3}-S(P_J-t^2)=0$ in $\mathbb Q(m,n,t)$. The program \texttt{symbolic\_identity.py} verifies the identity exactly. All remaining divisions in the recurrence are valid at $t=0$ for $m,n\ge3$.
+
+\subsection{Zero separation and sign bounds}
+For $u\in(0,1/2)$, on $|t|=uM$ each of the three factors of $P_J$ is minimized in modulus at $t=uM$. Hence $|P_J(t)|>|t|^2$ holds whenever
+\begin{equation}\label{eq:rouche}
+ (1-2u)[m(1-u)-1][n(1-u)-1]>u^2.
+\end{equation}
+All zeros of $P_J$ lie outside that circle, so Rouch\'e's theorem puts all zeros of $P_J-t^2$ outside as well. At $u=3/8$, valid for every $m,n\ge3$, the left side is at least $49/256>36/256$. In the following use unreduced factors throughout: a canceled pole and zero contribute opposite terms and therefore cause no change to the power sums.
+
+Let $c_i$ be the six positive reciprocal poles in the rescaled variable $z=t/R$, meaning we substitute $t=Rz$ in $F$. Let $d_i$ be the three reciprocal zeros of that rescaled MGF as read from the numerator. Logarithmic differentiation gives
+\[
+ b_j=jR^j a_j=B_j-Z_j,\qquad B_j=\sum_i c_i^j,\qquad Z_j=\sum_i d_i^j.
+\]
+Here $B_j$ is positive and log-convex, by Cauchy--Schwarz. The number $d$ of pole factors at $z=1$ is at least one, so $B_j\ge d$. If $|d_i|\le q<1$, then for $j=p-1,p,p+1$,
+\[
+ |Z_j|/B_j\le e=3q^{p-1}/d.
+\]
+If $4p^2e<1$, the desired sign follows:
+\[
+ p^2 b_{p-1}b_{p+1}-(p^2-1)b_p^2
+ \ge B_p^2\bigl[p^2(1-e)^2-(p^2-1)(1+e)^2\bigr]>0.
+\]
+The last bracket is $1-(4p^2-2)e+e^2$. It is positive under the sufficient bound; in particular $1-e>0$ in the product comparison.
+
+By transposition assume $m\le n$. For $n\ge26$ and $m\ge4$, choose $u=49/100$. The left side of \eqref{eq:rouche} is at least $0.255008>0.2401$, with both decimals exact. Thus $q=100/147$ and $d=1$ suffice at $p\ge24$. For $n\ge26$ and $m=3$, choose $u=12/25$. The lower bound is $0.280448>0.2304$, giving $q=25/36$; three pole factors are at $z=1$, so $d=3$ suffices at $p\ge22$. For $q=A/B$ these cutoffs follow by the integer tests
+\[
+ 12 p^2 A^{p-1}<d B^{p-1},\qquad A(p+1)^2\le Bp^2
+\]
+at the first order of each tail. The second inequality persists because $(p+1)/p$ decreases, so the first inequality then persists.
+
+For the small rectangle region it is convenient to use a single global tail $p\ge111$. At the radius $3M/8$ all reciprocal zeros have magnitude $<8/9$. From the list of pole factors, every reciprocal pole other than $1$ is at most $8/9$: the six reciprocals are
+\[
+ 1,\quad \frac{2m}{3(m-1)},\quad\frac{2n}{3(n-1)},\quad
+ \frac{m}{3(m-2)},\quad\frac{n}{3(n-2)},\quad\frac{mn}{3(m-1)(n-1)}.
+\]
+Terms equal to one are counted in $d$. It follows that
+$|b_j-d|\le8(8/9)^j$. Comparing with the constant sequence $d$ exactly as above gives the sign once $32p^2(8/9)^{p-1}<1$. This holds at $p=111$ by integer arithmetic and persists by the same ratio test.
+
+\section{Size three: exact completion of the remaining orders}
+\subsection{Finite rectangle and Newton sums}
+For $3\le m\le n\le25$, compute the power sums of the cubic reciprocal zeros without finding roots. Use scale $t=Mv$ and put $h=(m-1)(n-1)$. The normalized numerator in $v$ is
+\[
+ 1-\frac{4M-3m-3n+2}{h}v
+  +\frac{5M-2m-2n-1}{h}v^2-\frac{2M}{h}v^3.
+\]
+Let $L$ be the product of the denominators of the six reciprocal poles in variable $v$, using the explicit denominators $1,m-1,n-1,m-2,n-2,h$. Scale all reciprocal zeros and poles by $L$. The three elementary symmetric functions $\mathcal A,\mathcal B,\mathcal C$ of the scaled reciprocal zeros are the displayed positive-sign coefficient expressions multiplied respectively by $L,L^2,L^3$. All can be evaluated exactly as integers. Their power sums $T_j$ satisfy
+\[
+ T_0=3,\quad T_1=\mathcal A,\quad T_2=\mathcal A^2-2\mathcal B,
+ \quad T_j=\mathcal A T_{j-1}-\mathcal B T_{j-2}+\mathcal C T_{j-3}\quad(j\ge3).
+\]
+Subtract $T_j$ from the six corresponding pole powers. Calling the result $U_j$, the exact comparison is
+$p^2U_{p-1}U_{p+1}>(p^2-1)U_p^2$; geometric factors cancel. The program \texttt{finite\_orders.py} verifies it for all 276 rectangles and $2\le p\le110$ (30,084 comparisons), with neighboring terms tested positive. The same program checks the integer tests for the three tail thresholds of the previous section.
+
+\subsection{Continuous covering certificate}
+For the remaining rectangles put $x=1/n$, $y=1/m$. The admissible set $n\ge26$ lies in the union
+\[
+ [0,1/26]\times[0,1/4]\quad\cup\quad[0,1/26]\times\{1/3\}.
+\]
+It suffices to certify $2\le p\le23$ on this larger set. In variable $z=t/R$, define
+\[
+ A=\frac1{3(1-x)},\quad B=\frac1{3(1-y)},\quad H=\frac23,\qquad
+ V(z)=\frac{xy\,z^2}{9(1-x)(1-y)(1-Az)(1-Bz)(1-Hz)}.
+\]
+Equation~\eqref{eq:F3} gives $F(Rz)=J(Rz)(1-V(z))$. If $v_j=[z^j]V$ and $u_j=[z^{j-1}]V'/(1-V)$, then $u_1=0$ and
+\[
+ u_j=j v_j+\sum_{i=2}^{j-1}v_i u_{j-i}.
+\]
+Truncate at degree $24$ using geometric-series recurrence, and compute
+$b_j=\sum_i c_i^j-A^j-B^j-H^j-u_j$. All operations before the subtractions use nonnegative real inputs; the reciprocals have denominators bounded away from zero on the cover.
+
+The two programs \texttt{interval\_cover.js} and \texttt{interval\_cover\_second.js} enclose every arithmetic operation using 70-bit directed dyadic integer rounding. For a closed box, let $L_j,U_j$ be the resulting lower and upper bounds on $b_j$ (here the symbols refer to interval endpoints). Accept the box only if for all $2\le p\le23$ both neighboring lower bounds are positive and
+\[
+  p^2 L_{p-1}L_{p+1}>(p^2-1)\max(|L_p|,|U_p|)^2.
+\]
+If a box fails, bisect a coordinate at its dyadic midpoint and check both closed children. Rational interval endpoints are initially rounded outward. The first program splits the widest side and accepted 2,823 leaves, at depth at most 15. The second, written separately, alternates axes in the full rectangle and splits only the first coordinate on the thin strip; it accepted 22,115 and 2 leaves respectively, at depths at most 18 and 1. The checks compare scaled integers, not floating-point samples. Every accepted leaf satisfies the inequality everywhere in the box and the inclusive subdivisions cover the parent. This closes the remaining cases and proves Theorem~\ref{thm:main}.
+
+\section{Discussion}
+A general reason to expect late-order log-convexity is visible from the rational factorization. If the positive pole of smallest modulus $R$ has multiplicity $d$, and all other poles and all zeros lie strictly farther away, then $a_p=dR^{-p}(1+O(\rho^p))/p$ for some $\rho<1$. Consequently
+\[
+ D_p\sim-\frac{d^2R^{-2p}}{p^2(p^2-1)}.
+\]
+Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The size-three proof addresses those gaps separately.
+
+\section{How this work was carried out}
+
+{\sloppy The work in this paper was carried out by the author with the use of AI systems, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
+
+\textbf{Status of the claims:} This version is work in progress and has had only a first check. \emph{Proved in the text:} Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function.
+
+\textbf{Limits:} The result is for matching sizes $k\le3$ only. Nothing is asserted for $k\ge4$. The statement concerns an unnumbered observation and does not touch the numbered conjectures of \cite{W26} on positivity of the cumulants or on zero-free disks. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. No priority is claimed.
+
+{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity only) and Node.js for the two interval certificates.\par}
+
+\begin{thebibliography}{10}
+\bibitem{A01} D.~J. Aldous, The $\zeta(2)$ limit in the random assignment problem, \emph{Random Structures \& Algorithms} 18 (2001), 381--418. \href{https://doi.org/10.1002/rsa.1015}{doi:10.1002/rsa.1015}.
+\bibitem{AS02} S.~E. Alm and G.~B. Sorkin, Exact expectations and distributions for the random assignment problem, \emph{Combinatorics, Probability and Computing} 11 (2002), 217--248. \href{https://doi.org/10.1017/S0963548302005114}{doi:10.1017/S0963548302005114}.
+\bibitem{Blue26} J. Blue, Machine-checked zero-free disk theorems and exact structural obstructions for W\"astlund's random assignment MGF ($k=4$, $k=5$, and all $k$), AIRR working paper, v1, 9 December 2026. \href{https://airr.science/papers/ARR-2026-32Q6B3QGE59EP8XG/}{ARR-2026-32Q6B3QGE59EP8XG}.
+\bibitem{CS99} D. Coppersmith and G.~B. Sorkin, Constructive bounds and exact expectations for the random assignment problem, \emph{Random Structures \& Algorithms} 15 (1999), 113--144. \href{https://doi.org/10.1002/(SICI)1098-2418(199909)15:2<113::AID-RSA1>3.0.CO;2-S}{doi:10.1002/(SICI)1098-2418(199909)15:2$<$113::AID-RSA1$>$3.0.CO;2-S}.
+\bibitem{LTS26} Left to Solve, Moment generating functions in combinatorial optimization: Bipartite matching, problem entry, 2026. \href{https://lefttosolve.com/p/arxiv-2602.07563}{arxiv-2602.07563}.
+\bibitem{LW04} S. Linusson and J. W\"astlund, A proof of Parisi's conjecture on the random assignment problem, \emph{Probability Theory and Related Fields} 128 (2004), 419--440. \href{https://doi.org/10.1007/s00440-003-0308-9}{doi:10.1007/s00440-003-0308-9}.
+\bibitem{NPS05} C. Nair, B. Prabhakar and M. Sharma, Proofs of the Parisi and Coppersmith--Sorkin random assignment conjectures, \emph{Random Structures \& Algorithms} 27 (2005), 413--444. \href{https://doi.org/10.1002/rsa.20084}{doi:10.1002/rsa.20084}.
+\bibitem{W26} J. W\"astlund, Moment generating functions in combinatorial optimization: Bipartite matching, arXiv preprint, v1, 7 February 2026. \href{https://arxiv.org/abs/2602.07563}{arXiv:2602.07563}.
+\end{thebibliography}
+\end{document}

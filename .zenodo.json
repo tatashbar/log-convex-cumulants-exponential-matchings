@@ -1,0 +1,25 @@
+{
+  "title": "Strict Log-Convexity of Normalized Cumulants for Exponential Matchings of Size at Most Three",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-15",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p><strong>Work in progress.</strong> This is a preliminary version that has had only a first check and has not yet been peer reviewed. A revised version is expected within a day or two; please check for the latest version before relying on any statement.</p><p>Let C be the minimum weight of a k-edge matching in an m by n matrix of independent unit-rate exponential costs. Wästlund (arXiv:2602.07563, Section 4.2) observed that its normalized cumulants a_p = kappa_p/p! appeared log-concave. We show that the opposite inequality is strict at every order p &ge; 2 for every admissible rectangle when k &le; 3. For k &le; 2 the proof is analytic: the scaled coefficients are moments of a positive measure. For k = 3 we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. Already the 2 x 2 perfect matching gives a log-concavity defect of -97/3072 at order two.</p><p>Limits: the result is for k &le; 3 only; it concerns an unnumbered observation and does not refute the numbered conjectures of that paper on positivity or zero-freeness; the counterexample is already implicit in the coefficients printed there and the transforms used are known; no priority is claimed; the certificates are programs, not formal proofs. The work was carried out by the author with the use of AI systems, under the author's direction and step-by-step guidance.</p>",
+  "keywords": [
+    "random assignment problem",
+    "minimum matching",
+    "cumulants",
+    "log-convexity",
+    "moment generating function",
+    "computer-assisted proof"
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "version": "v0.1"
+}
