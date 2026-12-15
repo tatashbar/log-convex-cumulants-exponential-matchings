@@ -2,24 +2,22 @@
 \usepackage[margin=1.03in]{geometry}
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
-\usepackage[hidelinks,hyperfootnotes=false,pdftitle={Strict Log-Convexity of Normalized Cumulants for Exponential Matchings of Size at Most Three},pdfauthor={Tohid Atashbar}]{hyperref}
+\usepackage[hidelinks,hyperfootnotes=false,pdftitle={Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Size Seven, and Every Size in Elongated Rectangles},pdfauthor={Tohid Atashbar}]{hyperref}
 \setlength{\emergencystretch}{3em}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
 \newtheorem{proposition}{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\PP}{\mathbb P}
-\title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings of Size at Most Three}
+\title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings\\[6pt] \large Sizes up to Three, Size Seven, and Every Size in Elongated Rectangles}
 \author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
 represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version 0.1, 15 December 2026\\[3pt] Work in progress}
+\date{Version 1.3, 15 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness.
+Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. For $k=7$ the same scheme is carried out with a numerator of degree $21$: a nested expansion against Janson's comparison numerator gives the zero separation, exact Schur--Cohn and Newton-sum computations cover the $1{,}711$ rectangles with $7\le m\le n\le64$, and a directed-rounding interval cover handles $n\ge64$. For every $k\ge2$ we prove the same strict inequality, without computer assistance, for all rectangles with $\max(m,n)\ge5000\,k^4\,144^k$: there the transform is a small analytic perturbation of an explicit product of $k$ pole factors. For $k=4,5,6$ and $k\ge8$ the rectangles below this threshold are not treated. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness; for $k=7$ the zero separation used in the proof gives a zero-free closed disk of radius $mn/7$.
 \end{abstract}
-
-\noindent\textbf{Work in progress.} This is a preliminary version. It has had only a first check and has not yet been peer reviewed. A revised version is expected within a day or two at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}; readers should look there for the latest version before relying on any statement made here.
 
 \section{Statement and related work}
 Let $1\le k\le\min(m,n)$ be integers, and put
@@ -37,11 +35,29 @@ For all integers $1\le k\le3$, $m,n\ge k$, and $p\ge2$,
 The proof is analytic for $k=1,2$ and computer-assisted for $k=3$.
 \end{theorem}
 
+\begin{theorem}\label{thm:seven}
+For $k=7$ and all integers $m,n\ge7$ and $p\ge2$,
+\[
+ a_p^2<a_{p-1}a_{p+1}.
+\]
+The proof is computer-assisted.
+\end{theorem}
+
+\begin{theorem}\label{thm:allk}
+Let $k\ge2$ and $m,n\ge k$ be integers. If
+\[
+ \max(m,n)\ge5000\,k^4\,144^k,
+\]
+then $a_p^2<a_{p-1}a_{p+1}$ for all integers $p\ge2$. The proof is analytic and uses no computer certificate.
+\end{theorem}
+
+Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in Section~\ref{sec:seven} and Theorem~\ref{thm:allk} in Section~\ref{sec:allk}. Theorem~\ref{thm:allk} covers every matching size, but only rectangles in which one side is very long compared with $k$; the threshold is explicit and deliberately conservative. For $k=4,5,6$ and $k\ge8$ the rectangles below the threshold are not treated.
+
 \paragraph{Earlier work.}
 Coppersmith and Sorkin \cite{CS99} studied exact finite expectations for rectangular partial assignments. Aldous \cite{A01} established the $\zeta(2)$ asymptotic assignment limit. Linusson and W\"astlund \cite{LW04} and Nair, Prabhakar and Sharma \cite{NPS05} independently proved finite expectation formulas in the exponential model. Alm and Sorkin \cite{AS02} computed Laplace transforms for small matching sizes, including $k\le4$ with general admissible rectangular dimensions. The distributional transforms used here are not claimed as new. W\"astlund \cite{W26} provides a general triangular recurrence and rational representation for the moment generating function; his \S4.3 recalls the comparison functions $J_{k,m,n}$ suggested by Svante Janson, as reported by Alm and Sorkin; these agree with $F_{k,m,n}$ for $k\le2$ but not for $k=3$, where W\"astlund compares the zeros of $F_{3,m,n}$ with those of $J_{3,m,n}$.
 
 \paragraph{Recent related work and scope.}
-The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks for $k=4,5$ and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. We are not aware of an earlier explicit statement of Theorem~\ref{thm:main}; no priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
+The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. A public result note of September 2026 \cite{AHT26} treats the zero-free disk for $k=4$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks of radius $mn/k$ for $k=4,5$, and of the smaller radius $mn/(5k^2)$ for every $k$, and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. We are not aware of an earlier explicit statement of Theorems~\ref{thm:main}, \ref{thm:seven} or~\ref{thm:allk}; no priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
 
 \section{Analytic proof for matching sizes one and two}
 Write $M=mn$. For $k=1$, the minimum of $M$ independent unit exponentials has rate $M$. Thus $a_p=M^{-p}/p$, and
@@ -169,25 +185,175 @@ The two programs \texttt{interval\_cover.js} and \texttt{interval\_cover\_second
 \]
 If a box fails, bisect a coordinate at its dyadic midpoint and check both closed children. Rational interval endpoints are initially rounded outward. The first program splits the widest side and accepted 2,823 leaves, at depth at most 15. The second, written separately, alternates axes in the full rectangle and splits only the first coordinate on the thin strip; it accepted 22,115 and 2 leaves respectively, at depths at most 18 and 1. The checks compare scaled integers, not floating-point samples. Every accepted leaf satisfies the inequality everywhere in the box and the inclusive subdivisions cover the parent. This closes the remaining cases and proves Theorem~\ref{thm:main}.
 
+\section{Size seven}\label{sec:seven}
+\subsection{Rational form and comparison numerator}
+Throughout this section $k=7$, $R=mn/7$, $z=t/R$, $x=1/n$ and $y=1/m$, so that $0<x,y\le1/7$. The transform is symmetric in $m$ and $n$; assume $m\le n$. The recurrence \cite[Eq.~(41)]{W26} is used with the conventions of Section~3.1, with $n-7+i$ in place of $n-3+i$ and $1\le i\le7$. Its $28$ pole factors are, up to factors free of $z$,
+\[
+ \lambda_{ij}(z)=7(1-ix)(1-jy)-(7-i-j)z,\qquad i,j\ge0,\quad i+j<7 .
+\]
+Let $Q_7$ be their product. Clearing denominators in the recurrence gives
+\begin{equation}\label{eq:F7}
+ F_{7,m,n}(Rz)=c_7(x,y)\,\frac{P_7(x,y,z)}{Q_7(x,y,z)},
+\end{equation}
+where $P_7$ is a polynomial with integer coefficients, of degree $21$ in $z$, with $3{,}032$ monomials, and the factor $c_7$ is free of $z$ and fixed by $F(0)=1$. Since $E_7$ below has no terms of degree $0$ in $z$, $P_7(x,y,0)=J_7(x,y,0)$, which is symmetric in $x$ and $y$; as $F$ and $Q_7$ are symmetric in $m$ and $n$, the rational function $P_7(x,y,z)/P_7(x,y,0)$ is symmetric at all points $x=1/n$, $y=1/m$ with $m,n\ge7$, hence identically. Therefore the polynomial $P_7$ is symmetric in $x$ and $y$. The program computes $P_7$ exactly in two separately written ways, once in the variables $m,n,t$ and once in $x,y,z$, and checks that all $3{,}032$ coefficients agree. As in Section~3.2 we use unreduced factors: a canceled pole and zero contribute opposite terms to the power sums.
+
+The numerator of Janson's comparison function $J_{7,m,n}$ \cite[\S4.3]{W26}, at the same scale, is
+\[
+ J_7=\prod_{\substack{i,j\ge0\\ i+j<6}}\ell_{ij},\qquad \ell_{ij}(z)=7(1-ix)(1-jy)-(6-i-j)z ,
+\]
+a product of $21$ factors. Put $E_7=P_7-J_7$; for size three the corresponding difference is $-t^2$. Exact expansion shows that $E_7$ has $2{,}140$ monomials, that each is divisible by $z^2$, and that for a fixed ordering $\ell_0,\dots,\ell_{20}$ of the factors
+\begin{equation}\label{eq:nested}
+ E_7=z^2\sum_{h=0}^{18}C_h(x,y)\prod_{i<h}\ell_i(z),
+\end{equation}
+with polynomials $C_h$ in $x,y$ with rational coefficients. The program finds the $C_h$ by successive division and then verifies \eqref{eq:nested} by clearing denominators and expanding both sides.
+
+\subsection{Zero separation and tail thresholds}
+Each $\ell_i$ has a positive constant term and a negative slope in $z$. Let $r>0$ be such that $\ell_i(r)>0$ for every $i$. Then $|\ell_i(z)|\ge\ell_i(r)$ on $|z|=r$, the polynomial $J_7$ has no zero in $|z|\le r$, and by \eqref{eq:nested}
+\begin{equation}\label{eq:rouche7}
+ \left|\frac{E_7(z)}{J_7(z)}\right|\le r^2\sum_{h=0}^{18}\frac{|C_h(x,y)|}{\prod_{i\ge h}\ell_i(r)}\qquad(|z|=r).
+\end{equation}
+If the right side is smaller than one, Rouch\'e's theorem shows that $P_7$ has no zero in $|z|\le r$. Every reciprocal zero of the numerator then has modulus at most $q=1/r$. The radii used below are larger than one.
+
+The reciprocal poles in the variable $z$ are the $28$ positive numbers
+\[
+ c_{ij}=\frac{7-i-j}{7(1-ix)(1-jy)},\qquad i,j\ge0,\quad i+j<7 .
+\]
+Here $c_{00}=1$, and when $m=7$ the seven poles with $i=0$ are all equal to one. Let $d$ be the number of reciprocal poles equal to one. With $B_p$ the sum of the $p$th powers of the $c_{ij}$ and $Z_p$ the sum of the $p$th powers of the at most $21$ reciprocal zeros, $b_p=pR^pa_p=B_p-Z_p$ as in Section~3.2. The sequence $B_p$ is positive and log-convex, $B_p\ge d$, and $|Z_j|/B_j\le e=21q^{p-1}/d$ for $j=p-1,p,p+1$. The argument of Section~3.2 gives the desired sign at order $p$ once $4p^2e<1$. For $q=A/B$ this is the integer test
+\[
+ 84\,p^2A^{p-1}<d\,B^{p-1},
+\]
+and it persists to all larger orders if $A(p+1)^2\le Bp^2$. The first order at which both tests hold is called the tail start and is denoted $N$; the orders $2\le p<N$ remain.
+
+\subsection{Rectangles with \texorpdfstring{$n\le64$}{n at most 64}}
+There are $1{,}711$ rectangles with $7\le m\le n\le64$. For each, the program \texttt{size7\_finite.js} computes the Taylor coefficients of $F$ to order $21$ from an integer-scaled form of the recurrence and multiplies by the pole factors; since the numerator is a constant multiple of $P_7$, of degree at most $21$ in $z$ by Section~5.1, this gives its integer coefficients. Let $d_0\le21$ be its degree. A zero-free disk is then certified without finding roots. Let $g$ be the numerator in a variable scaled so that the candidate radius becomes one, $g(w)=\sum_{j=0}^{d_0}g_jw^j$, and let $g^*(w)=w^{d_0}g(1/w)$. The symmetric integer matrix
+\[
+ H_{ij}=\sum_{s=0}^{\min(i,j)}\bigl(g_{i-s}g_{j-s}-g_{d_0-i+s}\,g_{d_0-j+s}\bigr),\qquad 0\le i,j<d_0,
+\]
+satisfies $(1-w\bar v)\sum_{i,j}H_{ij}w^i\bar v^j=g(w)\overline{g(v)}-g^*(w)\overline{g^*(v)}$. If $H$ is positive definite, $g$ has no zero in the closed unit disk: at a zero $w$ in the open disk the quadratic form $\sum_{i,j}H_{ij}w^i\bar w^j=-|g^*(w)|^2/(1-|w|^2)$ would be nonpositive; at a zero on the unit circle $g^*$ vanishes too, since the coefficients are real, and the quadratic form there, a positive number, would equal the limit of $(|g|^2-|g^*|^2)/(1-|w|^2)$ along the radius, which is zero. Positive definiteness is checked by fraction-free elimination in exact integer arithmetic, with all pivots positive. The candidate bounds for the reciprocal zeros are $q=a/512$ with $a\in\{432,448,464,480,496,504,508,510,511\}$, tried in this order; the first that passes is used. With this $q$, with the exact multiplicity $d$ and with $d_0$ in place of $21$, the program finds the tail start $N$ and verifies the orders $2\le p<N$ by exact integer Newton sums, as in Section~4.1. All $1{,}711$ rectangles pass. The largest tail start is $N=997$, at $m=n=7$ with $q=504/512$.
+
+\subsection{Rectangles with \texorpdfstring{$n\ge64$}{n at least 64}}
+The remaining rectangles have $x\le1/64$. They lie on the $57$ segments $y=1/m$, $7\le m\le63$, $x\in[0,1/64]$, or in the square $[0,1/64]^2$. The program \texttt{size7\_exterior.js} works on closed boxes in $(x,y)$ with $96$-bit dyadic interval arithmetic rounded outward. On a segment the coefficients $C_h$ are first specialized exactly at $y=1/m$, and $d=7$ is used for $m=7$ and $d=1$ otherwise. On each box the program tries the radii $r\in\{5/4,\,6/5,\,7/6,\,8/7,\,9/8,\,10/9,\,20/19\}$ in this order and takes the first for which every $\ell_i(r)$ has a positive lower bound and the upper bound of the right side of \eqref{eq:rouche7} is smaller than one. It then computes the tail start $N$ for $q=1/r$.
+
+For the orders $2\le p<N$ write $V=E_7/J_7$, so that $P_7=J_7(1+V)$, and let $w_j=[z^j]\,V'/(1+V)$. Logarithmic differentiation of \eqref{eq:F7} gives
+\[
+ b_p=\sum_{i,j}c_{ij}^{\,p}-\sum_{i}\mu_i^{\,p}+w_{p-1},
+\]
+where the $\mu_i$ are the $21$ reciprocal zeros of $J_7$. The Taylor coefficients of $V$ are obtained from \eqref{eq:nested} by one geometric-series recurrence for each factor $1/\ell_i$, and $w_j=(j+1)\nu_{j+1}-\sum_{i=2}^{j}\nu_iw_{j-i}$ with $\nu_j=[z^j]V$. With $u=b_p-b_{p-1}$, $v=b_{p+1}-b_p$ and $\Delta=b_{p-1}-2b_p+b_{p+1}$,
+\[
+ p^2b_{p-1}b_{p+1}-(p^2-1)b_p^2=b_p^2+p^2\,(b_p\Delta-uv).
+\]
+The differences are formed term by term: a term $\pm\lambda^{p}$ of $b_p$, from a reciprocal pole or a reciprocal zero $\lambda$ of $J_7$, contributes $\pm\lambda^{p-1}(\lambda-1)$, $\pm\lambda^{p}(\lambda-1)$ and $\pm\lambda^{p-1}(\lambda-1)^2$ to $u$, $v$ and $\Delta$; the $w$ terms are differenced directly. A box is accepted if a radius is found, $N<350$, and for every $2\le p<N$ the lower bounds of $b_p$ and of the right side above are positive. A box that fails is bisected at the dyadic midpoint of its longer side, and both closed halves are treated in the same way. The program accepts $1{,}762$ boxes, at depth at most $14$, with largest tail start $104$. Every accepted box satisfies the inequality at each of its points for all $p\ge2$, and the accepted boxes cover the segments and the square. Rectangles with $n=64$ are covered by both parts. This proves Theorem~\ref{thm:seven}. (Inside the programs the two coordinates are labeled in the opposite order; since $P_7$ and $J_7$ are symmetric in $x$ and $y$, this is immaterial.)
+
+\paragraph{A zero-free disk.} Both parts certify, for every $m,n\ge7$, a radius $r>1$ such that the numerator $P_7$ has no zero in $|z|\le r$. By \eqref{eq:F7}, $F_{7,m,n}$ therefore, as a rational function, has no zero in the closed disk $|t|\le mn/7$. This is the case $k=7$ of \cite[Conjecture~11]{W26}, with the same computer assistance as Theorem~\ref{thm:seven}. Zero-free disks are reported for $k=4$ in \cite{AHT26} and for $k=4,5$ in \cite{Blue26}; we have not compared the methods, and no priority is claimed.
+
+\section{Every size in elongated rectangles}\label{sec:allk}
+This section proves Theorem~\ref{thm:allk}. Its notation is local. Let $k\ge2$ and, by transposition, assume $m\ge n$ (the opposite of the convention of Sections 3 to 5). Put $x=1/m$, $y=1/n$, $R=mn/k$ and $t=Rz$.
+
+\subsection{A row-relative form of the recurrence}
+We use the recurrence in the form \cite[Eq.~(9)]{W26}; it is the recurrence of Section~3.1 for general $k$, indexed by the row $i$ and the multiplicity $d=i-j$. For $0\le d\le i\le k$ let $\Phi_{i,d}(z)$ be $m^d$ times the function of row $i$ and multiplicity $d$, which has second dimension $n-k+i$, evaluated at $t=Rz$. With
+\[
+ \alpha=1-(i-d)x,\qquad \beta_i=1-(k-i)y,\qquad \delta=1-\frac{dz}{k\alpha\beta_i},
+\]
+the recurrence reads
+\begin{equation}\label{eq:rowrec}
+ \delta\,\Phi_{i,d}=\alpha^{-1}\Phi_{i-1,d-1}+\Phi_{i-1,d}+\frac{(d+1)z}{k\beta_i}\,\Phi_{i,d+1}.
+\end{equation}
+The starting cell is $\Phi_{0,0}=1$, and terms outside $0\le d\le i$ are absent. At $d=0$ the first term is absent and $\delta=1$. The target is $\Phi_{k,0}(z)=F_{k,m,n}(Rz)$.
+
+Set $\lambda_i=i/(k\beta_i)$ and $G_i=\prod_{j=1}^{i}(1-\lambda_jz)^{-1}$, with $G_0=1$, and write
+\[
+ \Phi_{i,d}=G_i\binom{i}{d}U_{i,d}.
+\]
+For $d=i$ only the first term of \eqref{eq:rowrec} is present, $\alpha=1$ and $\delta=1-\lambda_iz$; hence $\Phi_{i,i}=G_i$ and $U_{i,i}=1$. For $d<i$, dividing \eqref{eq:rowrec} by $G_i\binom{i}{d}$ gives
+\begin{equation}\label{eq:weights}
+ U_{i,d}=\frac1\delta\left(\frac{d(1-\lambda_iz)}{i\alpha}\,U_{i-1,d-1}
+ +\frac{(i-d)(1-\lambda_iz)}{i}\,U_{i-1,d}+\frac{(i-d)\lambda_iz}{i}\,U_{i,d+1}\right),
+\end{equation}
+with the first term absent at $d=0$. The three weights in \eqref{eq:weights} add up to
+\begin{equation}\label{eq:wsum}
+ 1+\frac{d}{i\delta}\left(\frac1\alpha-1\right).
+\end{equation}
+At $x=0$ we have $\alpha=1$, the weights add up to one, and $U_{i,d}=1$ for all cells by induction; thus $G_k$ is the limit of $F_{k,m,n}(Rz)$ as $m\to\infty$ with $n$ fixed. Since $n\ge k$ we have $\beta_i\ge i/k$, so $0<\lambda_i\le1$, and $\lambda_k=1$.
+
+\subsection{A uniform bound on a disk}
+Take $r=1+1/(2k)$ and $0\le x\le1/(4k)$. For a cell with $d<i$ put $j=i-d\ge1$ and $\Lambda=\alpha\beta_i\delta=\alpha\beta_i-dz/k$. Since $\beta_i\ge i/k$, on $|z|\le r$
+\begin{equation}\label{eq:Lambda}
+ \frac{|\Lambda|}{\beta_i}\ge1-jx-\Bigl(1-\frac ji\Bigr)r
+ \ge\frac ji-\frac j{4k}-\frac1{2k}\ge\frac j{4i}.
+\end{equation}
+The last step uses $i\le k$ and $j\ge1$. From here on we regard the $U_{i,d}$ as defined by the recurrence \eqref{eq:weights} itself, with $U_{i,i}=1$. They agree with $\Phi_{i,d}/(G_i\binom{i}{d})$ as rational functions, and the poles of $G_i$ inside the disk play no role: by \eqref{eq:Lambda} the only denominators in \eqref{eq:weights} that depend on $z$, the $\Lambda=\alpha\beta_i\delta$, do not vanish on the closed disk, so the functions $U_{i,d}$ are analytic in a neighborhood of it. Written with the denominator $\Lambda$, the three weights of \eqref{eq:weights} are
+\[
+ \frac di\cdot\frac{\beta_i(1-\lambda_iz)}{\Lambda},\qquad
+ \frac ji\,\alpha\cdot\frac{\beta_i(1-\lambda_iz)}{\Lambda},\qquad \frac{j\alpha z}{k\Lambda}.
+\]
+Because $\beta_i(1-\lambda_iz)=\Lambda-j(z/k-x\beta_i)$, \eqref{eq:Lambda} gives
+\[
+ \left|\frac{\beta_i(1-\lambda_iz)}{\Lambda}\right|
+ \le1+\frac{j\,|z/k-x\beta_i|}{|\Lambda|}\le1+4r+4ix\le7 ,
+\]
+and the prefactors $d/i$ and $(j/i)\alpha$ are nonnegative with sum at most one. The first two weights therefore have total modulus at most $7$. The third has modulus at most $4r\alpha i/(k\beta_i)\le4r\le5$. These bounds include $d=0$. The sum of the moduli of the weights is thus at most $12$ at every cell with $d<i$. By \eqref{eq:wsum}, the sum of the weights differs from one by
+\[
+ \frac{d}{i\delta}\left(\frac1\alpha-1\right)=\frac di\cdot\frac{jx\beta_i}{\Lambda},
+ \qquad\text{of modulus at most }4ix\le4kx .
+\]
+Hence, at every cell with $d<i$,
+\[
+ |U_{i,d}-1|\le12\max|U'-1|+4kx ,
+\]
+where the maximum is over the at most three cells on the right of \eqref{eq:weights}. Each of these has a smaller value of $2i-d$, which is at most $2k$ and nonnegative, so the recursion for $U-1$ has depth at most $2k$, and it ends at cells with $U=1$. Summing the geometric series,
+\begin{equation}\label{eq:eta}
+ \sup_{|z|\le r}|U_{k,0}(z)-1|\le4kx\,\frac{12^{2k}-1}{11}\le\eta:=kx\,144^k .
+\end{equation}
+
+\subsection{Comparison of the coefficients}
+Under the hypothesis of Theorem~\ref{thm:allk}, $x\le1/(4k)$ and $\eta\le1/(5000k^3)<1/2$. By \eqref{eq:eta}, $|U_{k,0}-1|\le\eta\le1/2$ on $|z|\le r$, so $U_{k,0}$ has no zero there and its principal logarithm, which vanishes at $z=0$ because $U_{k,0}(0)=1$, satisfies $|\log U_{k,0}|\le\eta/(1-\eta)\le2\eta$. Write
+\[
+ \gamma_j=[z^j]\log F_{k,m,n}(Rz),\qquad \gamma_j^0=[z^j]\log G_k(z),\qquad
+ \sigma_j=j\gamma_j,\qquad \sigma_j^0=j\gamma_j^0=\sum_{i=1}^k\lambda_i^{\,j},
+\]
+with logarithms vanishing at $z=0$. Since $F_{k,m,n}(Rz)=G_kU_{k,0}$, Cauchy's coefficient bound gives $|\gamma_j-\gamma_j^0|\le2\eta r^{-j}$. The sequence $\sigma_j^0$ is log-convex by Cauchy--Schwarz, and $\sigma_j^0\ge\lambda_k^{\,j}=1$. For $j=p-1,p,p+1$ the relative difference between $\sigma_j$ and $\sigma_j^0$ is therefore, since $jr^{-j}\le(p+1)r^{-(p-1)}$ and $\sigma_j^0\ge1$, at most
+\[
+ e=2\eta\,(p+1)\,r^{-(p-1)} .
+\]
+If $e<1$, then as in Section~3.2
+\[
+ p^2\sigma_{p-1}\sigma_{p+1}-(p^2-1)\sigma_p^2
+ \ge(\sigma_p^0)^2\bigl[p^2(1-e)^2-(p^2-1)(1+e)^2\bigr],
+\]
+and the bracket $1-(4p^2-2)e+e^2$ is positive once $4p^2e<1$.
+
+It remains to bound $4p^2e\le12\,\eta\,p^3r^{-(p-1)}$, where we used $p+1\le3p/2$. For $p\ge6$ the binomial theorem gives
+\[
+ r^{p-1}\ge\binom{p-1}{3}(2k)^{-3}\ge\frac{p^3}{384k^3},
+\]
+because $(p-1)(p-2)(p-3)\ge p^3/8$ for $p\ge6$. For $2\le p\le5$ we have $p^3r^{-(p-1)}\le125\le384k^3$. Therefore, for every $p\ge2$,
+\[
+ 4p^2e\le12\cdot384\,k^3\eta=4608\,k^3\eta\le\frac{4608}{5000}<1 .
+\]
+The resulting inequality $p^2\sigma_{p-1}\sigma_{p+1}>(p^2-1)\sigma_p^2$ is $\gamma_p^2<\gamma_{p-1}\gamma_{p+1}$, and $a_j=R^{-j}\gamma_j$. This proves Theorem~\ref{thm:allk}.
+
+\paragraph{Size of the threshold.} The threshold $5000\,k^4\,144^k$ is about $1.7\times10^{9}$ for $k=2$ and $1.2\times10^{12}$ for $k=3$. No attempt was made to optimize it; the factor $144^k$ comes from the crude bound $12$ on the weights over a depth of $2k$.
+
 \section{Discussion}
 A general reason to expect late-order log-convexity is visible from the rational factorization. If the positive pole of smallest modulus $R$ has multiplicity $d$, and all other poles and all zeros lie strictly farther away, then $a_p=dR^{-p}(1+O(\rho^p))/p$ for some $\rho<1$. Consequently
 \[
  D_p\sim-\frac{d^2R^{-2p}}{p^2(p^2-1)}.
 \]
-Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The size-three proof addresses those gaps separately.
+Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three and seven address those gaps separately, and Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough.
 
 \section{How this work was carried out}
 
-{\sloppy The work in this paper was carried out by the author with the use of AI systems, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
+{\sloppy The work in this paper was carried out by the author with the use of two AI systems, Astra~6.2 (OpenAI) and Claude Fable~5.2 (Anthropic), under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
 
-\textbf{Status of the claims:} This version is work in progress and has had only a first check. \emph{Proved in the text:} Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function.
+\textbf{Status of the claims:} \emph{Proved in the text:} Theorem~\ref{thm:allk}, in full, with no computer assistance; Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ the general steps (the bound \eqref{eq:rouche7} given \eqref{eq:nested}, the sign bound, the criterion for a zero-free disk and the formula for $b_p$). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$, every step that is specific to this size: the numerator $P_7$ (two exact computations that agree), the nested identity \eqref{eq:nested}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$). For $k=7$ there is a single interval certificate, not two. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function.
 
-\textbf{Limits:} The result is for matching sizes $k\le3$ only. Nothing is asserted for $k\ge4$. The statement concerns an unnumbered observation and does not touch the numbered conjectures of \cite{W26} on positivity of the cumulants or on zero-free disks. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. No priority is claimed.
+\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$ and $k=7$. For every other size the inequality is proved only when $\max(m,n)\ge5000\,k^4\,144^k$, a threshold that is explicit but very large; for $k=4,5,6$ and $k\ge8$ nothing is asserted for the rectangles below it. The main statement concerns an unnumbered observation. The conjecture of \cite{W26} on positivity of the cumulants is not addressed. On zero-free disks the paper contains only the by-product for $k=7$ stated at the end of Section~\ref{sec:seven}, which rests on the same certificates as Theorem~\ref{thm:seven} and has not been compared with \cite{AHT26,Blue26}. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. No priority is claimed.
 
-{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity only) and Node.js for the two interval certificates.\par}
+{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity only) and Node.js for the two interval certificates of size three and the three programs of size seven.\par}
 
 \begin{thebibliography}{10}
 \bibitem{A01} D.~J. Aldous, The $\zeta(2)$ limit in the random assignment problem, \emph{Random Structures \& Algorithms} 18 (2001), 381--418. \href{https://doi.org/10.1002/rsa.1015}{doi:10.1002/rsa.1015}.
+\bibitem{AHT26} AI-Has-Taste project, Result note on the zero-free disk of the matching moment generating function for four edges, September 2026. Repository \href{https://github.com/ArtificialZeng/AI-Has-Taste}{github.com/ArtificialZeng/AI-Has-Taste}, folder \texttt{assets/BigWIN2/gates/BW2-PR20260914-matching\_mgf\_zero\_free}.
 \bibitem{AS02} S.~E. Alm and G.~B. Sorkin, Exact expectations and distributions for the random assignment problem, \emph{Combinatorics, Probability and Computing} 11 (2002), 217--248. \href{https://doi.org/10.1017/S0963548302005114}{doi:10.1017/S0963548302005114}.
 \bibitem{Blue26} J. Blue, Machine-checked zero-free disk theorems and exact structural obstructions for W\"astlund's random assignment MGF ($k=4$, $k=5$, and all $k$), AIRR working paper, v1, 9 December 2026. \href{https://airr.science/papers/ARR-2026-32Q6B3QGE59EP8XG/}{ARR-2026-32Q6B3QGE59EP8XG}.
 \bibitem{CS99} D. Coppersmith and G.~B. Sorkin, Constructive bounds and exact expectations for the random assignment problem, \emph{Random Structures \& Algorithms} 15 (1999), 113--144. \href{https://doi.org/10.1002/(SICI)1098-2418(199909)15:2<113::AID-RSA1>3.0.CO;2-S}{doi:10.1002/(SICI)1098-2418(199909)15:2$<$113::AID-RSA1$>$3.0.CO;2-S}.

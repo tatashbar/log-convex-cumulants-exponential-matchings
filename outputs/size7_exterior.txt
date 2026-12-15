@@ -1,0 +1,2 @@
+{ independentNumeratorAgreement: 3032 }
+{ count: 1762, dep: 14, maxN: 104 }
