@@ -1,6 +1,6 @@
-# Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Size Seven, and Every Size in Elongated Rectangles
+# Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven and Eight, and Every Size in Elongated Rectangles
 
-Tohid Atashbar. Version v1.3, 15 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.4, 15 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 1.3: https://doi.org/10.5281/zenodo.25250244 . Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
 
@@ -16,7 +16,7 @@ and let a_p be the coefficient of t^p in the logarithm of its moment generating 
 divided by p!). In Section 4.2 of arXiv:2602.07563, Wästlund suggests that the sequence a_p is log-concave. The
 paper shows that the opposite strict inequality, a_p^2 < a_{p-1} a_{p+1}, holds at every order p >= 2
 
-- for matching sizes k = 1, 2, 3 and k = 7, for every admissible m and n;
+- for matching sizes k = 1, 2, 3 and k = 7, 8, for every admissible m and n;
 - for every matching size k >= 2, whenever max(m, n) >= 5000 k^4 144^k.
 
 Already the 2 x 2 perfect matching gives a_2^2 - a_1 a_3 = -97/3072.
@@ -33,20 +33,26 @@ zero-free disk, then Newton sums for the orders below the tail start, the larges
 with n >= 64 are settled by one interval certificate with directed rounding (1,762 boxes). As a by-product, the
 moment generating function for k = 7 has no zero in the closed disk of radius mn/7.
 
+For k = 8 the numerator has degree 28 and the same steps go through with separate programs: 1,653
+rectangles with 8 <= m <= n <= 64 (largest tail start 2,223), one interval certificate for n >= 64 (4,933
+boxes), and as a by-product no zero in the closed disk of radius mn/8.
+
 The statement for every size is proved in the text without computer assistance: when one side of the
 rectangle is very long, the transform is a small analytic perturbation of an explicit product of k pole factors, and a
 Cauchy estimate carries the log-convexity of the unperturbed coefficients over to the true ones.
 
-Limits. All rectangles are covered only for k <= 3 and k = 7. For every other size the inequality is proved
+Limits. All rectangles are covered only for k <= 3, k = 7 and k = 8. For every other size the inequality is proved
 only above the threshold 5000 k^4 144^k, which is explicit but very large (about 1.2 x 10^12 for k = 3); below
-it nothing is asserted for k = 4, 5, 6 or k >= 8. The result concerns an
+it nothing is asserted for k = 4, 5, 6 or k >= 9. The result concerns an
 unnumbered observation; the conjecture of that paper on positivity of the cumulants is not addressed. The
 counterexample itself is already implicit in the coefficients printed there, and the transforms used are known;
-no priority is claimed. The certificates are programs, not formal proofs, and for k = 7 there is a single
-interval certificate.
+no priority is claimed. The certificates are programs, not formal proofs, and for k = 7 and k = 8 there is a single
+interval certificate each.
 
 ## Versions
 
+- v1.4 (15 December 2026): adds matching size eight (Theorem 2 now for k = 7 and k = 8, new Section 6, four
+  programs).
 - v1.3 (15 December 2026): adds matching size seven (Theorem 2, Section 5, three programs) and every size in
   elongated rectangles (Theorem 3, Section 6); names the AI systems used.
 - v0.1 (15 December 2026): sizes one to three.
