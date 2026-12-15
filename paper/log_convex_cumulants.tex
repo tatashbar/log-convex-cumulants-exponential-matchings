@@ -2,21 +2,21 @@
 \usepackage[margin=1.03in]{geometry}
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
-\usepackage[hidelinks,hyperfootnotes=false,pdftitle={Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles, and the Third Cumulant of the Square Assignment Cost},pdfauthor={Tohid Atashbar}]{hyperref}
+\usepackage[hidelinks,hyperfootnotes=false,pdftitle={Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles, and Cumulants and Normal Approximation of the Square Assignment Cost},pdfauthor={Tohid Atashbar}]{hyperref}
 \setlength{\emergencystretch}{3em}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
 \newtheorem{proposition}{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\PP}{\mathbb P}
-\title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings\\[6pt] \large Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles,\\ and the Third Cumulant of the Square Assignment Cost}
+\title{Strict Log-Convexity of Normalized Cumulants for Exponential Matchings\\[6pt] \large Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles,\\ and Cumulants and Normal Approximation of the Square Assignment Cost}
 \author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
 represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version 1.7, 15 December 2026}
+\date{Version 1.8, 15 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$, $k=8$ or $k=9$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. For $k=7$ the same scheme is carried out with a numerator of degree $21$: a nested expansion against Janson's comparison numerator gives the zero separation, exact Schur--Cohn and Newton-sum computations cover the $1{,}711$ rectangles with $7\le m\le n\le64$, and a directed-rounding interval cover handles $n\ge64$. For $k=8$ the numerator has degree $28$ and the same steps go through. For $k=9$ the numerator has degree $36$ and some of its zeros lie close to the smallest pole, so that the comparison used for the smaller sizes no longer gives the high orders; these are obtained from certified counts of the zeros inside circles, which locate the real zeros nearest to the unit circle, and from a bound in which those zeros are absorbed into the poles of modulus one. For every $k\ge2$ we prove the same strict inequality, without computer assistance, for all rectangles with $\max(m,n)\ge10^{9}k^{8}$: there the transform is a small analytic perturbation of an explicit product of $k$ pole factors. For $k=4,5,6$ and $k\ge10$ the rectangles below this threshold are not treated. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness; for $k=7$, $8$ and $9$ the location of the zeros used in the proof gives a zero-free closed disk of radius $mn/k$, as reported earlier by others. For the perfect matching of an $n\times n$ matrix, with cost $C_n$, we also prove that $n^2\kappa_3(C_n)$ converges to the constant $24\zeta(2)-48\zeta(3)+18\zeta(4)+48\zeta(5)-24\zeta(2)\zeta(3)=3.5787\ldots$ that W\"astlund predicted from a preliminary calculation, with an explicit rate for the remainder.
+Let $C_{k,m,n}$ be the minimum weight of a $k$-edge matching in an $m$ by $n$ matrix of independent unit-rate exponential costs. W\"astlund observed that its normalized cumulants $a_p=\kappa_p/p!$ appeared log-concave. We show that the opposite inequality is strict at every order $p\ge2$ for every admissible rectangle when $k\le3$ and when $k=7$, $k=8$ or $k=9$. For $k\le2$ the proof is analytic: the scaled coefficients are moments of a positive measure. For $k=3$ we derive a normalized rational transform from the published recurrence, separate its poles and zeros to control all high orders, and cover the remaining orders by exact integer computations and two separately written directed-rounding certificates. For $k=7$ the same scheme is carried out with a numerator of degree $21$: a nested expansion against Janson's comparison numerator gives the zero separation, exact Schur--Cohn and Newton-sum computations cover the $1{,}711$ rectangles with $7\le m\le n\le64$, and a directed-rounding interval cover handles $n\ge64$. For $k=8$ (degree $28$) the same steps go through. For $k=9$ (degree $36$) some zeros lie close to the smallest pole; the high orders then follow from certified counts of the zeros inside circles, which locate the real zeros nearest to the unit circle, and from a bound in which those zeros are absorbed into the poles of modulus one. For every $k\ge2$ we prove the same strict inequality, without computer assistance, for all rectangles with $\max(m,n)\ge10^{9}k^{8}$: there the transform is a small analytic perturbation of an explicit product of $k$ pole factors. For $k=4,5,6$ and $k\ge10$ the rectangles below this threshold are not treated. Already the $2\times2$ perfect matching gives a log-concavity defect of $-97/3072$ at order two. The result concerns an unnumbered observation and does not refute W\"astlund's numbered conjectures on positivity or zero-freeness; for $k=7$, $8$ and $9$ the location of the zeros used in the proof gives a zero-free closed disk of radius $mn/k$, as reported earlier by others. For the perfect matching of an $n\times n$ matrix, with cost $C_n$, we also prove that $n^2\kappa_3(C_n)$ converges to the constant $24\zeta(2)-48\zeta(3)+18\zeta(4)+48\zeta(5)-24\zeta(2)\zeta(3)=3.5787\ldots$ that W\"astlund predicted from a preliminary calculation, with an explicit rate for the remainder. For the same cost we prove $|\kappa_p(C_n)|\le M_pn^{1-p}$ for every fixed $p$, express the limit of $n^{p-1}\kappa_p(C_n)$ by an integral, and obtain the first Edgeworth term with error $O(1/n)$; the Kolmogorov and Wasserstein distances of the standardized cost to the normal law are then $0.1009\ldots/\sqrt n$ and $0.2448\ldots/\sqrt n$ up to smaller terms. The normal limit itself was known: Mordant proved it for uniform costs, and public research notes state it for exponential costs, together with cumulant bounds of every fixed order and a Kolmogorov bound of order $1/\sqrt n$ with an unspecified constant.
 \end{abstract}
 
 \section{Statement and related work}
@@ -55,11 +55,13 @@ Theorem~\ref{thm:main} is proved in Sections 2 to 4, Theorem~\ref{thm:seven} in 
 
 Section~\ref{sec:cum3} treats a different question about the same cumulants. For the square case $k=m=n$ it proves the asymptotic value of the third cumulant, with a remainder (Theorem~\ref{thm:cum3}). The value itself was predicted in \cite[\S1.4]{W26}.
 
+Section~\ref{sec:connected} studies all cumulants of the same square cost. Bounds on the logarithm of an auxiliary generating series in W\"astlund's recurrence give $|\kappa_p(C_n)|\le M_pn^{1-p}$ for every fixed order and the normal limit (Theorem~\ref{thm:cumbound}), the limit of $n^{p-1}\kappa_p(C_n)$ as an integral (Proposition~\ref{prop:limits}), and a bound that holds for all orders at once (Proposition~\ref{prop:fact}). Together with an independent Gamma component of the cost, these give the first Edgeworth term with error $O(1/n)$ (Theorem~\ref{thm:edge1}) and the leading terms of the Kolmogorov and Wasserstein distances to the normal law (Proposition~\ref{cor:dist}). The normal limit itself is known; see the beginning of Section~\ref{sec:connected}.
+
 \paragraph{Earlier work.}
-Coppersmith and Sorkin \cite{CS99} studied exact finite expectations for rectangular partial assignments. Aldous \cite{A01} established the $\zeta(2)$ asymptotic assignment limit. Linusson and W\"astlund \cite{LW04} and Nair, Prabhakar and Sharma \cite{NPS05} independently proved finite expectation formulas in the exponential model. W\"astlund \cite{W05} expressed every moment as an expectation over an urn process and proved the asymptotic value of the variance in the square case. Alm and Sorkin \cite{AS02} computed Laplace transforms for small matching sizes, including $k\le4$ with general admissible rectangular dimensions. The distributional transforms used here are not claimed as new. W\"astlund \cite{W26} provides a general triangular recurrence and rational representation for the moment generating function; his \S4.3 recalls the comparison functions $J_{k,m,n}$ suggested by Svante Janson, as reported by Alm and Sorkin; these agree with $F_{k,m,n}$ for $k\le2$ but not for $k=3$, where W\"astlund compares the zeros of $F_{3,m,n}$ with those of $J_{3,m,n}$.
+Coppersmith and Sorkin \cite{CS99} studied exact finite expectations for rectangular partial assignments. Aldous \cite{A01} established the $\zeta(2)$ asymptotic assignment limit. Linusson and W\"astlund \cite{LW04} and Nair, Prabhakar and Sharma \cite{NPS05} independently proved finite expectation formulas in the exponential model. W\"astlund \cite{W05} expressed every moment as an expectation over an urn process and proved the asymptotic value of the variance in the square case. Mordant \cite{M26} proved the normal limit of the square assignment cost for uniform costs. Alm and Sorkin \cite{AS02} computed Laplace transforms for small matching sizes, including $k\le4$ with general admissible rectangular dimensions. The distributional transforms used here are not claimed as new. W\"astlund \cite{W26} provides a general triangular recurrence and rational representation for the moment generating function; his \S4.3 recalls the comparison functions $J_{k,m,n}$ suggested by Svante Janson, as reported by Alm and Sorkin; these agree with $F_{k,m,n}$ for $k\le2$ but not for $k=3$, where W\"astlund compares the zeros of $F_{3,m,n}$ with those of $J_{3,m,n}$.
 
 \paragraph{Recent related work and scope.}
-The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. A public result note of September 2026 \cite{AHT26} treats the zero-free disk for $k=4$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks of radius $mn/k$ for $k=4,5$, and of the smaller radius $mn/(5k^2)$ for every $k$, and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. Public research notes of December 2026 \cite{TM26} contain results close to ours. A note of 8 December observes that the log-concavity suggestion already fails on the $1\times1$ board, and shows that on each fixed rectangle with $k\le3$ the strict inequality $a_p^2<a_{p-1}a_{p+1}$ holds at all sufficiently large orders; Theorem~\ref{thm:main} gives it at every order $p\ge2$. The same repository contains a proof, dated 3 December and quoted in these notes, of positivity of all cumulants when $\max(m,n)\ge1024k^4$, and the notes give zero-free closed disks of radius $mn/k$, and slightly larger apart from one boundary zero on the square, for several sizes, among them $k=7,8,9$; see the remarks at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}. In these notes we have found no statement of the inequality at every order for $k=2,3$, for $k=7,8,9$, or in the range of Theorem~\ref{thm:allk}. No priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
+The numbered Conjecture 10 asserts strict positivity of all cumulants, while Conjecture 11 concerns a zero-free disk of radius $mn/k$. A public result note of September 2026 \cite{AHT26} treats the zero-free disk for $k=4$. Blue's December 2026 working paper \cite{Blue26} reports machine-checked results on zero-free disks of radius $mn/k$ for $k=4,5$, and of the smaller radius $mn/(5k^2)$ for every $k$, and investigates structural obstructions, including cumulant Hankel minors, renewal coefficients, and log-convexity properties of auxiliary recurrence sequences. These are different tests from consecutive determinants of the sequence $\kappa_p/p!$. The Left to Solve entry \cite{LTS26} also targets the zero-free disk, not the unnumbered log-concavity observation. Public research notes of December 2026 \cite{TM26} contain results close to ours. A note of 8 December observes that the log-concavity suggestion already fails on the $1\times1$ board, and shows that on each fixed rectangle with $k\le3$ the strict inequality $a_p^2<a_{p-1}a_{p+1}$ holds at all sufficiently large orders; Theorem~\ref{thm:main} gives it at every order $p\ge2$. The same repository contains a proof, dated 3 December and quoted in these notes, of positivity of all cumulants when $\max(m,n)\ge1024k^4$, and the notes give zero-free closed disks of radius $mn/k$, and slightly larger apart from one boundary zero on the square, for several sizes, among them $k=7,8,9$; see the remarks at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}. In these notes we have found no statement of the inequality at every order for $k=2,3$, for $k=7,8,9$, or in the range of Theorem~\ref{thm:allk}. For growing boards the same notes contain cumulant bounds of every fixed order, the normal limit and a Kolmogorov bound of order $1/\sqrt k$ with an unspecified constant; Section~\ref{sec:connected} says how its results relate to these. No priority is claimed. In fact, even the exact $3\times3$ cumulant coefficients printed in \cite[\S2.4]{W26} give $D_2=-309313/20155392$, so the counterexample itself is already implicit in the source.
 
 \section{Analytic proof for matching sizes one and two}
 Write $M=mn$. For $k=1$, the minimum of $M$ independent unit exponentials has rate $M$. Thus $a_p=M^{-p}/p$, and
@@ -1115,22 +1117,1147 @@ $100{,}000$ & $-1.3558\times10^{-5}$ & $-1.3558$\\
 \end{center}
 Thus $n^2\kappa_3(C_n)-K$ behaves like $-1.356/n$ over this range, and the error term of Theorem~\ref{thm:cum3} is far from sharp. Proposition~\ref{prop:sixlim} bounds each retained sum $S_j$ separately and uses no cancellation between them. At $n=10^5$ the individual sums $S_j$ still differ from their limits by up to about $1.4\times10^{-2}$, much more than their combination does.
 
+\section{Square assignment: cumulants of every fixed order and the normal limit}\label{sec:connected}
+In this section we write $C_N=C_{N,N,N}$ for the minimum cost of a perfect matching in the $N\times N$ array of independent rate-one exponential costs. For a random variable $X$ with a finite moment generating function near the origin, $\kappa_p(X)=p!\,[t^p]\log\E e^{tX}$ is its $p$-th cumulant. Since $C_N$ is at most the sum of the $N$ diagonal costs, $F_{N,N,N}(t)=\E e^{tC_N}$ is finite for $t<1$, and
+\[
+ \kappa_p(C_N)=p!\,[t^p]\log F_{N,N,N}(t).
+\]
+The size is written $N$ here and $n$ in Section~\ref{sec:cum3}. Apart from $C_N$, $\kappa_p$, $\zeta$ and the bibliography keys, all letters have their local meaning in this section only. In particular $A$, $B$, $D$, $K$, $L$, $P$, $Q$, $R$ and $T$ do not refer to Section~\ref{sec:cum3}, and the constant $K$ of Theorem~\ref{thm:cum3} is written $K_3$ here.
+
+\begin{theorem}\label{thm:cumbound}
+For every fixed integer $p\ge1$ there is a constant $M_p<\infty$ such that for all $N\ge1$
+\[
+ |\kappa_p(C_N)|\le M_p\,N^{1-p}.
+\]
+Consequently, with the exact mean \cite{LW04,NPS05} and \cite[Theorem~7.1]{W05}, $\sqrt N\,(C_N-\zeta(2))$ converges in distribution, and in every fixed moment, to the centered normal law with variance $4\zeta(2)-4\zeta(3)$.
+\end{theorem}
+
+The normal limit was conjectured in \cite{W05} (its Conjecture~1.1) and is Conjecture~12 of \cite{W26}.
+The normal limit itself is known. Mordant \cite[Theorem~1.1]{M26} proved it for uniform costs, using an exact change of variables to rooted shortest-path dual potentials. For exponential costs, W\"astlund announced the Gaussian limit in a talk at Lund University on 24 September 2026, crediting Mordant; the talk is reported in \cite{TM26}. The notes \cite{TM26} contain cumulant bounds of every fixed order on all rectangular boards, which on square boards are of the order $N^{1-p}$ of Theorem~\ref{thm:cumbound}; a bound of the form $\exp(O(p^2\log p))$ that holds for all orders at once; the normal limit for $k$-matchings on $m\times n$ boards along every sequence with $m,n\ge k\to\infty$; and, on square boards, a bound of order $N^{-1/2}$, with an unspecified constant, for the Kolmogorov distance to the normal law. What this section adds is a different proof in the exponential model, by the recurrence of \cite{W26}, the limits of $N^{p-1}\kappa_p(C_N)$ for every $p$ (Proposition~\ref{prop:limits}; for $p=2$ this is the variance constant of \cite[Theorem~7.1]{W05}, and for $p=3$ the value was predicted in \cite[\S1.4]{W26} and is proved in Theorem~\ref{thm:cum3}), the first Edgeworth term with error $O(1/N)$ (Theorem~\ref{thm:edge1}), and the sharp constants for the Kolmogorov and the Wasserstein distance (Proposition~\ref{cor:dist}).
+
+Throughout the section, $[z^dt^s]$ extracts a coefficient of a formal power series in $z$ and $t$ with rational coefficients. For a fixed index pair $(d,s)$ we write $a\lesssim b$ if $|a|\le c\,b$ with a constant $c$ that depends only on $(d,s)$ (later only on $p$), and never on $N$ or on the step $k$.
+
+\subsection{The connected recurrence}
+\paragraph{The ghost transform.}
+We use the ghost transform of \cite[\S2.2, Eq.~(8)]{W26}. A ghost vertex $g$ is added to the side of size $m$ of $K_{m,n}$, and the edges at $g$ get independent exponential costs of rate $h$. In a $k$-matching of the enlarged graph the vertex $g$ may be used by several edges, and every other vertex at most once. If $C^{\mathrm g}$ denotes the minimum cost of such a $k$-matching and $I_{k,m,n}(d)$ the indicator that exactly $d$ ghost edges occur in the optimum, then
+\[
+ F^{(d)}_{k,m,n}(t)=\lim_{h\to0}h^{-d}\,\E\bigl[e^{tC^{\mathrm g}}\,I_{k,m,n}(d)\bigr].
+\]
+For $d=0$ the ghost disappears in the limit and $F^{(0)}_{k,m,n}=F_{k,m,n}$. Wästlund proves \cite[Eq.~(9) and Theorem~8]{W26} that for $1\le d\le k$
+\[
+ F^{(d)}_{k,m,n}=\Bigl(1-\frac{dt}{(m-k+d)n}\Bigr)^{-1}
+ \Bigl(\frac{F^{(d-1)}_{k-1,m,n-1}}{m-k+d}+\frac{(d+1)t}{n}F^{(d+1)}_{k,m,n}+F^{(d)}_{k-1,m,n-1}\Bigr),
+\]
+and that for $d=0$
+\[
+ F^{(0)}_{k,m,n}=\frac tn F^{(1)}_{k,m,n}+F^{(0)}_{k-1,m,n-1},
+\]
+with $F^{(0)}_{0,m,n'}=1$. A term whose upper index exceeds its first lower index is zero: a $k$-matching has at most $k$ ghost edges. We use these identities only as identities between formal power series in $t$, that is, between Taylor series at $t=0$.
+
+\paragraph{The path $(k,N,k)$.}
+Fix $N\ge1$. The recurrence passes from $(k,m,n)$ to $(k-1,m,n-1)$, so the set of triples $(k,N,k)$, $0\le k\le N$, is closed under it. For $1\le k\le N$ put
+\[
+ F_{k,d}=F^{(d)}_{k,N,k}(t),\qquad r=N-k+1,\qquad x=\frac tk ,
+\]
+so that $m-k+d=r+d-1$ and $n=k$. Set $F_{k,d}=0$ for $d<0$ or $d>k$, $F_{0,0}=1$, and $F_{0,d}=0$ for $d\ne0$. For $d\ge1$ we have $r+d-1\ge1$, and multiplying the first identity by $r+d-1$ gives
+\begin{equation}\label{cc:rec}
+ (r+d-1-dx)\,F_{k,d}=F_{k-1,d-1}+(r+d-1)F_{k-1,d}+(r+d-1)(d+1)\,x\,F_{k,d+1}.
+\end{equation}
+The second identity reads
+\begin{equation}\label{cc:rec0}
+ F_{k,0}=F_{k-1,0}+x\,F_{k,1}.
+\end{equation}
+Multiplied by $r-1$, \eqref{cc:rec0} is \eqref{cc:rec} at $d=0$, because $F_{k-1,-1}=0$. Hence \eqref{cc:rec} holds for every $d\ge0$; at $d=0$, $r=1$ both sides vanish, and for $d>k$ every term is zero. At $t=0$, \eqref{cc:rec0} gives $F_{k,0}(0)=F_{k-1,0}(0)=1$, so $F_{k,0}$ is invertible as a power series. The target is
+\[
+ F_{N,0}=F^{(0)}_{N,N,N}=F_{N,N,N}=\E e^{tC_N}.
+\]
+Equations \eqref{cc:rec} and \eqref{cc:rec0} are triangular. For each order $j$ in $t$, the coefficient $[t^j]F_{k,d}$ is determined by $F_{k-1,\cdot}$ and by $[t^{j-1}]F_{k,d}$ and $[t^{j-1}]F_{k,d+1}$.
+
+\paragraph{The connected series.}
+For $0\le k\le N$ define, in $\mathbb Q[[t]][z]$ and $\mathbb Q[[z,t]]$,
+\[
+ G_k=\sum_{d=0}^{k}\frac{F_{k,d}}{F_{k,0}}\,z^d,\qquad
+ K_k=\log G_k=\sum_{n\ge1}\frac{(-1)^{n+1}}{n}(G_k-1)^n .
+\]
+The logarithm is a well-defined formal series because $G_k-1$ is divisible by $z$. For $1\le k\le N$ put
+\[
+ q=q_k=K_k-K_{k-1},\qquad h=h_k=[z]K_k=\frac{F_{k,1}}{F_{k,0}},\qquad
+ A=r-1+zK_z,\qquad T=\frac{x}{1-xh},
+\]
+\[
+ B=(r-1)(K_z-h)+z\bigl\{K_z+K_{zz}+K_z(K_z-h)\bigr\},
+\]
+where $K=K_k$ (the current step), and subscripts $z$ denote $\partial_z$. Here $h=[z]K_k=[z]G_k$ because $G_k-1$ is divisible by $z$. The series $T$ is well defined because $xh$ is divisible by $t$. We write
+\[
+ K_{d,s}=K_{d,s}(k)=[z^dt^s]K_k,\qquad q_{d,s}=q_{d,s}(k)=[z^dt^s]q_k,\qquad h_s=K_{1,s}(k).
+\]
+Since $G_k(0,t)=1$, we have $K_{0,s}=q_{0,s}=0$ for all $s$, and $K_0=0$ because $G_0=1$.
+
+\begin{lemma}\label{lem:cc-identity}
+For $1\le k\le N$,
+\[
+ \frac{F_{k-1,0}}{F_{k,0}}=1-xh_k ,\qquad [z^0]B=0,
+\]
+and, with $K=K_k$ and $q=q_k$,
+\begin{equation}\label{cc:q}
+ (r-1)\,q+z\,q_z=z-zK_z\,q-A\,(e^q-1-q)+T\,B\,e^q .
+\end{equation}
+In particular $q_{1,0}=1/r$.
+\end{lemma}
+
+\begin{proof}
+Dividing \eqref{cc:rec0} by $F_{k,0}$ gives $F_{k-1,0}/F_{k,0}=1-xF_{k,1}/F_{k,0}=1-xh_k$. Also $[z^0]K_z=[z^1]K=h$, so $[z^0](K_z-h)=0$, and the other part of $B$ is divisible by $z$. Hence $[z^0]B=0$.
+
+Put $\Phi_k=\sum_dF_{k,d}z^d=F_{k,0}G_k$. Multiply \eqref{cc:rec} by $z^d$ and sum over $d\ge0$. We use $\sum_d d\,a_dz^d=z\partial_z\sum_da_dz^d$ and $\sum_d(d+1)a_{d+1}z^d=\partial_z\sum_da_dz^d$. Then $\sum_d(r+d-1)(d+1)F_{k,d+1}z^d=(r-1+z\partial_z)\partial_z\Phi_k$, and we obtain
+\[
+ (r-1+z\partial_z-xz\partial_z)\Phi_k
+ =z\Phi_{k-1}+(r-1+z\partial_z)\Phi_{k-1}+x\,(r-1+z\partial_z)\partial_z\Phi_k .
+\]
+Divide by $F_{k,0}$ and use $F_{k-1,0}/F_{k,0}=1-xh$:
+\[
+ (r-1+z\partial_z-xz\partial_z)G_k
+ =(1-xh)(r-1+z\partial_z+z)G_{k-1}+x\,(r-1+z\partial_z)\partial_zG_k .
+\]
+Now divide by $G_k=e^{K}$. We have $\partial_zG_k/G_k=K_z$ and $\partial_z^2G_k/G_k=K_{zz}+K_z^2$. Since $K_{k-1}=K-q$, also $G_{k-1}/G_k=e^{-q}$ and $\partial_zG_{k-1}/G_k=(K_z-q_z)e^{-q}$. This gives
+\[
+ A-xzK_z=(1-xh)\,e^{-q}\,(A+z-zq_z)+x\bigl\{(r-1)K_z+zK_{zz}+zK_z^2\bigr\}.
+\]
+Write $Y=zK_z+(r-1)K_z+zK_{zz}+zK_z^2$, so the identity reads $(1-xh)e^{-q}(A+z-zq_z)=A-xY$. Divide by $1-xh$. Since $1/(1-xh)=1+Th$ and $x/(1-xh)=T$,
+\[
+ e^{-q}(A+z-zq_z)=A+T\,(hA-Y)=A-T\,B ,
+\]
+because $Y-hA=(r-1)(K_z-h)+z\{K_z+K_{zz}+K_z^2-hK_z\}=B$. Multiply by $e^q$ to get $A+z-zq_z=Ae^q-TBe^q$. Writing $Ae^q=A+Aq+A(e^q-1-q)$ and $Aq=(r-1)q+zK_zq$ gives \eqref{cc:q}.
+
+For the last claim take $[z^1t^0]$ in \eqref{cc:q}. The left side gives $r\,q_{1,0}$. The term $TBe^q$ is divisible by $t$. The terms $zK_zq$ and $A(e^q-1-q)$ are divisible by $z^2$, since $K$ and $q$ are divisible by $z$. Hence $rq_{1,0}=1$.
+\end{proof}
+
+All identities here are identities between formal power series. No region of analyticity or absence of zeros is used.
+
+For later use note that $[z^dt^s]$ of the left side of \eqref{cc:q} is $(r+d-1)\,q_{d,s}$.
+
+\subsection{Weight estimates}
+Put $L_r=1+\log(N/r)\ge1$. A step $k$ is \emph{early} if $k\le\lfloor N/2\rfloor$ and \emph{late} otherwise. At an early step $r=N-k+1>N/2$. At a late step $k>N/2$ and $1\le r\le\lceil N/2\rceil$.
+
+\begin{proposition}\label{prop:cc-weights}
+For every pair of integers $d\ge1$, $s\ge0$ there are constants $c$ and $C$, depending only on $(d,s)$, such that for all $N\ge1$:
+\begin{alignat}{2}
+ &k\le\lfloor N/2\rfloor:\qquad
+ &&|q_{d,s}(k)|\le c\,N^{-d-s},\qquad\ \ |K_{d,s}(k)|\le c\,k\,N^{-d-s},\label{cc:early}\\
+ &k>\lfloor N/2\rfloor:\qquad
+ &&|q_{d,s}(k)|\le c\,L_r^{C}N^{-s}r^{-d},\qquad |K_{d,s}(k)|\le c\,L_r^{C}N^{-s}r^{1-d}.\label{cc:late}
+\end{alignat}
+\end{proposition}
+
+\paragraph{Uniform notation.}
+The two halves can be treated together. For a step $k$ define
+\[
+ (\rho,\nu,\ell)=(N,\;k,\;1)\ \text{if $k$ is early},\qquad
+ (\rho,\nu,\ell)=(r,\;r,\;L_r^{C})\ \text{if $k$ is late},\qquad
+ \omega(d,s)=N^{-s}\rho^{-d}.
+\]
+In the late case the exponent $C$ in $\ell$ may change from one occurrence to the next, but it always depends only on the index pair under consideration. Then \eqref{cc:early}--\eqref{cc:late} say exactly
+\begin{equation}\label{cc:unified}
+ q_{d,s}(k)\lesssim\ell\,\omega(d,s),\qquad K_{d,s}(k)\lesssim\ell\,\nu\,\omega(d,s).
+\end{equation}
+We use the following elementary facts:
+\begin{enumerate}
+\item $\omega(d_1,s_1)\,\omega(d_2,s_2)=\omega(d_1+d_2,s_1+s_2)$, and $\omega(0,0)=1$;
+\item $1\le\nu\le\rho$, $\ r-1\le\rho$, and $\ \rho\le2(r+d-1)$ for $d\ge1$ (at an early step $r>N/2$);
+\item $1/k=1/\nu$ at an early step, and $1/k<2/N$ at a late step;
+\item $\ell\ge1$, and a product of boundedly many factors $\ell$ is again of the form $\ell$.
+\end{enumerate}
+
+\begin{lemma}\label{lem:cc-order}
+Order the index pairs by $(d',s')\prec(d,s)$ if $d'+s'<d+s$, or $d'+s'=d+s$ and $s'<s$. For $d\ge1$, $s\ge0$, the coefficient $[z^dt^s]$ of the right side of \eqref{cc:q} is a finite sum of terms. Each term is a rational multiple of a product of: at most one factor $r-1$; a power $k^{-j}$; and coefficients $K_{d',s'}(k)$ and $q_{d',s'}(k)$ with $d'\ge1$ and $(d',s')\prec(d,s)$. The number of terms, the multipliers and the powers $j$ are bounded in terms of $(d,s)$ alone.
+\end{lemma}
+
+\begin{proof}
+We go through the four terms of the right side of \eqref{cc:q}. The bounds on the numbers of terms and on the multipliers are clear from the formulas below, since every index is at most $d+1$ or $s$.
+
+\emph{The term $z$} contributes only at $(1,0)$, with no source coefficient.
+
+\emph{The term $zK_zq$} has coefficient $\sum aK_{a,s_1}q_{b,s_2}$ over $a+b=d$, $s_1+s_2=s$, $a,b\ge1$. Each factor has total degree at most $d+s-1$.
+
+\emph{The term $A(e^q-1-q)=(r-1)(e^q-1-q)+zK_z(e^q-1-q)$.} The series $e^q-1-q$ is a sum of products of at least two factors $q$, each divisible by $z$. So every $q$-factor has $z$-index at most $d-1$ and total degree at most $d+s-1$. The factor $K_a$ from $zK_z$ has $a\le d-2$.
+
+\emph{The term $TBe^q$.} We have $T=\sum_{j\ge1}x^jh^{j-1}$, so
+\begin{equation}\label{cc:Tcoef}
+ [t^i]T=\sum_{j=1}^{i}k^{-j}\,[t^{i-j}]h^{j-1}\qquad(i\ge1),\qquad [t^0]T=0 .
+\end{equation}
+Thus $[t^i]T$ involves $h_l=K_{1,l}$ only with $l\le i-2$. For $j\ge1$,
+\begin{equation}\label{cc:Bcoef}
+ [z^jt^l]B=(r-1)(j+1)K_{j+1,l}+jK_{j,l}+j(j+1)K_{j+1,l}
+ +\sum_{\substack{a+b=j+1\\a\ge1,\ b\ge2}}\ \sum_{l_1+l_2=l}ab\,K_{a,l_1}K_{b,l_2},
+\end{equation}
+since $[z^j]zK_z(K_z-h)=[z^{j-1}]K_z(K_z-h)$, $K_z=\sum_aaK_az^{a-1}$ and $K_z-h=\sum_{b\ge2}bK_bz^{b-1}$. In $[z^dt^s]TBe^q$ the factor $T$ takes $t^i$ with $i\ge1$. The factor $B$ takes $z^jt^l$ with $j\ge1$ (because $[z^0]B=0$), so $j\le d$ and $l\le s-i\le s-1$. The factor $e^q$ takes the rest. The sources in \eqref{cc:Bcoef} have total degree at most $j+1+l\le d+1+s-i\le d+s$. Equality forces $i=1$, $j=d$ and $l=s-1<s$, so the source is $\prec(d,s)$. The coefficients $h_l$ in $[t^i]T$ have total degree $1+l\le i-1\le s-1<d+s$. The $q$-factors from $e^q$ have $z$-index at most $d-j\le d-1$ and $t$-index at most $s-1$, so total degree at most $d+s-2$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:cc-weights}]
+We prove \eqref{cc:unified} by induction on $(d,s)$ along $\prec$, which is a well-order on pairs with $d\ge1$, $s\ge0$. The inductive hypothesis is that \eqref{cc:unified} holds for every pair $(d',s')\prec(d,s)$ with $d'\ge1$, \emph{at every step $1\le k\le N$}, both for $q_{d',s'}(k)$ and for $K_{d',s'}(k)$. The current-step series $K_k=K_{k-1}+q_k$ is therefore covered. For the smallest pair $(1,0)$ the hypothesis is empty. By Lemma~\ref{lem:cc-order}, $(r+d-1)q_{d,s}(k)$ is a bounded polynomial in quantities covered by the hypothesis. So no separate induction over $k$ is needed: we first bound $q_{d,s}(k)$ for all $k$, and then sum.
+
+\emph{Auxiliary weights.} Fix a step $k$. By the hypothesis, $h_l=K_{1,l}\lesssim\ell\nu\rho^{-1}N^{-l}$ for the indices that occur. A coefficient $[t^{w}]h^{j-1}$ is a sum, with at most $(w+1)^{j}$ terms, of products $h_{l_1}\cdots h_{l_{j-1}}$ with $\sum l_i=w$. Hence $[t^{w}]h^{j-1}\lesssim\ell(\nu/\rho)^{j-1}N^{-w}$. With \eqref{cc:Tcoef}, the term $j$ of $[t^i]T$ is $\lesssim\ell\,k^{-j}(\nu/\rho)^{j-1}N^{j-i}$:
+\begin{itemize}
+\item at an early step this is $k^{-j}k^{j-1}N^{1-j}N^{j-i}=k^{-1}N^{1-i}=(\rho/\nu)N^{-i}$;
+\item at a late step $\nu=\rho$ and $k^{-j}<2^jN^{-j}$, so it is $\lesssim\ell N^{-i}=\ell(\rho/\nu)N^{-i}$.
+\end{itemize}
+Thus
+\begin{equation}\label{cc:Tw}
+ [t^i]T\lesssim\ell\,\frac{\rho}{\nu}\,N^{-i}\qquad(1\le i\le s).
+\end{equation}
+In the late half this uses $k>N/2$ (fact~3). In the early half the factor $k^{-1}$, which equals $1$ at $k=1$, is compensated by the factor $\nu=k$ in \eqref{cc:Bw} below.
+
+Next we bound \eqref{cc:Bcoef} term by term with $K_{a,l}\lesssim\ell\nu\omega(a,l)$ and facts 1, 2:
+\begin{itemize}
+\item $(r-1)(j+1)K_{j+1,l}\lesssim\rho\,\ell\nu\,\omega(j,l)\rho^{-1}=\ell\nu\,\omega(j,l)$;
+\item $jK_{j,l}\lesssim\ell\nu\,\omega(j,l)$;
+\item $j(j+1)K_{j+1,l}\lesssim\ell\nu\,\omega(j,l)\rho^{-1}\le\ell\nu\,\omega(j,l)$;
+\item for the quadratic term, $K_{a,l_1}K_{b,l_2}\lesssim\ell\nu^2\,\omega(a+b,l)=\ell\nu\,\omega(j,l)\cdot\nu/\rho\le\ell\nu\,\omega(j,l)$, since $a+b=j+1$.
+\end{itemize}
+Hence
+\begin{equation}\label{cc:Bw}
+ [z^jt^l]B\lesssim\ell\,\nu\,\omega(j,l)\qquad(j\ge1).
+\end{equation}
+The series $e^q-1$ and $e^q-1-q$ are sums of products of one or more, respectively two or more, factors $q$, each divisible by $z$. By fact~1,
+\begin{equation}\label{cc:Ew}
+ [z^at^b](e^q-1)\lesssim\ell\,\omega(a,b),\qquad [z^at^b](e^q-1-q)\lesssim\ell\,\omega(a,b),
+\end{equation}
+both coefficients being zero for $a=0$. So $[z^at^b]e^q\lesssim\ell\,\omega(a,b)$ for all $(a,b)$.
+
+\emph{The four terms of \eqref{cc:q}.} We show that each is $\lesssim\ell\rho\,\omega(d,s)$.
+\begin{itemize}
+\item $[z^dt^s]z\le1=\rho\,\omega(1,0)$, and it vanishes unless $(d,s)=(1,0)$.
+\item $[z^dt^s]zK_zq\lesssim\sum\ell\nu\,\omega(a,s_1)\,\ell\,\omega(b,s_2)=\ell\nu\,\omega(d,s)\le\ell\rho\,\omega(d,s)$.
+\item $[z^dt^s](r-1)(e^q-1-q)\lesssim\rho\,\ell\,\omega(d,s)$. Also $[z^dt^s]zK_z(e^q-1-q)\lesssim\ell\nu\,\omega(d,s)\le\ell\rho\,\omega(d,s)$, by \eqref{cc:Ew}.
+\item By \eqref{cc:Tw}, \eqref{cc:Bw} and \eqref{cc:Ew}, each product in $[z^dt^s]TBe^q$ is
+\[
+ \lesssim\ell\frac{\rho}{\nu}N^{-i}\cdot\ell\nu\,\omega(j,l)\cdot\ell\,\omega(d-j,s-i-l)=\ell\rho\,\omega(d,s),
+\]
+and there are boundedly many products.
+\end{itemize}
+Thus $(r+d-1)\,q_{d,s}(k)\lesssim\ell\rho\,\omega(d,s)$. Since $\rho\le2(r+d-1)$, we get $q_{d,s}(k)\lesssim\ell\,\omega(d,s)$ at every step. This is the bound for $q$ in \eqref{cc:early} and in \eqref{cc:late}.
+
+\emph{Summation.} Since $K_0=0$, $K_{d,s}(k)=\sum_{k'=1}^{k}q_{d,s}(k')$.
+\begin{itemize}
+\item If $k$ is early, every $k'\le k$ is early, and $|K_{d,s}(k)|\le k\cdot cN^{-d-s}$.
+\item If $k$ is late, let $k_0=\lfloor N/2\rfloor$. The early part is $|K_{d,s}(k_0)|\le ck_0N^{-d-s}\le cN^{-s}N^{1-d}\le cN^{-s}r^{1-d}$, because $r\le N$ and $d\ge1$. The late steps $k_0<k'\le k$ have $r'=N-k'+1\in[r,N]$ and $L_{r'}\le L_r$, so
+\[
+ \Bigl|\sum_{k'=k_0+1}^{k}q_{d,s}(k')\Bigr|\le cL_r^{C}N^{-s}\sum_{j=r}^{N}j^{-d}.
+\]
+For $d\ge2$, $\sum_{j\ge r}j^{-d}\le r^{-d}+\int_r^\infty v^{-d}\,dv\le2r^{1-d}$. For $d=1$, $\sum_{j=r}^{N}j^{-1}\le r^{-1}+\log(N/r)\le L_r$. In both cases $|K_{d,s}(k)|\le c'L_r^{C+1}N^{-s}r^{1-d}$.
+\end{itemize}
+This is the bound for $K$, and it completes the induction.
+\end{proof}
+
+\paragraph{Remark (the factor $L_r$ is needed).}
+At $t^0$ the term $TBe^q$ of \eqref{cc:q} vanishes, and $[z^2t^0]$ of \eqref{cc:q} gives $(r+1)q_{2,0}=-K_{1,0}q_{1,0}-\tfrac12(r-1)q_{1,0}^2$. By Lemma~\ref{lem:cc-identity}, $q_{1,0}(k')=1/(N-k'+1)$ at every step, so $K_{1,0}(k)=\sum_{j=r}^{N}j^{-1}$ and
+\[
+ q_{2,0}(k)=-\frac{1}{r+1}\Bigl(\frac1r\sum_{j=r}^{N}\frac1j+\frac{r-1}{2r^2}\Bigr).
+\]
+At the last step ($r=1$) this is $-\frac12\sum_{j\le N}j^{-1}\sim-\frac12\log N$, while $r^{-2}=1$. So the late bound \eqref{cc:late} cannot hold without a power of $L_r$.
+
+\subsection{Cumulants and the normal limit}
+\begin{proof}[Proof of Theorem~\ref{thm:cumbound}]
+\emph{Step contributions.} Since $F_{0,0}=1$ and $F_{k-1,0}/F_{k,0}=1-xh_k$ by Lemma~\ref{lem:cc-identity}, where $h_k=[z]K_k$ is taken at the current step $k$,
+\[
+ \log F_{N,0}=\sum_{k=1}^{N}\bigl(\log F_{k,0}-\log F_{k-1,0}\bigr)
+ =\sum_{k=1}^{N}-\log\Bigl(1-\frac{t\,h_k}{k}\Bigr).
+\]
+The $t^p$ coefficient of the $k$-th term is
+\[
+ \sum_{j=1}^{p}\frac{1}{j\,k^{j}}\,[t^{p-j}]h_k^{\,j}.
+\]
+By Proposition~\ref{prop:cc-weights} applied to the finitely many pairs $(1,l)$ with $l\le p-1$, we have $h_l\lesssim\ell\nu\rho^{-1}N^{-l}$ with constants depending only on $p$. As in the proof of \eqref{cc:Tw}, $[t^{p-j}]h_k^{\,j}\lesssim\ell(\nu/\rho)^jN^{j-p}$.
+\begin{itemize}
+\item At an early step, $k^{-j}(\nu/\rho)^jN^{j-p}=k^{-j}k^jN^{-j}N^{j-p}=N^{-p}$.
+\item At a late step, $\nu=\rho$ and $k^{-j}<2^jN^{-j}$, so the term is $\lesssim L_r^{C}N^{-p}$.
+\end{itemize}
+Since $L_r\ge1$, the $t^p$ coefficient of the $k$-th term is at most $c_pL_r^{C_p}N^{-p}$ in both halves, with $c_p,C_p$ depending only on $p$.
+
+\emph{Sum over the steps.} The function $f(y)=(1-\log y)^{C_p}$ is decreasing on $(0,1]$, so $f(r/N)\le N\int_{(r-1)/N}^{r/N}f(y)\,dy$. Since $L_r^{C_p}=(1-\log(r/N))^{C_p}=f(r/N)$ and the intervals $((r-1)/N,r/N]$ tile $(0,1]$,
+\[
+ \sum_{r=1}^{N}L_r^{C_p}\le N\int_0^1(1-\log y)^{C_p}\,dy=N\int_0^\infty(1+v)^{C_p}e^{-v}\,dv=:N\,I_p<\infty .
+\]
+Therefore $|[t^p]\log F_{N,0}|\le c_pI_p\,N^{1-p}$. Since $\kappa_p(C_N)=p!\,[t^p]\log F_{N,0}$, the first assertion holds with $M_p=p!\,c_pI_p$, for all $N\ge1$.
+
+\emph{Normal limit.} Put $Y_N=\sqrt N(C_N-\zeta(2))$ and $\sigma^2=4\zeta(2)-4\zeta(3)$.
+\begin{itemize}
+\item The exact mean is $\E C_N=\sum_{j=1}^{N}j^{-2}$ \cite{LW04,NPS05}. Hence $0<\zeta(2)-\E C_N=\sum_{j>N}j^{-2}<1/N$, and $|\kappa_1(Y_N)|=\sqrt N\,(\zeta(2)-\E C_N)<N^{-1/2}\to0$. So centering at $\zeta(2)$ instead of at $\E C_N$ changes nothing in the limit.
+\item By \cite[Theorem~7.1]{W05}, $\operatorname{Var}C_N=\sigma^2/N+O(N^{-2})$, so $\kappa_2(Y_N)=N\operatorname{Var}C_N\to\sigma^2$.
+\item For $p\ge3$, cumulants of order at least two are invariant under shifts and homogeneous of degree $p$, so $|\kappa_p(Y_N)|=N^{p/2}|\kappa_p(C_N)|\le M_pN^{1-p/2}\to0$.
+\end{itemize}
+By the moment--cumulant formula, $\E Y_N^p=\sum_{\pi}\prod_{b\in\pi}\kappa_{|b|}(Y_N)$, the sum running over the set partitions $\pi$ of $\{1,\dots,p\}$. For fixed $p$ this is a fixed polynomial in $\kappa_1(Y_N),\dots,\kappa_p(Y_N)$. It therefore converges to the same polynomial evaluated at $(0,\sigma^2,0,\dots,0)$, which is the $p$-th moment of the normal law $\mathcal N(0,\sigma^2)$. So every fixed moment converges. The normal law is determined by its moments, since its moment generating function is finite everywhere. Hence, by the method of moments, $Y_N$ converges in distribution to $\mathcal N(0,\sigma^2)$.
+\end{proof}
+
+\paragraph{Remark (numerical values).}
+Table~\ref{tab:cc-cumulants} lists $N^{p-1}\kappa_p(C_N)$ for $p=2,\dots,6$, computed from \eqref{cc:rec}--\eqref{cc:rec0} by the program \texttt{square\_cumulants.py}. It uses exact rational arithmetic for $N\le40$ and $80$-digit floating point beyond. The two agree at $N=30$ to a relative difference below $10^{-74}$. The program also confirms that $\E C_N=\sum_{j\le N}j^{-2}$ exactly for $N\le30$. Each column increases with $N$, and its increments roughly halve when $N$ doubles, as for a correction of order $1/N$. The first column approaches $4\zeta(2)-4\zeta(3)=1.7715087$. The program \texttt{connected\_identity.py} verifies Lemma~\ref{lem:cc-identity} in exact arithmetic for $N\le7$ and every step $k$: identity \eqref{cc:q} to order $z^4t^4$, the ratio $F_{k-1,0}/F_{k,0}=1-xh_k$, $[z^0]B=0$, $q_{1,0}=1/r$, and the sum of the step contributions against $\log F_{N,0}$.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{rlllll}
+\toprule
+$N$ & $N\kappa_2$ & $N^2\kappa_3$ & $N^3\kappa_4$ & $N^4\kappa_5$ & $N^5\kappa_6$\\
+\midrule
+5    & 1.63502 & 3.34536 & 10.0562 & 40.3140 & 202.570\\
+10   & 1.71157 & 3.46118 & 10.4190 & 41.9761 & 211.373\\
+20   & 1.74424 & 3.51692 & 10.6213 & 42.8311 & 215.564\\
+40   & 1.75864 & 3.54655 & 10.7259 & 43.2429 & 217.627\\
+80   & 1.76528 & 3.56224 & 10.7775 & 43.4457 & 218.665\\
+160  & 1.76845 & 3.57038 & 10.8029 & 43.5471 & 219.185\\
+320  & 1.76999 & 3.57453 & 10.8155 & 43.5980 & 219.444\\
+640  & 1.77075 & 3.57662 & 10.8217 & 43.6236 & 219.574\\
+1280 & 1.77113 & 3.57768 & 10.8248 & 43.6364 & 219.638\\
+2560 & 1.77132 & 3.57820 & 10.8263 & 43.6428 & 219.671\\
+\bottomrule
+\end{tabular}
+\caption{Values of $N^{p-1}\kappa_p(C_N)$, computed by \texttt{square\_cumulants.py}.}\label{tab:cc-cumulants}
+\end{table}
+
+\subsection{Limits at each fixed order}\label{sec:limits}
+
+We keep the notation introduced above: $N$ is fixed, $k$ is the step,
+$r=N-k+1$, $x=t/k$, and $K=K_k$, $q=K_k-K_{k-1}$, $h=[z]K$,
+$A=r-1+zK_z$, $T=x/(1-xh)$ and $B=(r-1)(K_z-h)+z\{K_z+K_{zz}+K_z(K_z-h)\}$.
+All coefficients of $K$ and $q$ have $z$-degree at least one. We write
+$K_{d,s}=[z^dt^s]K$, $q_{d,s}=[z^dt^s]q$ ($d\ge1$, $s\ge0$), and
+$L_r=1+\log(N/r)$. We call a step \emph{early} if $k\le\lfloor N/2\rfloor$ and
+\emph{late} otherwise.
+
+\paragraph{Grades.}
+To a coefficient $K_{d,s}$ or $q_{d,s}$ we assign the \emph{grade} $d+2s$.
+We expand the coefficient of $z^dt^s$ on the right of \eqref{cc:q} into a sum
+of products of coefficients. Here
+\[
+ e^q-1-q=\sum_{m\ge2}\frac{q^m}{m!},\qquad
+ e^q=\sum_{m\ge0}\frac{q^m}{m!},\qquad
+ T=\sum_{j\ge1}k^{-j}t^jh^{j-1},
+\]
+and every power of a series is expanded as a sum over ordered tuples of
+coefficients. We split $B=B_1+B_2+B_3+B_4$, where
+\begin{align*}
+ B_1&=(r-1)(K_z-h)=(r-1)\sum_{a\ge1,\,\eta\ge0}(a+1)K_{a+1,\eta}\,z^at^\eta,&
+ B_2&=zK_z=\sum_{a\ge1,\,\eta\ge0}aK_{a,\eta}\,z^at^\eta,\\
+ B_3&=zK_{zz}=\sum_{a\ge1,\,\eta\ge0}(a+1)aK_{a+1,\eta}\,z^at^\eta,&
+ B_4&=zK_z(K_z-h),
+\end{align*}
+and $B_4=\sum(a_1+1)(a_2+1)K_{a_1+1,\eta_1}K_{a_2+1,\eta_2}\,z^{1+a_1+a_2}t^{\eta_1+\eta_2}$
+over $a_1\ge0$, $a_2\ge1$, $\eta_1,\eta_2\ge0$.
+In such an expansion, each \emph{term} is a product
+\[
+ \gamma\,w\,Y_1\cdots Y_v ,
+\]
+where every \emph{source} $Y_i$ is a coefficient $K_{d_i,s_i}$ or $q_{d_i,s_i}$ of
+the current step $k$, $\gamma$ is a rational number, and $w$ is a product of a
+power of $k^{-1}$ and possibly one factor $r-1$. We call $v$ the number of
+sources and $D_i=d_i+2s_i\ge1$ their grades. The terms come in the following
+families.
+\begin{itemize}
+\item[(F0)] The term $z$: only at $(d,s)=(1,0)$, with $v=0$ and $\gamma w=1$.
+\item[(F1)] From $-zK_zq$: the terms $-aK_{a,\eta}q_{c,\theta}$ with $a+c=d$, $\eta+\theta=s$.
+\item[(F2)] From $-(r-1)(e^q-1-q)$: the terms
+ $-(r-1)\frac{1}{m!}q_{c_1,\theta_1}\cdots q_{c_m,\theta_m}$ with $m\ge2$,
+ $\sum c_l=d$ and $\sum\theta_l=s$.
+\item[(F3)] From $-zK_z(e^q-1-q)$: the terms
+ $-\frac{a}{m!}K_{a,\eta}q_{c_1,\theta_1}\cdots q_{c_m,\theta_m}$ with $m\ge2$,
+ $a+\sum c_l=d$ and $\eta+\sum\theta_l=s$.
+\item[(F4)] From $TBe^q$: the terms
+ \[
+  k^{-j}\,K_{1,\sigma_1}\cdots K_{1,\sigma_{j-1}}\cdot\beta\cdot
+  \frac{1}{m!}q_{c_1,\theta_1}\cdots q_{c_m,\theta_m},
+ \]
+ with $j\ge1$ and $m\ge0$. Here $\beta$ is one term of the coefficient of
+ $z^{\alpha}t^{\tau}$ in one of $B_1,\dots,B_4$, and
+ $\alpha+\sum c_l=d$, $j+\sum\sigma_i+\tau+\sum\theta_l=s$.
+\end{itemize}
+
+\begin{lemma}\label{lem:grade}
+Let $D=d+2s$. The left side of \eqref{cc:q} has the coefficient
+$(r+d-1)q_{d,s}$ at $z^dt^s$. In every term on the right with $v\ge1$ sources,
+\[
+ \sum_{i=1}^vD_i\le D\qquad\text{and}\qquad D_i<D\quad(1\le i\le v).
+\]
+More precisely, $\sum_iD_i=D$ in the families (F1)--(F3). In (F4),
+$\sum_iD_i\le D-j\le D-1$. The only term with $v=0$ is (F0).
+\end{lemma}
+
+\begin{proof}
+The left side has coefficient $(r-1)q_{d,s}+dq_{d,s}$ at $z^dt^s$.
+In (F1)--(F3) the $z$- and $t$-indices of the sources add up to $(d,s)$, so the
+grades add up to $D$. Each of these terms has at least two sources, each of
+grade at least one, so each grade is less than $D$.
+
+In (F4) we count the sources one group at a time.
+\begin{itemize}
+\item The $j-1$ factors $K_{1,\sigma_i}$ have grades $1+2\sigma_i$, with sum
+ $(j-1)+2\sum\sigma_i$. The explicit factors $t^j$ and $k^{-j}$ belong to no
+ source.
+\item The sources of $\beta$ have total grade $\alpha+2\tau+\iota$, where
+ $\iota=0$ for $B_2$ and $\iota=1$ for $B_1$, $B_3$ and $B_4$. For $B_1$ and
+ $B_3$ the source is $K_{\alpha+1,\tau}$. For $B_2$ it is $K_{\alpha,\tau}$. For
+ $B_4$ the two sources have grades $(a_1+1+2\eta_1)+(a_2+1+2\eta_2)=\alpha+2\tau+1$,
+ because $\alpha=1+a_1+a_2$ and $\tau=\eta_1+\eta_2$.
+\item The factors $q_{c_l,\theta_l}$ have total grade $\sum c_l+2\sum\theta_l$.
+\end{itemize}
+Adding the three groups and using the two index relations gives
+\[
+ \sum_iD_i=(j-1)+\iota+d+2(s-j)=D-j-1+\iota\le D-j .
+\]
+Since $j\ge1$ and every grade is at least one, every grade is less than $D$.
+\end{proof}
+
+In particular, the right side of \eqref{cc:q} at $z^dt^s$ involves only
+coefficients of grade less than $d+2s$, evaluated at the same step $k$. This
+includes the linear terms ($v=1$). They all lie in (F4) with $j=1$, $m=0$ and
+$\beta$ from $B_1$, $B_2$ or $B_3$. For instance, $(t/k)(r-1)(d+1)K_{d+1,s-1}$
+has grade $D-1$.
+
+\paragraph{The limit equation.}
+Put $u=k/N$ and $b=1-u$, so that $(r-1)/N=b$ exactly. We use the scaled
+coefficients
+\[
+ \bar K^N_{d,s}(k)=N^{d+s-1}K_{d,s}(k),\qquad \bar q^N_{d,s}(k)=N^{d+s}q_{d,s}(k).
+\]
+These are the coefficients of $\tilde K=K(Nz,Nt)/N$ and of $\tilde q=q(Nz,Nt)$.
+Let $\mathcal L(u,z,t)=\sum_{d\ge1,s\ge0}\mathcal L_{d,s}(u)z^dt^s$, and put $P=\mathcal L_z$ and
+$h_*(u,t)=P(u,0,t)=\sum_{s\ge0}\mathcal L_{1,s}(u)t^s$. The limit equation is
+\begin{equation}\label{cc:limit}
+ \partial_u\mathcal L=\log\frac{(u-th_*)(b+z+zP)}{(u-tP)(b+zP)-tzP},\qquad \mathcal L(0,z,t)=0 .
+\end{equation}
+Here we divide the numerator and the denominator by $ub$. The quotient then has
+constant term one, and the logarithm is the formal one.
+
+\begin{proposition}\label{prop:limits}
+The equation \eqref{cc:limit} has a unique solution whose coefficients
+$\mathcal L_{d,s}$ are continuous on $[0,1)$ with $\mathcal L_{d,s}(u)=O(u)$ as $u\to0$. Each
+$\mathcal L_{d,s}$ is obtained from coefficients of smaller grade by one integration.
+For every $(d,s)$ and every $\varepsilon\in(0,\tfrac12)$,
+\[
+ \bar K^N_{d,s}(k)\to \mathcal L_{d,s}(k/N)\qquad\text{uniformly in }1\le k\le(1-\varepsilon)N .
+\]
+For every fixed integer $p\ge1$ the limit $K_p=\lim_{N\to\infty}N^{p-1}\kappa_p(C_N)$
+exists, and
+\begin{equation}\label{cc:Kp}
+ K_p=p!\int_0^1[t^p]\{-\log(1-t\,h_*(u,t)/u)\}\,du ,
+\end{equation}
+where the integral converges absolutely.
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: the scaled identity.}
+The substitution $z\mapsto Nz$, $t\mapsto Nt$ is a ring automorphism of formal
+power series, and it commutes with $z\partial_z$. Under it,
+\begin{itemize}
+\item $zK_z$ becomes $Nz\tilde K_z$ and $K_z$ becomes $\tilde K_z$;
+\item $zK_{zz}$ becomes $z\tilde K_{zz}$, and $h(Nt)=\tilde h:=[z]\tilde K$;
+\item $x$ becomes $Nt/k=t/u$, so $T(Nt)=t/(u-t\tilde h)$.
+\end{itemize}
+Apply the substitution to \eqref{cc:q} and divide by $N$. With
+\[
+ \tilde A=b+z\tilde K_z,\qquad
+ \tilde T=\frac{t}{u-t\tilde h},\qquad
+ \tilde B=b(\tilde K_z-\tilde h)+z\Big\{\tilde K_z+\frac1N\tilde K_{zz}
+     +\tilde K_z(\tilde K_z-\tilde h)\Big\},
+\]
+this gives the exact identity
+\begin{equation}\label{cc:scaled}
+ b\,\tilde q+\frac1Nz\tilde q_z
+ =z-z\tilde K_z\tilde q-\tilde A(e^{\tilde q}-1-\tilde q)+\tilde T\tilde Be^{\tilde q}.
+\end{equation}
+For generic series $\Lambda,\Psi$ without $z^0$ terms and scalars
+$\chi,\epsilon,u$, let $\Theta_{d,s}(\chi,u,\epsilon;\Lambda,\Psi)$ be the
+coefficient of $z^dt^s$ in
+\[
+ z-z\Lambda_z\Psi-(\chi+z\Lambda_z)(e^\Psi-1-\Psi)
+ +\frac{t}{u-t\Lambda_z(0,t)}\Big[\chi(\Lambda_z-\Lambda_z(0,t))
+ +z\{\Lambda_z+\epsilon\Lambda_{zz}+\Lambda_z(\Lambda_z-\Lambda_z(0,t))\}\Big]e^\Psi ,
+\]
+where $\Lambda_z(0,t)=[z^0]\Lambda_z$.
+The substitution multiplies each source coefficient by a power of $N$, so the
+terms of $\Theta_{d,s}$ correspond one to one to the terms of
+Lemma~\ref{lem:grade}. Hence $\Theta_{d,s}$ is a polynomial in $\chi$,
+$\epsilon$, $u^{-1}$ and the coefficients of $\Lambda$ and $\Psi$ of grade less
+than $d+2s$. In this notation the coefficient of $z^dt^s$ in
+\eqref{cc:scaled} reads
+\begin{equation}\label{cc:scaledcoef}
+ \Big(b+\frac dN\Big)\bar q^N_{d,s}(k)
+ =\Theta_{d,s}\big(b,u,N^{-1};\bar K^N(k),\bar q^N(k)\big).
+\end{equation}
+
+\emph{Step 2: bounds on the scaled coefficients.}
+By \eqref{cc:early} and \eqref{cc:late}, for each $(d,s)$ there are constants
+$c,C$ such that, for all $N$ and $k$,
+\begin{alignat*}{2}
+ |\bar q^N_{d,s}(k)|&\le c,&\qquad |\bar K^N_{d,s}(k)|&\le c\,k/N\qquad\text{(early $k$)},\\
+ |\bar q^N_{d,s}(k)|&\le cL_r^C(N/r)^d,&\qquad |\bar K^N_{d,s}(k)|&\le cL_r^C(N/r)^{d-1}\qquad\text{(late $k$)}.
+\end{alignat*}
+If $k\le(1-\varepsilon)N$, then $r>\varepsilon N$ and $L_r\le1+\log(1/\varepsilon)$.
+So on $k\le(1-\varepsilon)N$ all scaled coefficients of a fixed index are
+bounded by a constant $c_\varepsilon$ independent of $N$.
+
+\emph{Step 3: the limiting connected equation and its logarithmic form.}
+Take $\chi=b$ and $\epsilon=0$, and let $\Lambda=\mathcal L$ with $P=\mathcal L_z$ and
+$h_*=P(0)$. Then the series in the definition of $\Theta$ has
+$T_*=t/(u-th_*)$ and
+\[
+ B_*=b(P-h_*)+zP+zP(P-h_*)=(b+zP)(P-h_*)+zP .
+\]
+The relation $bf=\Theta(b,u,0;\mathcal L,f)$ for all coefficients is
+\[
+ bf=z-zPf-(b+zP)(e^f-1-f)+T_*B_*e^f .
+\]
+Its right side minus its left side equals
+$z-(b+zP)(e^f-1)+T_*B_*e^f$. So the relation is equivalent to
+\[
+ e^f\,(b+zP-T_*B_*)=b+z+zP .
+\]
+Now multiply $b+zP-T_*B_*$ by $u-th_*$:
+\[
+ (b+zP)(u-th_*)-t(b+zP)(P-h_*)-tzP=(b+zP)(u-tP)-tzP .
+\]
+Therefore
+\[
+ f=\log\frac{(u-th_*)(b+z+zP)}{(u-tP)(b+zP)-tzP}.
+\]
+Every step multiplies by an invertible series, so the steps can be reversed.
+Moreover, for a given $\mathcal L$ the relation $bf=\Theta(b,u,0;\mathcal L,f)$ determines $f$
+uniquely, by recursion on the grade. It follows that, for any $\mathcal L$, the unique
+solution $f$ of the limiting connected equation is the right side of
+\eqref{cc:limit}.
+
+\emph{Step 4: triangularity of \eqref{cc:limit}.}
+Dividing the numerator and the denominator by $ub$ and factoring, we get
+\[
+ \partial_u\mathcal L=\log\Big(1-\frac{th_*}{u}\Big)-\log\Big(1-\frac{tP}{u}\Big)
+ +\log\Big(1+\frac{z}{b+zP}\Big)
+ -\log\Big(1-\frac{tzP}{(u-tP)(b+zP)}\Big).
+\]
+This uses two identities:
+$(1-tP/u)(1+zP/b)-tzP/(ub)=(1+zP/b)(1-tP/u)\{1-tzP/((u-tP)(b+zP))\}$ and
+$(b+z+zP)/(b+zP)=1+z/(b+zP)$.
+A coefficient $\mathcal L_{d',s'}$ enters $P$ at the monomial $z^{d'-1}t^{s'}$.
+Hence its grade $d'+2s'$ exceeds the monomial grade (with $z\mapsto1$,
+$t\mapsto2$) of its place in $P$ by one. It equals the monomial grade of its
+place in $zP$, and is one less than the monomial grade of its place in $tP$.
+\begin{itemize}
+\item In the first two logarithms, every factor $P$ comes with a factor $t$. A
+ product of $m\ge1$ such factors at monomial grade $D$ uses coefficients of
+ total grade $D-m$.
+\item In the third, $z/(b+zP)=(z/b)\sum_{n\ge0}(-zP/b)^n$. Each monomial of
+ $z/(b+zP)$ uses coefficients of total grade one less than its monomial grade.
+ So the $m$-th power uses total grade $D-m$.
+\item In the fourth, the explicit factor $tz$ lowers the total grade by at
+ least two.
+\end{itemize}
+All grades are at least one. So the coefficient of $z^dt^s$ on the right is a
+function $\Xi_{d,s}$ of $u$ and of the $\mathcal L_{d',s'}$ with $d'+2s'<d+2s$. It is a
+polynomial in $u^{-1}$, $b^{-1}$ and these coefficients. Every factor $u^{-1}$
+comes together with one coefficient of $P$: through $tP/u$, $th_*/u$, or
+$1/(u-tP)=u^{-1}(1-tP/u)^{-1}$. Hence, if the lower coefficients are continuous
+on $[0,1)$ and $O(u)$ at $0$, then $\Xi_{d,s}$ is continuous on $(0,1)$ and
+bounded near $0$. In that case $\mathcal L_{d,s}=\int_0^u\Xi_{d,s}$ is continuous on
+$[0,1)$ and $O(u)$. By induction on the grade, this gives existence and
+uniqueness of the solution described in the statement. At grade one,
+$\Xi_{1,0}=[z]\log(1+z/b)=1/b$, so $\mathcal L_{1,0}(u)=-\log(1-u)$.
+
+\emph{Step 5: convergence.}
+We prove by induction on $D=d+2s$ that for every $\varepsilon\in(0,\tfrac12)$
+two statements hold. Here $f_{d,s}=\partial_u\mathcal L_{d,s}=\Xi_{d,s}$.
+\begin{itemize}
+\item[(a)] $\sup_{\varepsilon N\le k\le(1-\varepsilon)N}|\bar q^N_{d,s}(k)-f_{d,s}(k/N)|\to0$.
+\item[(b)] $\sup_{1\le k\le(1-\varepsilon)N}|\bar K^N_{d,s}(k)-\mathcal L_{d,s}(k/N)|\to0$.
+\end{itemize}
+Assume (a) and (b) for all grades less than $D$, and fix $\varepsilon$.
+\begin{itemize}
+\item For $\varepsilon N\le k\le(1-\varepsilon)N$, the right side of
+ \eqref{cc:scaledcoef} is a fixed polynomial in $b$, $N^{-1}$, $u^{-1}\le\varepsilon^{-1}$
+ and lower-grade scaled coefficients. By Step 2 these are bounded by
+ $c_\varepsilon$, and by the induction hypothesis they converge uniformly. A
+ polynomial is uniformly continuous on bounded sets. So the right side
+ converges uniformly to $\Theta_{d,s}(b,u,0;\mathcal L(u),f(u))$. Since $b+d/N\ge\varepsilon$,
+ $\bar q^N_{d,s}(k)$ converges uniformly to $\Theta_{d,s}(b,u,0;\mathcal L(u),f(u))/b$.
+\item By Step 3 this limit equals the coefficient $\Xi_{d,s}(u)$ of the right
+ side of \eqref{cc:limit}. Coefficients of grade at least $D$ do not enter
+ either side at $z^dt^s$, so $\mathcal L$ may be completed arbitrarily beyond grade
+ $D-1$ for this comparison. This proves (a). The function $f_{d,s}$ is
+ continuous on $(0,1)$.
+\item The early bound of Step 2 gives $|\bar q^N_{d,s}(k)|\le c$ for
+ $k\le N/2$. Together with (a), this gives $|f_{d,s}(u)|\le c$ on $(0,\tfrac12]$.
+ The same bound also follows from Step 4. So $|\mathcal L_{d,s}(u)|\le cu$ there.
+\item For (b), write $\bar K^N_{d,s}(k)=N^{-1}\sum_{k'\le k}\bar q^N_{d,s}(k')$,
+ using $K_0=0$. Fix $\delta\in(0,\varepsilon]$. The terms with $k'\le\delta N$
+ contribute at most $c\delta$, by the early bound. Likewise
+ $|\int_0^\delta f_{d,s}|\le c\delta$.
+\item On $\delta N<k'\le k\le(1-\varepsilon)N$, compare
+ $N^{-1}\sum\bar q^N_{d,s}(k')$ with $N^{-1}\sum f_{d,s}(k'/N)$. The difference
+ is at most $\sup|\bar q^N_{d,s}-f_{d,s}|$, which tends to $0$ by (a) with
+ $\delta$ in place of $\varepsilon$. The Riemann sums
+ $N^{-1}\sum f_{d,s}(k'/N)$ converge to $\int_\delta^{k/N}f_{d,s}$ uniformly in
+ $k$, since $f_{d,s}$ is uniformly continuous on $[\delta,1-\varepsilon]$.
+\item For $k\le\delta N$ both $\bar K^N_{d,s}(k)$ and $\mathcal L_{d,s}(k/N)$ are at most
+ $c\delta$ in absolute value.
+\end{itemize}
+Hence $\limsup_N\sup_k|\bar K^N_{d,s}(k)-\mathcal L_{d,s}(k/N)|\le4c\delta$ for every
+$\delta$, which proves (b). At $D=1$ there are no lower coefficients and
+$\Theta_{1,0}=1$, so the same argument applies.
+
+\emph{Step 6: the cumulants.}
+Since $F_{k-1,0}/F_{k,0}=1-xh_k$ by Lemma~\ref{lem:cc-identity} and $F_{0,0}=1$, we have
+$\log F_{N,0}(t)=\sum_{k=1}^N-\log(1-th_k(t)/k)$, where $h_k=[z]K_k$. Hence
+\[
+ N^{p-1}\kappa_p(C_N)=p!\,\frac1N\sum_{k=1}^Ng^N_p(k),
+\]
+\[
+ g^N_p(k)=N^p[t^p]\{-\log(1-th_k(t)/k)\}
+ =\sum_{j=1}^p\frac1{ju^j}\sum_{\sigma_1+\dots+\sigma_j=p-j}\ \prod_{i=1}^j\bar K^N_{1,\sigma_i}(k).
+\]
+Indeed, $N^p[t^p]g(t)=[t^p]g(Nt)$ and
+$-\log(1-Nt\,h_k(Nt)/k)=-\log(1-t\tilde h_k(t)/u)$ with
+$\tilde h_k(t)=\sum_s\bar K^N_{1,s}(k)t^s$. Let $g_p(u)$ be the same
+expression with $\mathcal L_{1,\sigma_i}(u)$ in place of $\bar K^N_{1,\sigma_i}(k)$, that is,
+$g_p(u)=[t^p]\{-\log(1-th_*(u,t)/u)\}$. Only grades up to $2p-1$ occur.
+
+The sum splits into three ranges.
+\begin{itemize}
+\item \emph{Middle range.} For $\delta\le k/N\le1-\varepsilon$, the
+ function $g^N_p(k)$ is a fixed polynomial in $u^{-1}\le\delta^{-1}$ and in
+ coefficients that converge uniformly by (b). So $g^N_p(k)-g_p(k/N)\to0$
+ uniformly there, and the Riemann sums of the continuous function $g_p$
+ converge.
+\item \emph{Near $0$.} For early $k$, Step 2 gives
+ $|\bar K^N_{1,\sigma}(k)|\le c\,u$. The factors $u^{-j}$ then cancel, so
+ $|g^N_p(k)|\le c'$, and likewise $|g_p(u)|\le c'$ on $(0,\tfrac12]$. The range
+ $k\le\delta N$ contributes at most $c'\delta$ to both the sum and the integral.
+\item \emph{Near $1$.} For late $k$, $u\ge\tfrac12$ and
+ $|\bar K^N_{1,\sigma}(k)|\le cL_r^C$. Hence $|g^N_p(k)|\le c''L_r^{C'}$ for
+ some $C'$. Since $L_r$ decreases in $r$, we have
+ $N^{-1}L_r^{C'}\le\int_{(r-1)/N}^{r/N}(1-\log v)^{C'}dv$. Hence
+ \[
+ \frac1N\sum_{k>(1-\varepsilon)N}|g^N_p(k)|
+ \le c''\int_0^{\varepsilon+1/N}(1-\log v)^{C'}dv .
+ \]
+ This tends to $0$ as $\varepsilon\to0$, uniformly in large $N$. Since
+ $r\ge N(1-u)$, also $L_r\le1-\log(1-u)$. Passing to the limit gives
+ $|g_p(u)|\le c''(1-\log(1-u))^{C'}$, which is integrable on $[\tfrac12,1)$.
+\end{itemize}
+Letting first $N\to\infty$ and then $\delta,\varepsilon\to0$ gives
+$N^{-1}\sum_kg^N_p(k)\to\int_0^1g_p(u)\,du$, with absolute convergence.
+This is \eqref{cc:Kp}.
+\end{proof}
+
+\paragraph{Values.}
+For $p=1$, Step 4 gives $h_*(u,0)=\mathcal L_{1,0}(u)=-\log(1-u)$. So
+$K_1=\int_0^1-\log(1-u)\,du/u=\zeta(2)$, in agreement with the exact mean
+$\E C_N=\sum_{j\le N}j^{-2}$. The value $K_2=4\zeta(2)-4\zeta(3)$ is the known
+variance asymptotic used for Theorem~\ref{thm:cumbound}.
+
+The program \texttt{limit\_ode.py} solves \eqref{cc:limit} numerically up to
+grade $7$, using truncated power series in $(z,t)$ and an explicit
+Runge--Kutta method of order eight in the variable $-\log(1-u)$. It then
+evaluates \eqref{cc:Kp} for $p\le4$. It returns
+\begin{align*}
+ K_1&\approx1.64493406684822,& K_2&\approx1.77150865475453,\\
+ K_3&\approx3.57873229924408,& K_4&\approx10.8278876771932 .
+\end{align*}
+The first three agree with $\zeta(2)$, with $4\zeta(2)-4\zeta(3)$ and with the
+constant $K$ of Theorem~\ref{thm:cum3}; the absolute differences are below
+$4\cdot10^{-14}$. They do not
+change when the integration is cut off at $1-u=4\cdot10^{-18}$ instead of
+$2\cdot10^{-22}$. The formula \eqref{cc:Kp} gives numerical values at any
+order. Closed forms are proved in this paper only for $p\le3$.
+
+
+\subsection{Bounds that hold for all orders at once}\label{sec:simul}
+
+Let $\mu_N=\E C_N$, $\sigma_N^2=\operatorname{Var}(C_N)$ and
+$Z_N=(C_N-\mu_N)/\sigma_N$. The bounds \eqref{cc:early} and \eqref{cc:late} have
+constants that depend on $(d,s)$ in an unspecified way. The expansion in the
+next subsection needs cumulants of order growing like $\log N$, so here we
+make the dependence explicit.
+
+\begin{proposition}\label{prop:fact}
+There is an absolute constant $C_1$ such that, for all integers $N\ge1$ and
+$p\ge3$,
+\begin{equation}\label{cc:fact}
+ |\kappa_p(Z_N)|\le N^{1-p/2}\exp\big(C_1\,p\log(p+1)\big).
+\end{equation}
+\end{proposition}
+
+The proof rests on the following explicit form of \eqref{cc:early} and
+\eqref{cc:late}. Put
+\[
+ R_D=C_0\,D\log(D+1),\qquad c_*=\log4 ,
+\]
+where $C_0$ is an absolute constant, fixed in Step 6 of the proof below ($C_0=50$
+suffices). For $D\ge1$, let $H(D)$ be the statement that for all $N\ge1$,
+all steps $1\le k\le N$ and all $(d,s)$ with $d+2s=D$ the following four
+bounds hold:
+\begin{alignat*}{3}
+ &\text{early $k$:}\qquad &|q_{d,s}|&\le e^{R_D-c_*}N^{-d-s},\qquad &|K_{d,s}|&\le e^{R_D}\,k\,N^{-d-s},\\
+ &\text{late $k$:}\qquad &|q_{d,s}|&\le e^{R_D-c_*}N^{-s}r^{-d}L_r^{2D-2},\qquad &|K_{d,s}|&\le e^{R_D}N^{-s}r^{1-d}L_r^{2D-1}.
+\end{alignat*}
+
+\begin{lemma}\label{lem:simul}
+With $C_0=50$, the statement $H(D)$ holds for every $D\ge1$.
+\end{lemma}
+
+\begin{proof}
+We use induction on $D$, over all $N$ and all steps at once. By
+Lemma~\ref{lem:grade}, the coefficient $q_{d,s}$ at step $k$ is $(r+d-1)^{-1}$
+times a sum of terms whose sources are coefficients of grade less than $D$ at
+the same step $k$. Moreover $K_{d,s}(k)=\sum_{k'\le k}q_{d,s}(k')$, since
+$K_0=0$. So $H(1),\dots,H(D-1)$ at all steps give the $q$-bounds of $H(D)$ at
+all steps (Steps 3 to 6), and these give the $K$-bounds (Step 2).
+
+\emph{Step 0: elementary facts.}
+\begin{itemize}
+\item If $k$ is early, then $r\ge N/2+1$, so $r+d-1\ge N/2$.
+\item If $k$ is late, then $k>N/2$, so $k^{-1}<2/N$. Also $1\le r\le N$ and $r+d-1\ge r$.
+\item $L_r\ge1$, and $L_{r'}\le L_r$ for $r'\ge r$.
+\item $R$ is increasing and convex on $[1,\infty)$, since
+ $R''(x)=C_0\{(x+1)^{-1}+(x+1)^{-2}\}>0$.
+\item $R$ is superadditive: $R_a+R_b\le R_{a+b}$, because $\log(x+1)$ is increasing.
+\end{itemize}
+
+\emph{Step 1: grade one.}
+By Lemma~\ref{lem:grade}, only (F0) contributes at $(1,0)$, so
+$rq_{1,0}=1$ and $q_{1,0}=1/r$ at every step.
+\begin{itemize}
+\item Early: $1/r\le2/N\le e^{R_1-c_*}N^{-1}$, because $e^{R_1-c_*}=2^{C_0}/4\ge2$.
+\item Late: $1/r\le e^{R_1-c_*}r^{-1}L_r^0$.
+\end{itemize}
+The $K$-bounds follow from Step 2, which uses only the $q$-bounds.
+
+\emph{Step 2: from $q$ to $K$.}
+Assume the $q$-bounds of $H(D)$ at all steps.
+\begin{itemize}
+\item Early $k$: $|K_{d,s}(k)|\le k\,e^{R_D-c_*}N^{-d-s}\le e^{R_D}kN^{-d-s}$.
+\item Late $k$, early steps: these contribute at most
+ \[
+ \tfrac N2e^{R_D-c_*}N^{-d-s}=\tfrac12e^{R_D-c_*}N^{-s}N^{1-d}
+ \le\tfrac12e^{R_D-c_*}N^{-s}r^{1-d}L_r^{2D-1},
+ \]
+ since $r\le N$, $d\ge1$ and $L_r\ge1$.
+\item Late $k$, late steps $k'\le k$: these have $r'=N-k'+1\ge r$. With
+ $M=2D-2$ they contribute at most $e^{R_D-c_*}N^{-s}\sum_{r'=r}^{N}r'^{-d}L_{r'}^M$.
+ \begin{itemize}
+ \item If $d\ge2$, the sum is at most
+ $L_r^M(r^{-d}+\int_r^\infty y^{-d}dy)\le2r^{1-d}L_r^{M}\le 2r^{1-d}L_r^{M+1}$.
+ \item If $d=1$, the summand $L_{r'}^M/r'$ is at most
+ $\int_{r'-1}^{r'}(1+\log(N/y))^M\,dy/y$ for $r'\ge r+1$, because the integrand
+ decreases. Hence
+ \[
+ \sum_{r'=r}^{N}\frac{L_{r'}^M}{r'}\le\frac{L_r^M}{r}+\int_r^N(1+\log(N/y))^M\frac{dy}{y}
+ =\frac{L_r^M}{r}+\frac{L_r^{M+1}-1}{M+1}\le2L_r^{M+1}.
+ \]
+ \end{itemize}
+\end{itemize}
+Adding up, $|K_{d,s}(k)|\le\frac52e^{R_D-c_*}N^{-s}r^{1-d}L_r^{2D-1}
+=\frac58e^{R_D}N^{-s}r^{1-d}L_r^{2D-1}$. The summation adds one power of $L_r$
+only when $d=1$. Its constant does not depend on $D$.
+
+\emph{Step 3: the size of one term.}
+Let $D\ge2$ and assume $H(1),\dots,H(D-1)$. Consider a term
+$\gamma wY_1\cdots Y_v$ of Lemma~\ref{lem:grade} at $(d,s)$, with $v\ge1$. Bound
+each source by its bound in $H(D_i)$; for a $q$-source we use the weaker
+$e^{R_{D_i}}$. Put
+\[
+ W_E=N^{1-d-s},\qquad W_L=N^{-s}r^{1-d}.
+\]
+We claim that, for early and late steps respectively,
+\begin{equation}\label{cc:oneterm}
+ |\gamma wY_1\cdots Y_v|\le(D+1)^2e^{\sum_iR_{D_i}}\,W_E,\qquad
+ |\gamma wY_1\cdots Y_v|\le(D+1)^22^ve^{\sum_iR_{D_i}}\,W_L\,L_r^{2D-2}.
+\end{equation}
+First, $|\gamma|$ is at most $1/m!\le1$ times derivative factors. These are $a$,
+$(a+1)$, $(a+1)a$ or $(a_1+1)(a_2+1)$, each at most $(D+1)^2$, and there is
+at most one such product per term. It remains to check the weights and the
+log powers family by family.
+
+\emph{Early steps.}
+\begin{itemize}
+\item (F1): $a\,kN^{-a-\eta}N^{-c-\theta}=a\,kN^{-d-s}\le\frac a2W_E$.
+\item (F2): $(r-1)N^{-d-s}\le W_E$.
+\item (F3): $a\,kN^{-d-s}\le\frac a2W_E$.
+\item (F4): the index sums of the sources are $(d,s)$ minus $(0,j)$, plus one
+ in the $z$-index for each factor $K_{1,\sigma}$ and plus $\iota\in\{0,1\}$
+ from $\beta$, as in the proof of Lemma~\ref{lem:grade}. There are $j-1$
+ factors $K_{1,\sigma}$ and one or two further $K$-factors (two for $B_4$),
+ each carrying a factor $k$. The weight $k^{-j}w$ times the source weights is
+ therefore:
+ \begin{itemize}
+ \item $B_1$: $(r-1)\,k^{-j}k^{j}N^{-d-s}\le W_E$;
+ \item $B_2$: $k^{-j}k^jN^{-(d+s-1)}=W_E$;
+ \item $B_3$: $k^{-j}k^jN^{-d-s}\le W_E$;
+ \item $B_4$: $k^{-j}k^{j+1}N^{-d-s}\le\frac12W_E$.
+ \end{itemize}
+ For example, in (F4) with $B_1$ the sources $K_{1,\sigma_i}$, $K_{\alpha+1,\tau}$
+ and $q_{c_l,\theta_l}$ have index sum $(j-1)+\sum\sigma_i+\alpha+1+\tau+\sum(c_l+\theta_l)=d+s$.
+\end{itemize}
+
+\emph{Late steps.} Here a $K$-source of grade $D_i$ carries $L_r^{2D_i-1}$ and
+a $q$-source carries $L_r^{2D_i-2}$. In (F1)--(F3) we have $v\ge2$, so the log
+power is at most $2\sum D_i-v\le2D-2$. The weights are as follows.
+\begin{itemize}
+\item (F1): $a\,N^{-\eta}r^{1-a}\cdot N^{-\theta}r^{-c}=a\,W_L$.
+\item (F2): $(r-1)N^{-s}r^{-d}\le W_L$.
+\item (F3): $a\,N^{-\eta}r^{1-a}N^{-\sum\theta_l}r^{-\sum c_l}=a\,W_L$.
+\item (F4): $k^{-j}\le2^jN^{-j}$. Each $K_{1,\sigma_i}$ has weight $N^{-\sigma_i}$.
+ The sources of $\beta$ at $z^\alpha t^\tau$ have weight at most
+ $N^{-\tau}r^{1-\alpha}$:
+ \begin{itemize}
+ \item $B_1$: $(r-1)N^{-\tau}r^{-\alpha}\le N^{-\tau}r^{1-\alpha}$;
+ \item $B_2$: $N^{-\tau}r^{1-\alpha}$;
+ \item $B_3$: $N^{-\tau}r^{-\alpha}\le N^{-\tau}r^{1-\alpha}$;
+ \item $B_4$: $N^{-\eta_1-\eta_2}r^{-a_1}r^{-a_2}=N^{-\tau}r^{1-\alpha}$.
+ \end{itemize}
+ The $q$-factors have weight $N^{-\sum\theta_l}r^{-\sum c_l}$. The product is
+ $2^jN^{-s}r^{1-d}=2^jW_L$. Since $v=(j-1)+(1\text{ or }2)+m\ge j$, we have
+ $2^j\le2^v$. The log power is at most $2\sum D_i-v\le2(D-j)-v\le2D-3$.
+\end{itemize}
+Since $L_r\ge1$, smaller powers are bounded by $L_r^{2D-2}$. This proves
+\eqref{cc:oneterm}.
+
+\emph{Step 4: the number of terms.}
+A term with $v$ sources is determined by:
+\begin{itemize}
+\item its family and, in (F4), the branch $B_1,\dots,B_4$: at most $7$ choices;
+\item the integers $j$ and $m$: at most $(D+1)^2$ choices, since $j\le s\le D$ and $m\le v\le D$;
+\item the ordered list of the index pairs $(d_i,s_i)$ of its sources, with
+ $0\le d_i\le d+1\le D+1$ and $0\le s_i\le s\le D$: at most $(D+2)^{2v}$ choices.
+\end{itemize}
+So the number $N_v$ of terms with $v$ sources satisfies $N_v\le7(D+2)^{2v+2}$.
+Since $\sum D_i\ge v$, only $1\le v\le D$ occur.
+
+\emph{Step 5: convexity and deficits.}
+If $v=1$, then $D_1\le D-1$ and
+\[
+ R_D-R_{D_1}\ge R_D-R_{D-1}=C_0\{D\log(D+1)-(D-1)\log D\}\ge C_0\log(D+1).
+\]
+If $v\ge2$, first increase $D_1$ until $\sum D_i=D$; since $R$ is increasing,
+this does not decrease $\sum R_{D_i}$. The vector $(D-v+1,1,\dots,1)$ majorizes
+every vector of $v$ numbers at least $1$ with sum $D$. Since $R$ is convex,
+Karamata's inequality gives
+\[
+ \sum_iR_{D_i}\le R_{D-v+1}+(v-1)R_1 .
+\]
+Since $(D-v+1)\log(D-v+2)\le(D-v+1)\log(D+1)$, it follows that
+\[
+ R_D-\sum_iR_{D_i}\ge C_0\{(v-1)\log(D+1)-(v-1)\log2\}=C_0(v-1)\log\tfrac{D+1}2 .
+\]
+Note that $v\ge2$ forces $D\ge2$, so $\log\frac{D+1}2\ge\log\frac32>0$.
+
+\emph{Step 6: closing the induction.}
+Let $D\ge2$. By \eqref{cc:oneterm}, Step 4 and Step 5, the coefficient of
+$z^dt^s$ on the right of \eqref{cc:q} is bounded as follows: at early steps by
+$e^{R_D}W_E\,\Sigma_D$, and at late steps by $e^{R_D}W_LL_r^{2D-2}\,\Sigma_D$,
+where
+\[
+ \Sigma_D=14(D+2)^{6}(D+1)^{-C_0}
+ +\sum_{v=2}^{D}7\cdot2^v(D+2)^{2v+4}\Big(\frac{D+1}2\Big)^{-C_0(v-1)} .
+\]
+\begin{itemize}
+\item \emph{The term $v=1$.} For $D\ge2$ we have
+ $\log(D+2)\le\frac{\log4}{\log3}\log(D+1)$, so $(D+2)^6\le(D+1)^{8}$. With
+ $C_0=50$, the first term is at most $14\cdot3^{-42}$.
+\item \emph{The terms $v\ge2$.} The ratio $\log(D+2)/\log\frac{D+1}2$ decreases
+ for $D\ge2$, so it is at most $\alpha_0=\log4/\log1.5<3.42$. Also
+ $2\le(\frac{D+1}2)^{1.71}$. Hence the summand is at most
+ $7(\frac{D+1}2)^{E_v}$, where
+ \[
+ E_v=(2\alpha_0+1.71)v+4\alpha_0-C_0(v-1).
+ \]
+ Since $v\le2(v-1)$, we get $E_v\le(v-1)(8\alpha_0+3.42-C_0)\le-19(v-1)$ for
+ $C_0=50$. With $\frac{D+1}2\ge\frac32$, the sum over $v\ge2$ is at most
+ $7\sum_{v\ge2}1.5^{-19(v-1)}<0.004$.
+\end{itemize}
+So $\Sigma_D<\frac18=\frac12e^{-c_*}$. Dividing by $r+d-1$ (Step 0) gives:
+\begin{itemize}
+\item early: $|q_{d,s}|\le\frac2Ne^{R_D}W_E\Sigma_D\le e^{R_D-c_*}N^{-d-s}$;
+\item late: $|q_{d,s}|\le\frac1re^{R_D}W_LL_r^{2D-2}\Sigma_D\le e^{R_D-c_*}N^{-s}r^{-d}L_r^{2D-2}$.
+\end{itemize}
+These are the $q$-bounds of $H(D)$. Step 2 gives the $K$-bounds, which
+completes the induction. The base condition of Step 1 needs only $C_0\ge3$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:fact}]
+As in Step 6 of the proof of Proposition~\ref{prop:limits},
+$\kappa_p(C_N)=p!\,[t^p]\log F_{N,0}$ and
+\[
+ [t^p]\log F_{N,0}=\sum_{k=1}^N\sum_{j=1}^p\frac1{jk^j}
+ \sum_{\sigma_1+\dots+\sigma_j=p-j}\ \prod_{i=1}^jK_{1,\sigma_i}(k).
+\]
+The inner sum has $\binom{p-1}{j-1}$ terms. The grades satisfy
+$\sum_i(1+2\sigma_i)=2p-j$. By superadditivity and monotonicity of $R$, the
+constants of Lemma~\ref{lem:simul} multiply to at most $e^{R_{2p}}$.
+\begin{itemize}
+\item \emph{Early $k$.} Each product is at most
+ $e^{R_{2p}}k^jN^{-j-(p-j)}$, so each $j$-term is at most
+ $\binom{p-1}{j-1}e^{R_{2p}}N^{-p}$. Summing over $j$ and over at most $N/2$
+ early steps gives at most $2^{p-2}e^{R_{2p}}N^{1-p}$.
+\item \emph{Late $k$.} We have $k^{-j}\le2^jN^{-j}$, and each product is at most
+ \[
+ e^{R_{2p}}N^{-(p-j)}L_r^{\sum_i(2D_i-1)}=e^{R_{2p}}N^{j-p}L_r^{4p-3j}\le e^{R_{2p}}N^{j-p}L_r^{4p}.
+ \]
+ Since $\sum_j\binom{p-1}{j-1}2^j=2\cdot3^{p-1}$, each late step contributes at
+ most $2\cdot3^{p-1}e^{R_{2p}}N^{-p}L_r^{4p}$.
+\end{itemize}
+Since $L_r$ decreases in $r$,
+\[
+ \sum_{r=1}^NL_r^{4p}\le N\int_0^1(1-\log v)^{4p}\,dv
+ =N\int_0^\infty(1+y)^{4p}e^{-y}\,dy=Ne\,\Gamma(4p+1,1)\le Ne\,(4p)!,
+\]
+where $\Gamma(4p+1,1)=\int_1^\infty y^{4p}e^{-y}dy\le(4p)!$. Altogether
+\[
+ |\kappa_p(C_N)|\le N^{1-p}\,p!\,e^{R_{2p}}\big(2^{p-2}+2e\cdot3^{p-1}(4p)!\big)
+ \le N^{1-p}\,6\cdot3^p\,p!\,(4p)!\,e^{R_{2p}} .
+\]
+For $p\ge1$ we use the following elementary bounds:
+\begin{itemize}
+\item $R_{2p}=2C_0p\log(2p+1)\le4C_0p\log(p+1)$;
+\item $p!\le\exp(p\log(p+1))$;
+\item $(4p)!\le(4p)^{4p}\le\exp(12p\log(p+1))$, since $4p\le(p+1)^3$;
+\item $6\cdot3^p\le\exp(5p\log(p+1))$, since $\log18\le5\log2$.
+\end{itemize}
+Hence $|\kappa_p(C_N)|\le N^{1-p}\exp(C_1p\log(p+1))$ with $C_1=4C_0+18$.
+This bound on $\kappa_p(C_N)$ holds for every $p\ge1$.
+
+By Lemma~\ref{lem:gamma} below, whose proof is independent of this
+subsection, $C_N$ is the sum of $N$ independent exponential variables of
+rate $N$ and an independent remainder. So
+$\operatorname{Var}(C_N)\ge N\cdot N^{-2}=1/N$ for every $N\ge1$. Since
+$\kappa_p(Z_N)=\kappa_p(C_N)/\sigma_N^p$ and $\sigma_N^{-p}\le N^{p/2}$, we
+obtain \eqref{cc:fact} for all $N\ge1$ and all $p\ge3$. No relation between $p$
+and $N$ is needed. With $C_0=50$ one may take $C_1=218$. No attempt has been
+made to optimize this value.
+\end{proof}
+
+\paragraph{Remark (observed growth).}
+The program \texttt{cumulant\_growth.py} computes $\kappa_p(C_N)$ exactly, in
+rational arithmetic, from the recurrence of \cite{W26}. The table lists
+$a(N,p)=\log|\kappa_p(Z_N)|-(1-p/2)\log N$; all these cumulants are positive.
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$p$ & $N=8$ & $N=16$ & $N=32$ & $N=64$ & $a(64,p)/(p\log(p+1))$\\
+\midrule
+3 & 0.443 & 0.426 & 0.420 & 0.418 & 0.101\\
+4 & 1.281 & 1.254 & 1.245 & 1.242 & 0.193\\
+5 & 2.410 & 2.373 & 2.358 & 2.352 & 0.263\\
+6 & 3.763 & 3.713 & 3.693 & 3.684 & 0.316\\
+7 & 5.297 & 5.234 & 5.209 & 5.198 & 0.357\\
+8 & 6.984 & 6.909 & 6.878 & 6.865 & 0.391\\
+9 & 8.804 & 8.716 & 8.680 & 8.665 & 0.418\\
+10 & 10.741 & 10.641 & 10.600 & 10.582 & 0.441\\
+11 & 12.783 & 12.671 & 12.624 & 12.604 & 0.461\\
+12 & 14.921 & 14.795 & 14.743 & 14.721 & 0.478\\
+\bottomrule
+\end{tabular}
+\end{center}
+The value $a(N,p)$ hardly depends on $N$, in line with the factor $N^{1-p/2}$.
+In this range $N^{p-1}\kappa_p(C_N)/(p-1)!$ stays between $1.7$ and $1.9$. So
+the observed growth is of the order $(p-1)!$, well inside \eqref{cc:fact}. This
+observation is not used.
+
+\subsection{The first Edgeworth term and the sharp normal-approximation constants}\label{sec:edge}
+
+We keep $\mu_N$, $\sigma_N^2$ and $Z_N$ from Section~\ref{sec:simul}, write $c_{ij}$ for the costs, and put $\psi_N(t)=\E e^{itZ_N}$.
+We write $\Phi$ and $\phi$ for the standard normal distribution function and density, $v=4\zeta(2)-4\zeta(3)$, and
+\[
+ K_3=24\zeta(2)-48\zeta(3)+18\zeta(4)+48\zeta(5)-24\zeta(2)\zeta(3).
+\]
+By Proposition~\ref{prop:limits} and Theorem~\ref{thm:cum3}, this is the constant $K_3$ of \eqref{cc:Kp}.
+By \cite[Theorem~7.1]{W05}, $\sigma_N^2=v/N+O(N^{-2})$.
+
+\begin{lemma}\label{lem:gamma}
+For every $N\ge1$, $C_N=S_N+C_N'$, where $S_N$ is a sum of $N$ independent exponential random variables of rate $N$, and $C_N'$ is independent of $S_N$. Consequently $\sigma_N^2\ge1/N$ for every $N\ge1$, and for all real $t$
+\begin{equation}\label{cc:gamma}
+ |\psi_N(t)|\le\Bigl(1+\frac{t^2}{N^2\sigma_N^2}\Bigr)^{-N/2}\le\Bigl(1+\frac{c_2t^2}{N}\Bigr)^{-N/2},
+\end{equation}
+where $c_2=1/(2v)<1$, the first inequality holds for every $N\ge1$, and the second holds for all $N\ge N_0$, with $N_0$ an absolute constant.
+\end{lemma}
+
+\begin{proof}
+Fix a row $i$ and let $M_i=\min_jc_{ij}$. Then $M_i$ is exponential with rate $N$. Put $r_{ij}=c_{ij}-M_i$. The residual row $(r_{ij})_j$ has one zero entry, at the position $k$ of the minimum, and $N-1$ nonnegative entries elsewhere. On the event that the minimum is at position $k$, the joint density of $M_i=m$ and of the entries $r_{ij}=\rho_j$, $j\ne k$, is
+\[
+ e^{-m}\prod_{j\ne k}e^{-(m+\rho_j)}=e^{-Nm}\prod_{j\ne k}e^{-\rho_j},
+\]
+which is a product. Hence $M_i$ is independent of the residual row, the position of the zero is uniform, and the other residual entries are independent unit-rate exponentials (the memoryless property). Rows are independent, so $M_1,\dots,M_N$ and the residual matrix $(r_{ij})$ are mutually independent. Every perfect matching $\pi$ uses exactly one entry of each row, so $\sum_ic_{i\pi(i)}=\sum_iM_i+\sum_ir_{i\pi(i)}$. Minimizing over $\pi$ gives $C_N=S_N+C_N'$ with $S_N=\sum_iM_i$ and $C_N'$ the optimum of the reduced matrix $(r_{ij})$, a function of the residual matrix only, hence independent of $S_N$.
+
+Therefore $\sigma_N^2=\operatorname{Var}(S_N)+\operatorname{Var}(C_N')\ge N\cdot N^{-2}=1/N$. Also
+\[
+ |\psi_N(t)|=\bigl|\E e^{itS_N/\sigma_N}\bigr|\,\bigl|\E e^{itC_N'/\sigma_N}\bigr|
+ \le\Bigl|\Bigl(1-\frac{it}{N\sigma_N}\Bigr)^{-N}\Bigr|
+ =\Bigl(1+\frac{t^2}{N^2\sigma_N^2}\Bigr)^{-N/2}.
+\]
+Finally $N\sigma_N^2\to v$ gives $N\sigma_N^2\le2v=1/c_2$ for $N\ge N_0$, whence $t^2/(N^2\sigma_N^2)\ge c_2t^2/N$. Since $v>1/2$, $c_2<1$.
+\end{proof}
+
+Let
+\[
+ G_N(y)=\Phi(y)+\frac{\kappa_3(Z_N)}6(1-y^2)\phi(y),\qquad
+ g_N(t)=e^{-t^2/2}\Bigl(1+\frac{\kappa_3(Z_N)}6(it)^3\Bigr).
+\]
+Since $\frac{d}{dy}\bigl[(1-y^2)\phi(y)\bigr]=(y^3-3y)\phi(y)=-\phi'''(y)$ and $\int e^{ity}\phi'''(y)\,dy=(-it)^3e^{-t^2/2}$ by three integrations by parts, $G_N$ has the integrable derivative $\phi(y)+\kappa_3(Z_N)(y^3-3y)\phi(y)/6$, the limits $G_N(-\infty)=0$, $G_N(+\infty)=1$, and Fourier--Stieltjes transform $\int e^{ity}\,dG_N(y)=g_N(t)$.
+
+\begin{lemma}\label{lem:edgeinv}
+Let $F$ be the distribution function of a random variable $X$ with $\E|X|<\infty$, with characteristic function $\psi$, and let $G$ be a function with $G(-\infty)=0$, $G(+\infty)=1$ and an integrable derivative $g$ satisfying $\int|y|\,|g(y)|\,dy<\infty$; let $\hat g(t)=\int e^{ity}g(y)\,dy$. If $\int_{\mathbb R}|\psi(t)-\hat g(t)|\,|t|^{-1}dt<\infty$, then for every $y\in\mathbb R$
+\[
+ F(y)-G(y)=\frac1{2\pi}\int_{\mathbb R}e^{-ity}\,\frac{\psi(t)-\hat g(t)}{-it}\,dt,
+ \qquad\text{hence}\qquad
+ \sup_y|F(y)-G(y)|\le\frac1{2\pi}\int_{\mathbb R}\frac{|\psi(t)-\hat g(t)|}{|t|}\,dt .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\nu$ be the signed measure $\PP(X\in dx)-g(x)\,dx$. Then $\nu(\mathbb R)=0$ and $\int|x|\,d|\nu|(x)<\infty$, and $D=F-G$ satisfies $D(y)=\nu((-\infty,y])=\int k(x,y)\,d\nu(x)$ with $k(x,y)=\mathbf 1\{x\le y\}-\mathbf 1\{0\le y\}$. For fixed $x$ the function $k(x,\cdot)$ is $\pm1$ between $x$ and $0$ and zero elsewhere, so $\int|k(x,y)|\,dy=|x|$. Hence $D$ is integrable, and by Fubini, for $t\ne0$,
+\[
+ \hat D(t)=\int e^{ity}D(y)\,dy=\int\frac{1-e^{itx}}{it}\,d\nu(x)=-\frac{\psi(t)-\hat g(t)}{it}.
+\]
+By hypothesis $\hat D$ is integrable. The Fourier inversion theorem for integrable functions with integrable transform gives $D(y)=\frac1{2\pi}\int e^{-ity}\hat D(t)\,dt$ for almost every $y$. The right side is continuous in $y$ and $D$ is right-continuous, so the identity holds for every $y$. (Equivalently, one may let $T\to\infty$ in Esseen's smoothing inequality \cite[\S XVI.3]{Feller71}.)
+\end{proof}
+
+\begin{theorem}\label{thm:edge1}
+Uniformly in $y\in\mathbb R$,
+\begin{equation}\label{cc:edge}
+ \PP(Z_N\le y)=\Phi(y)+\frac{\kappa_3(Z_N)}6(1-y^2)\phi(y)+O(N^{-1}),
+\end{equation}
+where $\kappa_3(Z_N)$ is the exact third cumulant of $Z_N$ for the given $N$, not its leading asymptotic.
+\end{theorem}
+
+\begin{proof}
+\emph{Constants.} Let $c_2,N_0$ be as in Lemma~\ref{lem:gamma} and $C_1$ as in \eqref{cc:fact}. Choose $D_0>0$ with $D_0^2\ge4/(c_2\log2)$, then $A_0>0$ with $A_0\log2\ge2D_0^2+3$. Put
+\[
+ T=D_0\sqrt{\log N},\qquad R=2T,
+\]
+and let $J$ be an even integer with $A_0\log N\le J\le A_0\log N+2$. All statements below hold for $N\ge N_1$, where $N_1\ge\max(N_0,16)$ depends only on $C_1,A_0,D_0$. By Lemma~\ref{lem:edgeinv} applied to $F_N(y)=\PP(Z_N\le y)$ and $G_N$, it suffices to show
+\[
+ I_N=\int_{\mathbb R}\frac{|\psi_N(t)-g_N(t)|}{|t|}\,dt=O(N^{-1}).
+\]
+By \eqref{cc:fact} with $p=3$, $|\kappa_3(Z_N)|\le e^{3C_1\log4}N^{-1/2}\le1$ for $N\ge N_1$.
+
+\emph{Tails, $|t|\ge T$.} For $T\le|t|\le\sqrt N$ put $u=c_2t^2/N\in[0,1]$; this uses $c_2\le1$. By concavity, $\log(1+u)\ge u\log2$ on $[0,1]$, so \eqref{cc:gamma} gives $|\psi_N(t)|\le e^{-\beta t^2}$ with $\beta=c_2\log2/2$, and $\beta D_0^2\ge2$. Since $|t|^{-1}\le1$ there,
+\[
+ \int_{T\le|t|\le\sqrt N}\frac{|\psi_N(t)|}{|t|}\,dt\le2\int_T^\infty e^{-\beta t^2}\,dt\le\frac{e^{-\beta T^2}}{\beta T}\le\frac{N^{-2}}{\beta T}.
+\]
+For $|t|\ge\sqrt N$, \eqref{cc:gamma} gives $|\psi_N(t)|\le(1+c_2)^{-N/4}(1+c_2t^2/N)^{-N/4}$, and the substitution $t=s\sqrt{N/c_2}$ with $N\ge4$ gives $\int_{\mathbb R}(1+c_2t^2/N)^{-N/4}dt\le\sqrt{N/c_2}\int_{\mathbb R}(1+s^2)^{-1}ds=\pi\sqrt{N/c_2}$. Hence
+\[
+ \int_{|t|\ge\sqrt N}\frac{|\psi_N(t)|}{|t|}\,dt\le\pi c_2^{-1/2}(1+c_2)^{-N/4}.
+\]
+Finally $|g_N(t)|\le(1+|t|^3)e^{-t^2/2}$, so $\int_{|t|\ge T}|g_N(t)|\,|t|^{-1}dt=O(T^2e^{-T^2/2})=O(N^{-D_0^2/2}\log N)=O(N^{-2})$, because $D_0^2\ge4/\log2>4$. Thus the part of $I_N$ with $|t|\ge T$ is $O(N^{-2})$.
+
+\emph{The cumulant polynomial.} Let
+\[
+ H_J(z)=\sum_{j=3}^J\frac{\kappa_j(Z_N)}{j!}z^j,\qquad B_J(z)=\exp\bigl(z^2/2+H_J(z)\bigr).
+\]
+We claim: if $A,B>0$ are fixed, $J\le A\log N$ and $1\le\rho\le\min(B\sqrt{\log N},\sqrt N)$, then for $N$ large enough, depending only on $C_1,A,B$, and all $|z|\le\rho$,
+\begin{equation}\label{cc:Hbound}
+ \Bigl|H_J(z)-\frac{\kappa_3(Z_N)}6z^3\Bigr|\le C'N^{-1}|z|^4,\qquad |H_J(z)|\le C''N^{-1/2}|z|^3,
+\end{equation}
+with $C'=e^{4C_1\log5}/24+1$ and $C''=e^{3C_1\log4}/6+C'$. For $j=4$, \eqref{cc:fact} gives $|\kappa_4(Z_N)||z|^4/4!\le e^{4C_1\log5}N^{-1}|z|^4/24$. For $5\le j\le J$, \eqref{cc:fact} and $|z|\le\rho$ give
+\[
+ \frac{|\kappa_j(Z_N)|}{j!}|z|^j\le N^{-1}|z|^4\cdot e^{C_1j\log(j+1)}\rho^{\,j-4}N^{-(j-4)/2}.
+\]
+The inequality $e^{C_1j\log(j+1)}\rho^{\,j-4}\le N^{(j-4)/4}$ holds for all $5\le j\le J$ once $N$ is large: after taking logarithms and dividing by $j-4$ it reads $C_1\frac{j}{j-4}\log(j+1)+\log\rho\le\frac14\log N$, and since $j/(j-4)\le5$ the left side is at most $5C_1\log(A\log N+1)+\log(B\sqrt{\log N})=O(\log\log N)$, uniformly in $j$. Hence the terms with $j\ge5$ sum to at most $N^{-1}|z|^4\sum_{m\ge1}N^{-m/4}\le N^{-1}|z|^4$ for $N\ge16$. (The factor $1/j!$ is not needed.) This is the first bound in \eqref{cc:Hbound}. The second follows from it, from $|\kappa_3(Z_N)|\le e^{3C_1\log4}N^{-1/2}$, and from $|z|\le\rho\le\sqrt N$. We use \eqref{cc:Hbound} with $A=A_0+2$ and $\rho=R$, $B=2D_0$.
+
+\emph{Moments.} $C_N$ is at most the sum of the diagonal costs, so $Z_N$ has finite moments $m_k=\E Z_N^k$ of every order. By the definition of cumulants, $\sum_km_kz^k/k!=\exp\bigl(\sum_{j\ge1}\kappa_j(Z_N)z^j/j!\bigr)$ as formal power series, and $\kappa_1(Z_N)=0$, $\kappa_2(Z_N)=1$. Cumulants of order larger than $J$ only affect coefficients of degree larger than $J$, so
+\[
+ [z^k]B_J(z)=m_k/k!\qquad(0\le k\le J).
+\]
+$B_J$ is entire. Let $M=\max_{|z|=R}|B_J(z)|$. By \eqref{cc:Hbound}, $M\le\exp(R^2/2+C''N^{-1/2}R^3)\le e\cdot e^{R^2/2}=e\,N^{2D_0^2}$ for $N\ge N_1$. Cauchy's estimate gives $|[z^k]B_J|\le MR^{-k}$ for all $k$, and since $J$ is even, $\E|Z_N|^J=m_J\le J!\,MR^{-J}$.
+
+\emph{Truncation, $|t|\le T$.} Let $P(t)=\sum_{k<J}m_k(it)^k/k!$; this is the Taylor polynomial of degree $J-1$ of both $\psi_N(t)$ and $B_J(it)$. From $|e^{ix}-\sum_{k<J}(ix)^k/k!|\le|x|^J/J!$ for real $x$, $|\psi_N(t)-P(t)|\le|t|^J\E|Z_N|^J/J!\le M(|t|/R)^J$. Also $|B_J(it)-P(t)|\le M\sum_{k\ge J}(|t|/R)^k\le2M(|t|/R)^J$, since $|t|\le T=R/2$. Therefore $|\psi_N(t)-B_J(it)|\le3M(|t|/R)^J$ and
+\[
+ \int_{|t|\le T}\frac{|\psi_N(t)-B_J(it)|}{|t|}\,dt\le\frac{6M}{J}\Bigl(\frac TR\Bigr)^J\le6e\,N^{2D_0^2}2^{-J}\le6e\,N^{2D_0^2-A_0\log2}\le6e\,N^{-3}.
+\]
+
+\emph{Expansion on the imaginary axis, $|t|\le T$.} Here $B_J(it)=e^{-t^2/2}e^{w}$ with $w=H_J(it)$. By \eqref{cc:Hbound}, $|w|\le C''N^{-1/2}|t|^3\le C''D_0^3N^{-1/2}(\log N)^{3/2}\le1$. Using $|e^w-1-w|\le\frac12|w|^2e^{|w|}$ and the first bound in \eqref{cc:Hbound},
+\[
+ |B_J(it)-g_N(t)|\le e^{-t^2/2}\Bigl(\tfrac e2C''^2N^{-1}t^6+C'N^{-1}t^4\Bigr)\le C'''N^{-1}(t^4+t^6)e^{-t^2/2},
+\]
+with $C'''=\max(\frac e2C''^2,C')$. Since $\int_{\mathbb R}(|t|^3+|t|^5)e^{-t^2/2}dt=4+16$, the contribution of this difference to $I_N$ is at most $20C'''N^{-1}$.
+
+\emph{Conclusion.} The three estimates show that $I_N$ is finite (near $t=0$ the integrands are $O(|t|^{J-1})$ and $O(|t|^3)$) and $I_N=O(N^{-1})$. Lemma~\ref{lem:edgeinv} gives $\sup_y|\PP(Z_N\le y)-G_N(y)|\le I_N/(2\pi)=O(N^{-1})$ for $N\ge N_1$; for $N<N_1$ the left side of \eqref{cc:edge} minus the main terms is bounded, which is absorbed in the constant.
+\end{proof}
+
+\paragraph{Remark.}
+The constant implied in \eqref{cc:edge} and the threshold $N_1$ are not explicit, and the threshold produced by the proof is very large. For instance, with $C_1=3$ and the admissible choices $D_0=5$, $A_0=77$ the sufficient condition $5C_1\log(J+1)+\log R\le\frac14\log N$ used above requires $\log N\ge674$. Theorem~\ref{thm:edge1} is therefore an asymptotic statement. The bound \eqref{cc:edge} uses only Proposition~\ref{prop:fact} and Lemma~\ref{lem:gamma}, and the latter only through the limit $N\sigma_N^2\to v$ \cite[Theorem~7.1]{W05}; it does not use Theorem~\ref{thm:cum3} or the rate in that limit. The error term is of the order of the second Edgeworth term.
+
+For random variables $X,Y$ with distribution functions $F_X,F_Y$ we use the Kolmogorov distance and the Wasserstein distance of order one,
+\[
+ d_K(X,Y)=\sup_{y\in\mathbb R}|F_X(y)-F_Y(y)|,\qquad
+ W_1(X,Y)=\inf\E|X'-Y'|=\int_{\mathbb R}|F_X(y)-F_Y(y)|\,dy,
+\]
+where the infimum is over all couplings $(X',Y')$ of the two laws, and the second formula for $W_1$ is \cite{Vallender73}. Let $G$ denote a standard normal random variable.
+
+\begin{proposition}\label{cor:dist}
+As $N\to\infty$,
+\[
+ d_K(Z_N,G)=\frac{|\kappa_3(Z_N)|\,\phi(0)}6+O(N^{-1}),\qquad
+ W_1(Z_N,G)=\frac23|\kappa_3(Z_N)|\,\phi(1)+O\bigl(N^{-1}\sqrt{\log N}\bigr).
+\]
+Moreover, with $a=K_3/v^{3/2}=1.5177991152\ldots$,
+\begin{align*}
+ \lim_{N\to\infty}\sqrt N\,d_K(Z_N,G)&=\frac{a\,\phi(0)}6=0.1009190400\ldots,\\
+ \lim_{N\to\infty}\sqrt N\,W_1(Z_N,G)&=\frac23a\,\phi(1)=0.2448419677\ldots
+\end{align*}
+No rate is claimed in these two limits.
+\end{proposition}
+
+\begin{proof}
+Write $F_N(y)=\PP(Z_N\le y)$, $\kappa_3=\kappa_3(Z_N)$, $f(y)=(1-y^2)\phi(y)$, and $F_N-\Phi=\kappa_3f/6+E_N$ with $\sup|E_N|\le C/N$ by Theorem~\ref{thm:edge1}.
+
+\emph{Kolmogorov distance.} $f'(y)=(y^3-3y)\phi(y)$ vanishes only at $0$ and $\pm\sqrt3$, $f(0)=\phi(0)=0.3989\ldots$, $f(\pm\sqrt3)=-2\phi(\sqrt3)=-0.1780\ldots$, and $f(y)\to0$ as $|y|\to\infty$. Hence $\sup_y|f(y)|=\phi(0)$, and $\bigl|d_K(Z_N,G)-|\kappa_3|\phi(0)/6\bigr|\le\sup|E_N|\le C/N$.
+
+\emph{Wasserstein distance.} A primitive of $f$ is $y\phi(y)$, so $\int_{-1}^1f=2\phi(1)$, and $\int_{\mathbb R}f=0$ gives $\int_{|y|>1}f=-2\phi(1)$. Thus $\int_{\mathbb R}|f|=4\phi(1)$.
+
+For the tails, let $J'$ be an even integer with $2\log N\le J'\le2\log N+2$ and $\rho=\sqrt{J'}$, so $1\le\rho\le2\sqrt{\log N}$ for $N\ge3$. By \eqref{cc:Hbound} with $A=3$, $B=2$ (and $J'$ in place of $J$), $|H_{J'}|\le C''N^{-1/2}\rho^3\le1$ on $|z|=\rho$ for $N$ large. As in the proof of Theorem~\ref{thm:edge1}, Cauchy's estimate for the coefficient of degree $J'$ of $B_{J'}$ gives
+\[
+ \E|Z_N|^{J'}\le J'!\,\rho^{-J'}e^{\rho^2/2+1}=J'!\,J'^{-J'/2}e^{J'/2+1}\le e^2\sqrt{J'}\,J'^{J'/2}e^{-J'/2}\le J'^{J'/2},
+\]
+using $n!\le e\,n^{n+1/2}e^{-n}$ and $J'\ge6$. Let $L_N=2e\sqrt{\log N}$, so $\sqrt{J'}/L_N\le1/e$. For every $y\ne0$, $|F_N(y)-\Phi(y)|\le\PP(|Z_N|\ge|y|)+\PP(|G|\ge|y|)$. By Markov's inequality,
+\[
+ \int_{L_N}^\infty\PP(|Z_N|\ge y)\,dy\le\E|Z_N|^{J'}\frac{L_N^{1-J'}}{J'-1}\le L_N\Bigl(\frac{\sqrt{J'}}{L_N}\Bigr)^{J'}\le L_Ne^{-J'}\le L_NN^{-2},
+\]
+and $\int_{L_N}^\infty\PP(|G|\ge y)\,dy\le2\phi(L_N)/L_N=O(N^{-2})$. Hence $\int_{|y|>L_N}|F_N-\Phi|\,dy=O(N^{-2}\sqrt{\log N})$. Also $\int_{|y|>L_N}|f|\le\int_{|y|>L_N}y^2\phi(y)\,dy=2L_N\phi(L_N)+2(1-\Phi(L_N))=O(N^{-2})$. On $|y|\le L_N$,
+\[
+ \int_{|y|\le L_N}|F_N-\Phi|\,dy=\frac{|\kappa_3|}6\int_{|y|\le L_N}|f|\,dy+O(L_N/N)
+ =\frac{|\kappa_3|}6\,4\phi(1)+O\bigl(N^{-1}\sqrt{\log N}\bigr).
+\]
+With \cite{Vallender73} this gives the stated formula for $W_1(Z_N,G)$, since $4\phi(1)/6=\frac23\phi(1)$.
+
+\emph{Limits.} By Theorem~\ref{thm:cum3}, $\kappa_3(C_N)=K_3N^{-2}+o(N^{-2})$, and $\sigma_N^2=vN^{-1}(1+O(N^{-1}))$. Hence $\sqrt N\kappa_3(Z_N)=\sqrt N\kappa_3(C_N)/\sigma_N^3\to K_3/v^{3/2}=a$. Since $K_3>0$, $a>0$, and the two error terms are $o(N^{-1/2})$; the limits follow. The numerical values of $K_3$, $v$, $a$ and of the two constants, and the two calculus facts $\sup_y|f(y)|=\phi(0)$ and $\int|f|=4\phi(1)$, are evaluated to thirty digits by the program \texttt{normal\_constants.py}: $v=1.7715086547\ldots$ and $K_3=3.5787322992\ldots$.
+\end{proof}
+
+\paragraph{Remark (simulation).}
+The program \texttt{normal\_distance\_simulation.py} samples $C_N$ with an exact assignment solver, standardizes with the exact mean $\sum_{i\le N}i^{-2}$ and the exact variance $5S_4-2S_2^2-4S_3/(N+1)$, $S_r=\sum_{i\le N}i^{-r}$ \cite{W05}, and prints the following table ($2\times10^5$ samples for each $N$, seed $20261215$; ``noise'' is the same statistic for an equally large sample of exact normal variables).
+\begin{center}
+\begin{tabular}{rccccc}
+\toprule
+$N$ & $\sqrt N\,\hat\kappa_3$ (s.e.) & $\sqrt N\,d_K$ & $\sqrt N\,W_1$ & noise ($d_K$, $W_1$) & $\sqrt N\sup|F_N-G_N|$ \\
+\midrule
+$20$ & $1.567\ (0.034)$ & $0.1064$ & $0.2485$ & $0.0084,\ 0.0143$ & $0.0097$\\
+$50$ & $1.554\ (0.050)$ & $0.1093$ & $0.2537$ & $0.0201,\ 0.0267$ & $0.0114$\\
+$100$ & $1.572\ (0.047)$ & $0.1036$ & $0.2504$ & $0.0122,\ 0.0213$ & $0.0118$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The limits in Proposition~\ref{cor:dist} are $a=1.518$, $0.1009$ and $0.2448$. The table shows that already for $N$ between $20$ and $100$ both distances, and $\sqrt N\hat\kappa_3$, agree with the first-order constants up to differences of the size of the sampling error, whose size is indicated by the noise column and the standard errors. It cannot show the rate $O(N^{-1})$ of Theorem~\ref{thm:edge1}, since the remainder after the Edgeworth term is at the level of the sampling error, nor anything about the range of $N$ in which the proof's thresholds hold.
+
 \section{Discussion}
 A general reason to expect late-order log-convexity is visible from the rational factorization. If the positive pole of smallest modulus $R$ has multiplicity $d$, and all other poles and all zeros lie strictly farther away, then $a_p=dR^{-p}(1+O(\rho^p))/p$ for some $\rho<1$. Consequently
 \[
  D_p\sim-\frac{d^2R^{-2p}}{p^2(p^2-1)}.
 \]
-Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three, seven, eight and nine address those gaps separately, and Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough. Theorem~\ref{thm:cum3} is of a different kind: it concerns the single order three on the square, where Theorem~\ref{thm:allk} does not apply.
+Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, whereas the strict sign margin is only polynomially small. This fixed-instance observation alone does not give uniform control as the dimensions vary, and an open zero-free disk does not by itself exclude zeros on its boundary. The proofs for sizes three, seven, eight and nine address those gaps separately, and Theorem~\ref{thm:allk} gives uniform control for every size when one side of the rectangle is long enough. Theorem~\ref{thm:cum3} is of a different kind: it concerns the single order three on the square, where Theorem~\ref{thm:allk} does not apply. Section~\ref{sec:connected} treats all orders on the square at once, but only their sizes and limits, not the signs of the determinants $D_p$.
 
 \section{How this work was carried out}
 
 {\sloppy The work in this paper was carried out by the author with the use of two AI systems, Astra~6.2 (OpenAI) and Claude Fable~5.2 (Anthropic), under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
 
-\textbf{Status of the claims:} \emph{Proved in the text:} Theorem~\ref{thm:allk} and Theorem~\ref{thm:cum3}, in full, with no computer assistance (the programs for the third cumulant check its finite formula and its integrals and tabulate the remainder; no step of the proof rests on them); Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$); for $k=9$ the arguments that turn the certified facts into the theorem (Lemmas~\ref{lem:counts9}, \ref{lem:bulkzero9} and~\ref{lem:edgezeros9} given the certified circles, cuts and identities, the bounds of Lemmas~\ref{lem:absorb9} and~\ref{lem:perturb9}, the passage from the orders $54$ and $116$ to all larger orders in Proposition~\ref{prop:tails9}, the Schur--Cohn criterion and the formal expansion of $b_p$). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=9$: the numerator $P_9$ (computed in two ways that agree, with the case $m=9$ computed separately), the identities of Lemma~\ref{lem:axis9}, the absence of zeros on the six circles and the signs on the three cuts (exact Bernstein-coefficient certificates), the exact comparisons at the orders $54$ and $116$, the nested identity \eqref{eq:nested9}, the orders below $54$ and $116$ for $n\ge64$ (one interval certificate for $m=9$ and one affine-interval certificate for $m\ge10$, both with directed rounding) and the $1{,}596$ rectangles with $n\le64$ (exact integer arithmetic, with the Schur--Cohn test in directed interval arithmetic). For $k=7$, $8$ and $9$ the rectangles with $n\ge64$ are covered by a single interval certificate (for $k=9$ one for $m=9$ and one for $m\ge10$), not by two separately written ones. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function; for the third cumulant, the urn identity \cite[Theorem~5.2]{W05} and the predicted value of the constant \cite[\S1.4]{W26}.
+\textbf{Status of the claims:} \emph{Proved in the text:} Theorem~\ref{thm:allk} and Theorem~\ref{thm:cum3}, in full, with no computer assistance (the programs for the third cumulant check its finite formula and its integrals and tabulate the remainder; no step of the proof rests on them); Theorem~\ref{thm:cumbound}, Propositions~\ref{prop:limits} and~\ref{prop:fact}, Theorem~\ref{thm:edge1} and Proposition~\ref{cor:dist}, in full, with no computer assistance (the programs of Section~\ref{sec:connected} check the connected identity, tabulate cumulants, solve the limit equation numerically, evaluate the constants and simulate the distances; no step of the proofs rests on them); Theorem~\ref{thm:main} for $k=1$ and $k=2$, and for $k=3$ the reduction to finitely many orders (zero separation, the sign bound and the three tail thresholds, whose integer tests are checked by a program); for $k=7$ and $k=8$ the general steps (the bound \eqref{eq:rouche7} given the nested identity, the sign bound, the criterion for a zero-free disk and the formula for $b_p$); for $k=9$ the arguments that turn the certified facts into the theorem (Lemmas~\ref{lem:counts9}, \ref{lem:bulkzero9} and~\ref{lem:edgezeros9} given the certified circles, cuts and identities, the bounds of Lemmas~\ref{lem:absorb9} and~\ref{lem:perturb9}, the passage from the orders $54$ and $116$ to all larger orders in Proposition~\ref{prop:tails9}, the Schur--Cohn criterion and the formal expansion of $b_p$). \emph{Computer-assisted:} for $k=3$, the identity between the rational form \eqref{eq:F3} and the published recurrence (exact symbolic computation), the orders $2\le p\le110$ on the $276$ rectangles with $3\le m\le n\le25$ (exact integer arithmetic), and the orders $2\le p\le23$ for $n\ge26$ (two interval certificates with directed rounding). For $k=7$ and $k=8$, every step that is specific to the size: the numerators $P_7$ and $P_8$ (for each, two exact computations that agree), the nested identities \eqref{eq:nested} and \eqref{eq:nested8}, the zero-free radii, the tail starts and the orders below them (exact integer arithmetic on the $1{,}711$ and $1{,}653$ rectangles with $n\le64$, one interval certificate with directed rounding for $n\ge64$ in each case). For $k=9$: the numerator $P_9$ (computed in two ways that agree, with the case $m=9$ computed separately), the identities of Lemma~\ref{lem:axis9}, the absence of zeros on the six circles and the signs on the three cuts (exact Bernstein-coefficient certificates), the exact comparisons at the orders $54$ and $116$, the nested identity \eqref{eq:nested9}, the orders below $54$ and $116$ for $n\ge64$ (one interval certificate for $m=9$ and one affine-interval certificate for $m\ge10$, both with directed rounding) and the $1{,}596$ rectangles with $n\le64$ (exact integer arithmetic, with the Schur--Cohn test in directed interval arithmetic). For $k=7$, $8$ and $9$ the rectangles with $n\ge64$ are covered by a single interval certificate (for $k=9$ one for $m=9$ and one for $m\ge10$), not by two separately written ones. The certificates are programs, not formal proofs. \emph{Taken from the literature:} the recurrence and the rational representation of the moment generating function; for the third cumulant, the urn identity \cite[Theorem~5.2]{W05} and the predicted value of the constant \cite[\S1.4]{W26}; for Section~\ref{sec:connected}, the ghost recurrence \cite[Eq.~(9) and Theorem~8]{W26}, the exact mean \cite{LW04,NPS05}, the variance asymptotic with its rate \cite[Theorem~7.1]{W05}, the formula of \cite{Vallender73} for the Wasserstein distance and the Fourier inversion theorem.
 
-\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$ and $k=7,8,9$. For every other size the inequality is proved only when $\max(m,n)\ge10^{9}k^{8}$, a threshold that is explicit and polynomial in $k$ but very large; for $k=4,5,6$ and $k\ge10$ nothing is asserted for the rectangles below it. The main statement concerns an unnumbered observation. The conjecture of \cite{W26} on positivity of the cumulants is not addressed. On zero-free disks the paper contains only the by-products for $k=7$, $8$ and $9$ stated at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, which rest on the same certificates as Theorem~\ref{thm:seven} and were reported earlier by others, as said there. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. The exponent $13/6$ of the remainder in Theorem~\ref{thm:cum3} is not sharp, and the theorem gives no rate of convergence in distribution. No priority is claimed.
+\textbf{Limits:} All rectangles are covered only for matching sizes $k\le3$ and $k=7,8,9$. For every other size the inequality is proved only when $\max(m,n)\ge10^{9}k^{8}$, a threshold that is explicit and polynomial in $k$ but very large; for $k=4,5,6$ and $k\ge10$ nothing is asserted for the rectangles below it. The main statement concerns an unnumbered observation. The conjecture of \cite{W26} on positivity of the cumulants is not addressed. On zero-free disks the paper contains only the by-products for $k=7$, $8$ and $9$ stated at the ends of Sections~\ref{sec:seven}, \ref{sec:eight} and~\ref{sec:nine}, which rest on the same certificates as Theorem~\ref{thm:seven} and were reported earlier by others, as said there. The counterexample itself is already implicit in the coefficients printed in \cite{W26}. The transforms used are known. The exponent $13/6$ of the remainder in Theorem~\ref{thm:cum3} is not sharp, and that theorem alone gives no rate of convergence in distribution. In Section~\ref{sec:connected} the constants $M_p$ of Theorem~\ref{thm:cumbound} are not explicit and the constant $C_1=218$ of Proposition~\ref{prop:fact} is not optimized; the threshold beyond which the proof of Theorem~\ref{thm:edge1} works is not explicit and very large, so the Edgeworth expansion and the two distance formulas are asymptotic statements; the limits of $\sqrt n$ times the distances are given without a rate; closed forms of the limits of $n^{p-1}\kappa_p(C_n)$ are proved only for $p\le3$; nothing in that section concerns rectangular boards. The normal limit itself was known \cite{M26,TM26}, and cumulant bounds of order $n^{1-p}$ and a Kolmogorov bound of order $n^{-1/2}$ were stated earlier in \cite{TM26}. No priority is claimed.
 
-{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity and mpmath for two programs of Section~\ref{sec:cum3} only) and Node.js for the two interval certificates of size three and the programs of sizes seven, eight and nine.\par}
+{\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{https://github.com/tatashbar/log-convex-cumulants-exponential-matchings}. The file \texttt{code/README.md} gives the command and the run time of each. They need Python~3 (with SymPy for the symbolic identity, mpmath for two programs of Section~\ref{sec:cum3} and four of Section~\ref{sec:connected}, and NumPy and SciPy for two programs of Section~\ref{sec:connected}) and Node.js for the two interval certificates of size three and the programs of sizes seven, eight and nine.\par}
 
 \begin{thebibliography}{99}
 \bibitem{A01} D.~J. Aldous, The $\zeta(2)$ limit in the random assignment problem, \emph{Random Structures \& Algorithms} 18 (2001), 381--418. \href{https://doi.org/10.1002/rsa.1015}{doi:10.1002/rsa.1015}.
@@ -1138,12 +2265,16 @@ Indeed the relative error of the $R^{-2p}/p^2$ leading products is geometric, wh
 \bibitem{AS02} S.~E. Alm and G.~B. Sorkin, Exact expectations and distributions for the random assignment problem, \emph{Combinatorics, Probability and Computing} 11 (2002), 217--248. \href{https://doi.org/10.1017/S0963548302005114}{doi:10.1017/S0963548302005114}.
 \bibitem{Blue26} J. Blue, Machine-checked zero-free disk theorems and exact structural obstructions for W\"astlund's random assignment MGF ($k=4$, $k=5$, and all $k$), AIRR working paper, v1, 9 December 2026. \href{https://airr.science/papers/ARR-2026-32Q6B3QGE59EP8XG/}{ARR-2026-32Q6B3QGE59EP8XG}.
 \bibitem{CS99} D. Coppersmith and G.~B. Sorkin, Constructive bounds and exact expectations for the random assignment problem, \emph{Random Structures \& Algorithms} 15 (1999), 113--144. \href{https://doi.org/10.1002/(SICI)1098-2418(199909)15:2<113::AID-RSA1>3.0.CO;2-S}{doi:10.1002/(SICI)1098-2418(199909)15:2$<$113::AID-RSA1$>$3.0.CO;2-S}.
+\bibitem{Feller71} W. Feller, \emph{An Introduction to Probability Theory and Its Applications}, Vol.~II, 2nd ed., Wiley, New York, 1971.
 \bibitem{LTS26} Left to Solve, Moment generating functions in combinatorial optimization: Bipartite matching, problem entry, 2026. \href{https://lefttosolve.com/p/arxiv-2602.07563}{arxiv-2602.07563}.
 \bibitem{LW04} S. Linusson and J. W\"astlund, A proof of Parisi's conjecture on the random assignment problem, \emph{Probability Theory and Related Fields} 128 (2004), 419--440. \href{https://doi.org/10.1007/s00440-003-0308-9}{doi:10.1007/s00440-003-0308-9}.
+\bibitem{M26} G. Mordant, A central limit theorem for the random assignment problem, arXiv preprint, v1, 5 August 2026. \href{https://arxiv.org/abs/2608.05123}{arXiv:2608.05123}.
 \bibitem{NPS05} C. Nair, B. Prabhakar and M. Sharma, Proofs of the Parisi and Coppersmith--Sorkin random assignment conjectures, \emph{Random Structures \& Algorithms} 27 (2005), 413--444. \href{https://doi.org/10.1002/rsa.20084}{doi:10.1002/rsa.20084}.
 \bibitem{MO26} GitHub user zianyan233, Zero-free disks for minimum bipartite matching costs, report and programs, 7 December 2026. Repository \href{https://github.com/zianyan233/mo-open-problems-notes}{github.com/zianyan233/mo-open-problems-notes}, folder \texttt{matching-2602.07563}.
 
 \bibitem{TM26} GitHub user tharunekam, Research notes on arXiv:2602.07563, 3--8 December 2026. Repository \href{https://github.com/tharunekam/math-work}{github.com/tharunekam/math-work}, folder \texttt{research/lefttosolve/arxiv-2602.07563}, commit \texttt{ce124cf}.
+
+\bibitem{Vallender73} S.~S. Vallender, Calculation of the Wasserstein distance between probability distributions on the line, \emph{Theory of Probability and Its Applications} 18 (1973), 784--786.
 
 \bibitem{W05} J. W\"astlund, \emph{The variance and higher moments in the random assignment problem}, Link\"oping Studies in Mathematics, No.~8, Link\"oping University Electronic Press, 2005.
 

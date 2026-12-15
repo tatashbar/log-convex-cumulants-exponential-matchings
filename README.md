@@ -1,6 +1,6 @@
-# Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles, and the Third Cumulant of the Square Assignment Cost
+# Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven to Nine, Every Size in Elongated Rectangles, and Cumulants and Normal Approximation of the Square Assignment Cost
 
-Tohid Atashbar. Version v1.7, 15 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.8, 15 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25248767 (all versions). Version 1.7: https://doi.org/10.5281/zenodo.25252424 . Version 1.6: https://doi.org/10.5281/zenodo.25252205 . Version 1.5: https://doi.org/10.5281/zenodo.25250928 . Version 1.3: https://doi.org/10.5281/zenodo.25250244 . Version 0.1: https://doi.org/10.5281/zenodo.25248768 .
 
@@ -59,6 +59,19 @@ n^(-13/6) (1 + log n)^4 in kappa_3(C_n) itself. Wästlund predicted this constan
 from a preliminary calculation; the paper gives a proof with a remainder. The proof is in the text; the programs check
 its finite formula and its integrals and tabulate the remainder.
 
+Version 1.8 adds all cumulants of the same square cost (Section 10). For every fixed order p, |kappa_p(C_n)| <= M_p n^(1-p);
+the limit of n^(p-1) kappa_p(C_n) exists and is given by an integral over the solution of an explicit limit
+equation; and a bound that holds for all orders at once, together with an independent Gamma component of the
+cost, gives the first Edgeworth term of the standardized cost with error O(1/n). As a consequence, sqrt(n) times
+the Kolmogorov distance and sqrt(n) times the Wasserstein distance to the normal law tend to
+a phi(0)/6 = 0.10091904... and (2/3) a phi(1) = 0.24484196..., where a = K_3/v^(3/2) = 1.51779911...,
+v = 4 zeta(2) - 4 zeta(3) and K_3 is the constant of Version 1.7. The normal limit itself was known: Mordant
+(arXiv:2608.05123) proved it for uniform costs, and public research notes (references in the paper) state it for
+exponential costs, together with cumulant bounds of every fixed order and a Kolmogorov bound of order 1/sqrt(n)
+with an unspecified constant. The proofs are
+in the text; the programs check the identity used, tabulate cumulants, solve the limit equation numerically,
+evaluate the constants and simulate the two distances.
+
 Limits. All rectangles are covered only for k <= 3 and k = 7, 8, 9. For every other size the inequality is proved
 only above the threshold 10^9 k^8, which is explicit and polynomial in k but very large; below
 it nothing is asserted for k = 4, 5, 6 or k >= 10. The zero-free disks for
@@ -68,10 +81,17 @@ counterexample itself is already implicit in the coefficients printed there, and
 no priority is claimed. The certificates are programs, not formal proofs, and for k = 7, 8 and 9 the
 rectangles with n >= 64 are covered by a single interval certificate (two separate regions for k = 9), not by two
 separately written ones. The exponent of the remainder for the third cumulant is not sharp, and the
-result gives no rate of convergence in distribution.
+result gives no rate of convergence in distribution. In Section 10 the constants M_p are not explicit, the constant
+218 of the bound for all orders is not optimized, and the size beyond which the Edgeworth expansion is proved is not
+explicit and very large, so the expansion and the two distance limits are asymptotic statements, given without a
+rate; closed forms of the limits of n^(p-1) kappa_p(C_n) are proved only for p <= 3; nothing in that section concerns
+rectangular boards; the normal limit, cumulant bounds of order n^(1-p) and a Kolmogorov bound of order n^(-1/2)
+were stated earlier by others (references in the paper).
 
 ## Versions
 
+- v1.8 (15 December 2026): adds cumulants of every order and normal approximation of the square assignment cost
+  (Theorems 5 and 6, new Section 10, six programs).
 - v1.7 (15 December 2026): adds the third cumulant of the square assignment cost (Theorem 4, new Section 9, three
   programs).
 - v1.6 (15 December 2026): adds matching size nine (Theorem 2 now for k = 7, 8 and 9, new Section 7, eight
@@ -86,7 +106,8 @@ result gives no rate of convergence in distribution.
 
 ## How to run
 
-Python 3 (the saved outputs were made with Python 3.11.0; `symbolic_identity.py` needs SymPy, here 1.14.0) and
+Python 3 (the saved outputs were made with Python 3.11.0; `symbolic_identity.py` needs SymPy, here 1.14.0; mpmath 1.3.0,
+NumPy 2.4.2 and SciPy 1.17.1 for the programs named in `code/README.md`) and
 Node.js for the JavaScript programs (here the Node.js 24 runtime). `code/README.md` gives the command, the
 run time and the statement supported by each program; the saved outputs are in `outputs/`. To rebuild the
 paper: `pdflatex log_convex_cumulants.tex`, twice, in `paper/`.

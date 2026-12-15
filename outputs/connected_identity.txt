@@ -1,0 +1,8 @@
+N = 1: identity to z^4 t^4 at every step, ratio identity, q_{1,0} = 1/r, [z^0]B = 0, step sum = log F_{N,0}: OK
+N = 2: identity to z^4 t^4 at every step, ratio identity, q_{1,0} = 1/r, [z^0]B = 0, step sum = log F_{N,0}: OK
+N = 3: identity to z^4 t^4 at every step, ratio identity, q_{1,0} = 1/r, [z^0]B = 0, step sum = log F_{N,0}: OK
+N = 4: identity to z^4 t^4 at every step, ratio identity, q_{1,0} = 1/r, [z^0]B = 0, step sum = log F_{N,0}: OK
+N = 5: identity to z^4 t^4 at every step, ratio identity, q_{1,0} = 1/r, [z^0]B = 0, step sum = log F_{N,0}: OK
+N = 6: identity to z^4 t^4 at every step, ratio identity, q_{1,0} = 1/r, [z^0]B = 0, step sum = log F_{N,0}: OK
+N = 7: identity to z^4 t^4 at every step, ratio identity, q_{1,0} = 1/r, [z^0]B = 0, step sum = log F_{N,0}: OK
+DONE: connected_identity.py finished, all checks passed.
